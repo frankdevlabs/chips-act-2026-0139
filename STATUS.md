@@ -49,8 +49,8 @@ co-legislator position of any kind exists yet.
 
 | Body | Latest act (date) | Position |
 |---|---|---|
-| **EESC** | Mandatory consultee; no opinion page exists yet (checked 10 June 2026) | — |
-| **CoR** | Mandatory consultee (cited in the preamble); no opinion scheduled yet | — |
+| **EESC** | Opinion adopted 21 Oct 2026 (plenary 609; INT/1127; rapporteur Lobo Xavier, co-rapporteur Bergrath) — [`EESC 2026-01180`](sources/README.md#advisory-bodies) · [digest](docs/advisory/EESC-2026-01180.md) | Broadly supportive — welcomes the proposal as a "timely evolution of the original Chips Act"; presses social conditionalities on public funding, a whole-value-chain (incl. mature-node) approach, SME access, demand-side instruments, proportionate/temporary crisis powers, non-fragmenting coordinated financing, skills/social dialogue and accountable governance with structured stakeholder involvement |
+| **CoR** | Mandatory consultee (cited in the preamble); no HIS opinion row yet | — |
 | **Member States** | Semicon Coalition Declaration for a Chips Act 2.0 (27 MS, 29 Sep 2025); NL non-paper "An Integrated Approach for the EU Tech Sovereignty Package" (17 Apr 2026); **NL BNC-fiche "Chips Act 2.0"** (Kamerstuk 22 112 nr. 4407; 10 Jul 2026, published 22 Jul); **NL consultation response** on the Chips Act review (pre-legislative Have-Your-Say submission, Kamerstuk 22 112 nr. 4410; published 5 Aug 2026) — [register](sources/README.md) | NL: broadly positive on the main lines; positive on competence/subsidiarity, proportionality with caveats; presses for stronger Member-State steering via the ESB (as coordinator, not decision-maker), a less strict *domestic-undertaking* >50% test, objection to the direct Art 19 designation, clearer procurement/crisis obligations, and — from the pre-legislative consultation — a demand-side-first framing, an EU-preference procurement principle (heavily hedged), a UiD-definition fix and a "next-of-a-kind"/offtake take on the IPF status — [`docs/member-state-positions.md`](docs/member-state-positions.md) |
 
 ## Next milestones to watch
@@ -60,7 +60,8 @@ co-legislator position of any kind exists yet.
 - [ ] **EZK quarterly report** on EU legislative negotiations Q1/Q2 2026 (same dossier-22112 batch, 5 Aug 2026) — procedural reportage covering the Chips Act 2.0 Council working-party stage; confirm reference and cite by URL if it adds a procedural fact
 - [ ] **EP committee referral + rapporteur** (ITRE expected)
 - [ ] **First Presidency compromise text** in the Council (Irish Presidency, H2 2026) — would trigger the first `extracts/council/` version
-- [ ] **EESC/CoR opinions** on Chips Act 2.0 (no opinion pages yet)
+- [x] **EESC opinion** on Chips Act 2.0 — adopted 21 Oct 2026 (EESC 2026-01180; INT/1127), see [`docs/advisory/EESC-2026-01180.md`](docs/advisory/EESC-2026-01180.md)
+- [ ] **CoR opinion** on Chips Act 2.0 (mandatory consultee; no HIS opinion row yet)
 - [ ] **Commission call for AI Gigafactories** (announced for July 2026 — package-level demand-side signal)
 - [ ] Indicative political-agreement window **~Q2 2027** per the Joint Roadmap "One Europe, One Market" — political planning, not a legal deadline
 - [ ] Watch-item: the **open foundry strategic project (Art 19)** and the investment figures circulating in secondary reporting (e.g. ~€120bn chips investment, ~€30bn foundry) — treat as indicative until confirmed in SWD(2026) 504/the financing instruments
