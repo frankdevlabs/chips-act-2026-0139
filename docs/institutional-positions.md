@@ -27,8 +27,12 @@ the Commission proposal itself, tabled on 3 June 2026 ([digest](commission-propo
 - **Parliament** — committee referral and rapporteur appointment
   ([Oeil](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0139(COD)) ·
   [Legislative Train "Chips Act II"](https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-chips-act-ii)).
-- **EESC / CoR** — mandatory consultees; no opinion pages exist yet (checked 10 June 2026) — see
-  [`advisory/`](advisory/README.md).
+- **EESC / CoR** — mandatory consultees. The **EESC adopted its opinion on 21 October 2026** (plenary
+  609; INT/1127; rapporteur Gonçalo Lobo Xavier, co-rapporteur Dirk Bergrath): broadly supportive —
+  welcomes the proposal as a timely evolution of the original Chips Act — while pressing social
+  conditionalities on public funding, a whole-value-chain (incl. mature-node) approach, SME access,
+  demand-side instruments, proportionate crisis powers and accountable governance → [digest](advisory/EESC-2026-01180.md).
+  The **CoR** has no opinion on the HIS page yet — see [`advisory/`](advisory/README.md).
 
 Early friction lines between the institutions-to-be are catalogued in
 [`fault-lines.md`](fault-lines.md).

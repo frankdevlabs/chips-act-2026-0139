@@ -36,7 +36,8 @@
 
 | ID | Title | Date | Hosted file | Provenance |
 |---|---|---|---|---|
-| — | EESC / CoR opinions on Chips Act 2.0 (mandatory consultees; nothing scheduled yet) | — | none yet | — |
+| `EESC-2026-01180` | EESC opinion on the Chips Act 2.0 (COM(2026) 504) — INT/1127; rapporteur Lobo Xavier, co-rapporteur Bergrath | 2026-10-21 | [`advisory/EESC-2026-01180_opinion-chips-act-2_2026-10-21.pdf`](advisory/EESC-2026-01180_opinion-chips-act-2_2026-10-21.pdf) (ST 15512/26 carrier) · [digest](../docs/advisory/EESC-2026-01180.md) | [EUR-Lex HIS](https://eur-lex.europa.eu/legal-content/EN/HIS/?uri=CELEX:52026PC0504) · [ST 15512/26 (register)](https://data.consilium.europa.eu/doc/document/ST-15512-2026-INIT/en/pdf) |
+| — | CoR opinion on Chips Act 2.0 (mandatory consultee; no HIS row yet) | — | none yet | — |
 
 ## Member-state positions
 
