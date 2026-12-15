@@ -167,6 +167,85 @@ firms) facing one-off ~€4.8–7.2m and recurring ~€2.4–3.6m/yr from the B2
 (Adviescollege toetsing regeldruk)** concerns — that the Commission commit to mapping the total burden of
 the subsidy modules, and only extend procurement duties to NIS2/CAII firms once that burden is mapped.
 
+**Written-consultation report on the Chips Act 2.0 fiche ("verslag van een schriftelijk overleg")** —
+the Tweede Kamer's standing committee for Economic Affairs put 54 questions and remarks (fracties D66,
+VVD, PRO, CDA, BBB) on the BNC-fiche on **17 September 2026**; the EZK minister answered by letter of
+**24 November 2026** (report adopted 24 November, chair Van Eijk; Kamerstuk 22 112, nr. 4492; published
+15 December 2026) — [register](../sources/README.md) ·
+[officielebekendmakingen kst-1285698](https://zoek.officielebekendmakingen.nl/kst-1285698.html). The
+kabinet's written answers (Section II) are a **primary government-position statement** that elaborates and
+sharpens the [BNC-fiche](#netherlands) line provision by provision — they do **not** change the overall
+*grondhouding*. New or sharpened points vs the fiche:
+
+- **Art 19 Advanced Manufacturing Project — "not per se against the project, against the designation."**
+  The kabinet now states explicitly it is **not opposed to the Advanced Manufacturing (open-foundry) project
+  as such**, only to the way Art 19 fixes it **top-down** and thereby **bypasses the Strategic-Projects
+  procedure and Member-State (ESB) steering**; the ordinary Strategic-Projects procedure must apply to it too,
+  and the Annexes must not pre-empt the ESB
+  ([strategic-projects-open-foundry](provisions/strategic-projects-open-foundry.md)).
+- **A standalone Grand Challenge for next-generation chip-making machines/equipment.** Firm negotiating ask:
+  add the next generation of advanced production machines & equipment as a **separate Grand Challenge in
+  Annex I** (a proven, unique EU strength), and in parallel embed equipment within the currently-defined
+  Challenges and within the **FOAK definition / ESTI status**. The kabinet tabled this at the **Competitiveness
+  Council policy debate of 24 September 2026** and is seeking Member-State support via the Semicon Coalition
+  ([chips-initiative-demand](provisions/chips-initiative-demand.md) ·
+  [strategic-projects-open-foundry](provisions/strategic-projects-open-foundry.md)).
+- **Integrated photonics & quantum chips as control points.** Supports structural anchoring of integrated
+  photonics (and quantum chips) as **operational objectives** of the Chips for Europe Initiative 2.0, framed
+  as part of a broader European view of the AI value chain; names the **PIX Europe** photonics pilot line and
+  the **NanoIC** pilot line (with ASML) and the four Semicon Visie 2035 control points — advanced equipment,
+  integrated photonics, quantum chips, chip design — as NL/EU priorities; wants existing pilot lines given a
+  path to scale-up as Strategic Projects, with demand creation built into the project design
+  ([chips-initiative-demand](provisions/chips-initiative-demand.md)).
+- **Domestic-undertaking test — the alternative criterion spelled out.** Beyond "the >50% ownership test is
+  too strict", the kabinet is now exploring a criterion built on **operational presence in the EU**
+  (establishment, R&D, production, employment) **combined with an FDI-screening-style material-risk analysis**
+  (genuine control, not formal ownership) to keep core-EU firms with international shareholders in scope while
+  still guarding against unwanted third-country control; it notes the definition can also cover firms in/
+  controlled from **trusted partner regions** ([strategic-projects-open-foundry](provisions/strategic-projects-open-foundry.md)).
+- **Undertaking-in-Difficulty (OiM) — active coalition work.** The OiM definition sits in the EU state-aid
+  framework (not the Chips Act itself) but gates national co-financing of Chips JU projects, Strategic Projects
+  and ESTIs. The kabinet, with other Member States, is pushing **primarily to broaden the notion of "own
+  funds" with quasi-equity** in the GBER and R&R-Guidelines revisions; it co-signed a **second Joint Statement
+  on Undertakings in Difficulty to the Commission on 22 September 2026**, raised the issue again at the
+  **Competitiveness Council of 24 September 2026** (the Commission acknowledged the concerns and promised
+  clarification/flexibility), and is executing the **Bühler–Van der Lee motion** on how other Member States
+  apply the test ([strategic-projects-open-foundry](provisions/strategic-projects-open-foundry.md)).
+- **Permitting — no stricter 6-month target.** Asked (by VVD) to push a **maximum 6-month** permitting
+  obligation for ESTIs/Strategic Projects, the kabinet declines: it wants **executable deadlines** that fit the
+  reality of the *omgevingsdiensten* and the Omgevingswet (projectbesluit, coördinatieregeling). It confirms
+  the Netherlands does **not currently use** the overriding-public-interest status ("Nee"), and treats
+  sector-specific carve-outs under other environmental law (IED, Packaging, PFAS) as matters for those files
+  ([permitting](provisions/permitting.md)).
+- **Demand side / "made-in-Europe".** Demand is the **starting point**; the kabinet gives **conditional**
+  backing to an EU-preference / "made-in-Europe" procurement principle (targeted, proportionate, only where
+  less-invasive measures fall short, and not hindering like-minded partners), and wants Chips Act 2.0 demand
+  instruments coupled to **CADA, AI (giga)factories and datacentres**, with clear criteria and thresholds for
+  the Demand Accelerators and procurement rules ([chips-initiative-demand](provisions/chips-initiative-demand.md)).
+- **Industrial Alliance & ESB composition.** Welcomes a bigger industry role (and links to the European Tech
+  Creators Coalition and the Envoy for Industrial AI), but wants the Alliance's role/financing clarified and
+  sees **no case for a permanent industry seat on the ESB** — the ESB must stay a Member-State steering body,
+  with structural industry input via the foreseen dialogue ([crisis-response](provisions/crisis-response.md)).
+- **Monitoring/crisis & SME exemption.** Critical of the open-ended **supply-chain analysis** scope (how far
+  up the chain?), wants clear thresholds and alignment with information firms already report under the CSDDD
+  (noting the differing aims — security of supply vs human/environmental risk); wants the **B2B platform vs the
+  Economic Security Information Hub** and the **crisis mechanisms vs IMERA** delineated; treats mandatory
+  information requests and priority-rated orders as proportionate **only if strictly limited to emergencies and
+  pre-agreed with Member States via the ESB**; and flags that the impact assessment's **full SME exemption**
+  from pre-crisis/crisis reporting is **missing from the legislative text** and should be made explicit
+  ([crisis-response](provisions/crisis-response.md)). It is also critical of the Commission's **+19 FTE**
+  expansion and of overlap with the revised Cybersecurity Act, NIS2 and the CRA.
+- **Regions of Excellence.** Positive, but access to EU instruments (ESTI status, Strategic Projects, the
+  Chips for Europe Initiative) must stay **merit-based** and not depend on sitting inside a labelled region;
+  wants **Art 26(3)** scope clarified so firms outside the clusters are not disadvantaged
+  ([regions-of-excellence](provisions/regions-of-excellence.md)).
+- **Funding.** Current national Chips JU co-financing is **too low** to join all NL-relevant projects;
+  additional national co-financing is "desirable" (the coalition-agreement national EU-financing facility),
+  decided in the regular budget process; semiconductor technology is a **priority under the European
+  Competitiveness Fund (ECF)**, likely the primary EU funding source, but the kabinet will not pre-empt the
+  **MFF 2028-2034** negotiations and warns against ECF sub-optimisation that favours fabs over the whole value
+  chain.
+
 **National context:**
 
 - The kabinet flags that the proposal drew **negative reactions from foreign governments** warning of

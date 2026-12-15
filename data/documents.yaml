@@ -194,3 +194,33 @@ documents:
       see docs/member-state-positions.md. A separate dossier-22112 item published the same day (an EZK
       quarterly report on EU legislative negotiations Q1/Q2 2026) is procedural reportage, tracked as a
       watch note — not registered here.
+
+  - id: NL-SO-22112-4492
+    title: "Verslag van een schriftelijk overleg over het fiche Chips Act 2.0 — Netherlands government answers on COM(2026) 504 (Kamerstuk 22 112, nr. 4492)"
+    body: Netherlands
+    date: 2026-11-24
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/kst-1285698.html
+    local: sources/member-states/NL-SO-22112-4492_schriftelijk-overleg-chips-act-2-0_2026-11-24.pdf
+    lead_source: >-
+      Surfaced by the daily tracker (T1-09 — Officiële bekendmakingen dossier 22112 RSS feed) as GitHub
+      issue #46, detected 2026-12-15; the Dutch-language "Chipsverordening 2.0" scope match was confirmed
+      against the officielebekendmakingen publication (the report's own header references fiche Chips Act 2.0,
+      Kamerstuk 22 112, nr. 4407 — this repo's file 2026/0139, not the sibling CADA 2026/0138). See
+      docs/triage/2026-12-15-issue-46.md.
+    notes: >-
+      Report of a written consultation (schriftelijk overleg) of the Tweede Kamer's standing committee for
+      Economic Affairs on the BNC-fiche Chips Act 2.0 (COM(2026) 504, file 2026/0139). The committee put 54
+      questions and remarks (fracties D66, VVD, PRO, CDA, BBB) on 17 September 2026; the Minister of Economic
+      Affairs and Climate (EZK) answered them by letter of 24 November 2026. Adopted (vastgesteld) 24 November
+      2026 (chair Van Eijk); published on officielebekendmakingen.nl as kst-1285698 on 15 December 2026. Section
+      II (the kabinet's written answers) is a primary government-position statement that elaborates and sharpens
+      the NL negotiating line already set out in NL-BNC-22112-4407, provision by provision — see
+      docs/member-state-positions.md. Key sharpenings: the kabinet is "not per se against" the Art 19 Advanced
+      Manufacturing Project but against its top-down designation bypassing the Strategic-Projects/ESB procedure;
+      firm ask for a separate Grand Challenge for next-generation chip-making machines/equipment in Annex I and
+      for equipment within the FOAK/ESTI definitions; an alternative to the >50% domestic-undertaking ownership
+      test built on operational EU presence plus FDI-screening-style material-risk analysis; a quasi-equity fix
+      to the Undertaking-in-Difficulty (OiM) test pursued with other Member States (second Joint Statement to the
+      Commission, 22 September 2026; raised at the Competitiveness Council of 24 September 2026); no support for a
+      stricter 6-month permitting target; and no permanent industry seat on the ESB. Not CADA (2026/0138).
