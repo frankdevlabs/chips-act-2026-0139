@@ -21,9 +21,11 @@ Package (together with CADA, file 2026/0138 — tracked elsewhere); it repeals a
 European Chips Act (Regulation (EU) 2023/1781). The Council received it on 3 June (cover note
 [ST 10094/26](sources/README.md)) and has no formal position yet. Parliament has referred the file to
 **ITRE** as lead committee (rapporteur **Oliver Schenk**, EPP), which tabled its **draft report
-[PE797.426](sources/README.md)** on 9 Nov 2026 — the first EP committee text on the file. That is the
-rapporteur's draft, not yet an adopted committee position, and its per-amendment content has not yet
-been transcribed into the extracts layer; no adopted co-legislator position exists on either side.
+[PE797.426](sources/README.md)** on 9 Nov 2026 — the first EP committee text on the file — with
+committee members' **amendments now tabled** (227–524, PE798.662, 7 Dec 2026; a companion 1–226 block
+tabled separately). Those are the rapporteur's draft and members' proposed amendments, not yet an adopted
+committee position, and their per-amendment content has not yet been transcribed into the extracts layer;
+no adopted co-legislator position exists on either side.
 
 ## Where each institution stands
 
@@ -43,10 +45,10 @@ been transcribed into the extracts layer; no adopted co-legislator position exis
 
 ### European Parliament — co-legislator
 - **Stage:** In committee — referred to **ITRE** (lead, Rule 60); **rapporteur Oliver Schenk (EPP)**; first draft report tabled 9 Nov 2026
-- **Latest act:** ITRE **draft report PE797.426v01-00** (9 Nov 2026) — the rapporteur's amendments to the Commission proposal; amendment deadline 2 Dec 2026 (passed) — [register](sources/README.md) · [doceo PDF](https://www.europarl.europa.eu/doceo/document/ITRE-PR-797426_EN.pdf)
+- **Latest act:** ITRE **committee amendments tabled** — AMENDMENTS 227–524 to the draft report (PE798.662v01-00, 7 Dec 2026), from MEPs across groups, following the **draft report PE797.426v01-00** (9 Nov 2026); amendment deadline 2 Dec 2026 (passed). A companion "AMENDMENTS 1–226" block is tabled separately (not yet flagged) — [register](sources/README.md) · [draft report](https://www.europarl.europa.eu/doceo/document/ITRE-PR-797426_EN.pdf) · [amendments 227–524](https://www.europarl.europa.eu/doceo/document/ITRE-AM-798662_EN.pdf)
 - **Owner:** ITRE as lead; **opinions** from IMCO and JURI, **budgetary assessment** by BUDG (per the draft legislative resolution); report reference A10-0000/2026 (placeholder)
 - **Position:** Rapporteur's **draft** line (not yet an adopted committee position): welcomes the proposal but seeks a more coherent, whole-value-chain approach — strengthening the research-to-industrial-application transition in the Chips for Europe Initiative 2.0 (technology transfer, pilot lines, design tools, advanced packaging, photonics, quantum), funding continuity beyond 2027, reinforced Demand Accelerators / Demand Forum and first-buyer commitments via innovation procurement, recognition of upgrading/expanding existing facilities alongside new projects, independent expert advice and commercial-viability / cross-border-benefit / resilience tests in strategic-project assessment, regional diversity (established clusters + emerging regions), skills measures, and keeping crisis monitoring/information requests necessary, targeted and proportionate; proposes a European Semiconductor Strategy to tie the measures together (explanatory statement, PE797.426 pp. 143–144). **Per-amendment operative text not yet transcribed** — see pending extract below
-- **Next:** ITRE consideration/vote on the draft report; IMCO and JURI opinions; transcription of PE797.426 into `extracts/parliament/` then the provisions/positions cascade
+- **Next:** ITRE consideration/vote on the draft report; IMCO and JURI opinions; transcription of PE797.426 and the tabled amendments (PE798.662 + the 1–226 companion) into `extracts/parliament/` then the provisions/positions cascade
 
 ### Advisory bodies & Member States
 
@@ -63,6 +65,8 @@ been transcribed into the extracts layer; no adopted co-legislator position exis
 - [ ] **EZK quarterly report** on EU legislative negotiations Q1/Q2 2026 (same dossier-22112 batch, 5 Aug 2026) — procedural reportage covering the Chips Act 2.0 Council working-party stage; confirm reference and cite by URL if it adds a procedural fact
 - [x] **EP committee referral + rapporteur** — done: referred to **ITRE** (lead), rapporteur **Oliver Schenk** (EPP); draft report [PE797.426](sources/README.md) tabled 9 Nov 2026
 - [ ] **ITRE draft report PE797.426 — per-amendment extract** pending transcription into [`extracts/parliament/`](extracts/parliament/) (full PDF committed; ~138 pp of two-column amendments — `transcribe-parliament-extract`), then the `docs/provisions/*` + `data/positions.csv` cascade
+- [ ] **ITRE committee amendments — per-amendment extract** pending: AMENDMENTS 227–524 (PE798.662, 7 Dec 2026) committed (207 pp); transcribe into [`extracts/parliament/`](extracts/parliament/) alongside the draft report
+- [ ] **Companion "AMENDMENTS 1–226"** to the SCHENK draft report — tabled separately (own PE number); not yet flagged/registered — retrieve via `fetch_blocked_doc.py` when the tracker surfaces it
 - [ ] **ITRE vote on the draft report** (amendment deadline passed 2 Dec 2026) and **IMCO / JURI opinions**
 - [ ] **First Presidency compromise text** in the Council (Irish Presidency, H2 2026) — would trigger the first `extracts/council/` version
 - [ ] **EESC/CoR opinions** on Chips Act 2.0 (no opinion pages yet)
