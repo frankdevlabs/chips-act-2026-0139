@@ -5,7 +5,7 @@
 | **Procedure** | **2026/0139 (COD)** — EU Ordinary Legislative Procedure · [Oeil procedure file](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0139(COD)) |
 | **Proposal** | **COM(2026) 504 final** (3 June 2026) + SWD(2026) 504 (impact assessment, 3 parts) + SWD(2026) 505 (summary) — [digest](docs/commission-proposal.md) · [base-text extracts](extracts/commission/) · [register](sources/README.md) · [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0504) |
 | **Legal bases** | Articles 173(3) and 114 TFEU |
-| **OLP stage** | 1st reading — **proposal tabled**; Council at working-party start (COMPET.1 routing), Parliament at pre-referral (no committee, no rapporteur); **no general approach, no trilogue** |
+| **OLP stage** | 1st reading — **proposal tabled**; Council at working-party start (COMPET.1 routing); Parliament in committee — **ITRE lead, rapporteur Oliver Schenk (EPP), draft report tabled 9 Nov 2026** (PE797.426); **no general approach, no trilogue** |
 | **Latest text** | The Commission proposal itself — **COM(2026) 504 final** (3 June 2026) · [register](sources/README.md) (no compromise text exists yet) |
 | **As of** | **15 December 2026** (= `data/tracker-state.yaml` `last_run`) |
 
@@ -19,8 +19,11 @@
 Chips Act 2.0 was tabled on 3 June 2026 as one of the two legislative halves of the Tech Sovereignty
 Package (together with CADA, file 2026/0138 — tracked elsewhere); it repeals and replaces the 2023
 European Chips Act (Regulation (EU) 2023/1781). The Council received it on 3 June (cover note
-[ST 10094/26](sources/README.md)), while Parliament has not yet referred it to committee — no
-co-legislator position of any kind exists yet.
+[ST 10094/26](sources/README.md)) and has no formal position yet. Parliament has referred the file to
+**ITRE** as lead committee (rapporteur **Oliver Schenk**, EPP), which tabled its **draft report
+[PE797.426](sources/README.md)** on 9 Nov 2026 — the first EP committee text on the file. That is the
+rapporteur's draft, not yet an adopted committee position, and its per-amendment content has not yet
+been transcribed into the extracts layer; no adopted co-legislator position exists on either side.
 
 ## Where each institution stands
 
@@ -39,11 +42,11 @@ co-legislator position of any kind exists yet.
 - **Next:** First working-party examinations (competitiveness/industry working party expected) under the Irish Presidency; watch the Council register for the first compromise ST number
 
 ### European Parliament — co-legislator
-- **Stage:** Pre-referral — procedure file open, no committee referral, no rapporteur
-- **Latest act:** Procedure file opened — [Oeil](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0139(COD)) · [Legislative Train "Chips Act II"](https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-chips-act-ii)
-- **Owner:** Not yet assigned (ITRE expected as lead committee — verify at referral)
-- **Position:** None yet; early individual reactions only (see [stakeholders](docs/stakeholders.md) for MEP comments)
-- **Next:** Committee referral and rapporteur appointment
+- **Stage:** In committee — referred to **ITRE** (lead, Rule 60); **rapporteur Oliver Schenk (EPP)**; first draft report tabled 9 Nov 2026
+- **Latest act:** ITRE **draft report PE797.426v01-00** (9 Nov 2026) — the rapporteur's amendments to the Commission proposal; amendment deadline 2 Dec 2026 (passed) — [register](sources/README.md) · [doceo PDF](https://www.europarl.europa.eu/doceo/document/ITRE-PR-797426_EN.pdf)
+- **Owner:** ITRE as lead; **opinions** from IMCO and JURI, **budgetary assessment** by BUDG (per the draft legislative resolution); report reference A10-0000/2026 (placeholder)
+- **Position:** Rapporteur's **draft** line (not yet an adopted committee position): welcomes the proposal but seeks a more coherent, whole-value-chain approach — strengthening the research-to-industrial-application transition in the Chips for Europe Initiative 2.0 (technology transfer, pilot lines, design tools, advanced packaging, photonics, quantum), funding continuity beyond 2027, reinforced Demand Accelerators / Demand Forum and first-buyer commitments via innovation procurement, recognition of upgrading/expanding existing facilities alongside new projects, independent expert advice and commercial-viability / cross-border-benefit / resilience tests in strategic-project assessment, regional diversity (established clusters + emerging regions), skills measures, and keeping crisis monitoring/information requests necessary, targeted and proportionate; proposes a European Semiconductor Strategy to tie the measures together (explanatory statement, PE797.426 pp. 143–144). **Per-amendment operative text not yet transcribed** — see pending extract below
+- **Next:** ITRE consideration/vote on the draft report; IMCO and JURI opinions; transcription of PE797.426 into `extracts/parliament/` then the provisions/positions cascade
 
 ### Advisory bodies & Member States
 
@@ -58,13 +61,17 @@ co-legislator position of any kind exists yet.
 - [x] **NL BNC-fiche** on Chips Act 2.0 (dossier 22112) — delivered 10 Jul 2026 (Kamerstuk 22 112 nr. 4407), see [`docs/member-state-positions.md`](docs/member-state-positions.md)
 - [x] **NL consultation response** on the Chips Act review (pre-legislative Have-Your-Say submission) — published 5 Aug 2026 (Kamerstuk 22 112 nr. 4410; bijlage blg-1265000), see [`docs/member-state-positions.md`](docs/member-state-positions.md)
 - [ ] **EZK quarterly report** on EU legislative negotiations Q1/Q2 2026 (same dossier-22112 batch, 5 Aug 2026) — procedural reportage covering the Chips Act 2.0 Council working-party stage; confirm reference and cite by URL if it adds a procedural fact
-- [ ] **EP committee referral + rapporteur** (ITRE expected)
+- [x] **EP committee referral + rapporteur** — done: referred to **ITRE** (lead), rapporteur **Oliver Schenk** (EPP); draft report [PE797.426](sources/README.md) tabled 9 Nov 2026
+- [ ] **ITRE draft report PE797.426 — per-amendment extract** pending transcription into [`extracts/parliament/`](extracts/parliament/) (full PDF committed; ~138 pp of two-column amendments — `transcribe-parliament-extract`), then the `docs/provisions/*` + `data/positions.csv` cascade
+- [ ] **ITRE vote on the draft report** (amendment deadline passed 2 Dec 2026) and **IMCO / JURI opinions**
 - [ ] **First Presidency compromise text** in the Council (Irish Presidency, H2 2026) — would trigger the first `extracts/council/` version
 - [ ] **EESC/CoR opinions** on Chips Act 2.0 (no opinion pages yet)
 - [ ] **Commission call for AI Gigafactories** (announced for July 2026 — package-level demand-side signal)
 - [ ] Indicative political-agreement window **~Q2 2027** per the Joint Roadmap "One Europe, One Market" — political planning, not a legal deadline
 - [ ] Watch-item: the **open foundry strategic project (Art 19)** and the investment figures circulating in secondary reporting (e.g. ~€120bn chips investment, ~€30bn foundry) — treat as indicative until confirmed in SWD(2026) 504/the financing instruments
 
-<!-- "What changed in the latest text vs earlier reporting" intentionally omitted: only the Commission
-     proposal exists; nothing has diverged yet. Add the section (and docs/what-changed.md) with the first
-     Council compromise text or EP draft report. -->
+<!-- "What changed in the latest text vs earlier reporting" intentionally omitted: no consolidated
+     alternative operative text has been transcribed yet. The ITRE draft report (PE797.426) is registered
+     but its per-amendment text is not yet in extracts/parliament/, so there is nothing to diff. Add the
+     section (and docs/what-changed.md) once PE797.426 is transcribed or the first Council compromise
+     text appears. -->

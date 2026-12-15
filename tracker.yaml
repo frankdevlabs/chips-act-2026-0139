@@ -64,8 +64,8 @@ co_legislators:
   council:
     config: "COMPET.1 secretariat lead (per ST 10094/26 cover note routing: COMPET 666, IND 388, MI 582, RC 13, RECH 258, TELECOM 290, FIN 812, CADREFIN 262, CODEC 1088) — competitiveness/industry working party expected; verify once the Presidency schedules first examination"
   parliament:
-    committees_responsible: []            # not yet appointed; ITRE expected (verify)
-    committees_opinion: []
+    committees_responsible: ["ITRE"]      # confirmed: ITRE lead, rapporteur Oliver Schenk (EPP); draft report PE797.426 (9 Nov 2026)
+    committees_opinion: ["IMCO", "JURI"]  # opinions; BUDG budgetary assessment (per PE797.426 draft legislative resolution)
 
 # Advisory bodies that must be / have been consulted (drives the STATUS advisory table).
 advisory_bodies: ["EESC", "CoR"]

@@ -126,8 +126,38 @@ documents:
     limite: false
     url: https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0139(COD)
     notes: >-
-      Parliament procedure file — link-only, no committed file. Committee referral and rapporteur
-      appointment pending (ITRE expected).
+      Parliament procedure file — link-only, no committed file. Referred to ITRE as lead committee;
+      rapporteur Oliver Schenk (EPP) appointed; first ITRE draft report (PE797.426) tabled 9 Nov 2026
+      (registered as ITRE-PR-797426).
+
+  - id: ITRE-PR-797426
+    title: "ITRE draft report on the Chips Act 2.0 proposal (COM(2026) 504) — rapporteur Oliver Schenk (PE797.426v01-00)"
+    body: Parliament
+    date: 2026-11-09
+    limite: false
+    pending_operative_text: true
+    url: https://www.europarl.europa.eu/doceo/document/ITRE-PR-797426_EN.pdf
+    local: sources/parliament/ITRE-PR-797426_schenk-draft-report_2026-11-09.pdf
+    lead_source: >-
+      Surfaced by the daily tracker (T1-13 — EP ITRE committee latest-documents listing) as GitHub
+      issue #45, detected 2026-12-15, once the T1-13 ITRE parser recovered; the draft report is the
+      lead-committee rapporteur's core text on this file, confirmed against the committed doceo PDF
+      (see docs/triage/2026-12-15-issue-45.md).
+    notes: >-
+      The ITRE lead-committee DRAFT REPORT on the Chips Act 2.0 proposal this repo tracks
+      (2026/0139 (COD); cover page COM(2026)0504 – C10-0130/2026 – 2026/0139(COD)) — NOT the sibling
+      CADA (2026/0138). Rapporteur Oliver Schenk (EPP); Committee on Industry, Research and Energy
+      (ITRE) as lead (Rule 60), with opinions from IMCO and JURI and a budgetary assessment by BUDG
+      (per the draft legislative resolution recitals, p. 5); report reference A10-0000/2026 (placeholder).
+      Dated 9 Nov 2026 (PE797.426v01-00; doc ref ITRE_PR(2026)797426); amendment deadline 2 Dec 2026
+      (passed). 146 pp: the draft legislative resolution with the rapporteur's amendments (pp. 5–143),
+      an explanatory statement (pp. 143–144) and the Annex: Declaration of Input (pp. 145–146).
+      Operative text retrieved via the shared fetcher (fetch_blocked_doc.py browser tier solves the
+      doceo AWS-WAF) and committed in full. **pending_operative_text: the full PDF is committed and
+      public, but the per-amendment extract is NOT yet built** — the ~138 pp of dense two-column
+      amendments are a dedicated transcribe-parliament-extract job (see the triage plan). When the
+      extract is produced, cascade to docs/provisions/*, data/positions.csv and docs/what-changed.md
+      and clear this flag.
 
   - id: NL-NONPAPER-2026-04-17
     title: "Non-paper by the Netherlands — 'An Integrated Approach for the EU Tech Sovereignty Package' (Sovereign Tech Stack)"
