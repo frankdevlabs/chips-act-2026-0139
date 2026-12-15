@@ -31,6 +31,7 @@
 | ID | Title | Date | Hosted file | Provenance |
 |---|---|---|---|---|
 | `OEIL-2026-0139` | Procedure file 2026/0139(COD) | 2026-06-03 | link-only | [Oeil](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0139(COD)) |
+| `ITRE-PR-797426` | ITRE draft report — rapporteur Oliver Schenk (PE797.426v01-00); per-amendment extract pending | 2026-11-09 | [`parliament/ITRE-PR-797426_schenk-draft-report_2026-11-09.pdf`](parliament/ITRE-PR-797426_schenk-draft-report_2026-11-09.pdf) | [doceo PDF](https://www.europarl.europa.eu/doceo/document/ITRE-PR-797426_EN.pdf) · [Oeil](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0139(COD)) |
 
 ## Advisory bodies
 

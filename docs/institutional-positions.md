@@ -8,11 +8,15 @@
 |---|---|---|
 | **Commission** | proposer | Full replacement of the 2023 Chips Act: Initiative 2.0 with demand-side instruments (Grand Challenges, Demand Accelerators, Demand Forum), strategic projects incl. a highest-priority open foundry, ≤12-month permitting, Regions of Excellence label, strengthened monitoring/crisis response |
 | **Council** | co-legislator | No formal position — proposal received and circulated 3 June 2026 (ST 10094/26 + ADD 1, COMPET.1); at the 9 June 2026 Telecom Council policy debate ministers welcomed the package (general orientations only, nothing Chips-Act-specific) |
-| **Parliament** | co-legislator | None yet — no committee referral, no rapporteur (ITRE expected) |
+| **Parliament** | co-legislator | Referred to **ITRE** (lead); rapporteur **Oliver Schenk** (EPP); draft report PE797.426 tabled 9 Nov 2026 — rapporteur's draft amendments (whole-value-chain approach, research-to-industry transition, demand-side reinforcement, funding continuity beyond 2027, a European Semiconductor Strategy), **not yet an adopted committee position**; opinions from IMCO and JURI pending |
 
-The file is at the very start of the ordinary legislative procedure: the only institutional text is
-the Commission proposal itself, tabled on 3 June 2026 ([digest](commission-proposal.md) ·
-[register](../sources/README.md)). The first formal position signals to watch (see
+The file is early in the ordinary legislative procedure. The adopted institutional text is still only
+the Commission proposal, tabled on 3 June 2026 ([digest](commission-proposal.md) ·
+[register](../sources/README.md)); on the Parliament side the first committee text now exists — the
+ITRE **draft report** PE797.426 (rapporteur Oliver Schenk, EPP; 9 Nov 2026), a set of the rapporteur's
+proposed amendments, not an adopted committee position (its per-amendment operative text is committed
+under [`sources/parliament/`](../sources/README.md) but not yet transcribed into the extracts layer).
+The first formal position signals to watch (see
 [`STATUS.md` milestones](../STATUS.md#next-milestones-to-watch)):
 
 - **Council** — the first Presidency compromise text (a new ST number following the
@@ -24,7 +28,11 @@ the Commission proposal itself, tabled on 3 June 2026 ([digest](commission-propo
   ([Commission news](https://digital-strategy.ec.europa.eu/en/news/semicon-coalition-calls-reinforced-chips-act))
   — broad baseline support for the exercise, not for any specific provision. National non-papers are
   tracked in [`member-state-positions.md`](member-state-positions.md).
-- **Parliament** — committee referral and rapporteur appointment
+- **Parliament** — referral and rapporteur appointment are **done** (ITRE lead; rapporteur Oliver
+  Schenk, EPP). The next signals are the **ITRE vote** on the draft report (amendment deadline passed
+  2 Dec 2026), the **IMCO and JURI opinions**, and — in this repo — transcription of PE797.426 into
+  [`extracts/parliament/`](../extracts/parliament/), which will populate the Parliament cells of
+  [`data/positions.csv`](../data/positions.csv) and the per-provision pages
   ([Oeil](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0139(COD)) ·
   [Legislative Train "Chips Act II"](https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-chips-act-ii)).
 - **EESC / CoR** — mandatory consultees; no opinion pages exist yet (checked 10 June 2026) — see
