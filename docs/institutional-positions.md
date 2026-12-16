@@ -8,14 +8,14 @@
 |---|---|---|
 | **Commission** | proposer | Full replacement of the 2023 Chips Act: Initiative 2.0 with demand-side instruments (Grand Challenges, Demand Accelerators, Demand Forum), strategic projects incl. a highest-priority open foundry, ≤12-month permitting, Regions of Excellence label, strengthened monitoring/crisis response |
 | **Council** | co-legislator | No formal position — proposal received and circulated 3 June 2026 (ST 10094/26 + ADD 1, COMPET.1); at the 9 June 2026 Telecom Council policy debate ministers welcomed the package (general orientations only, nothing Chips-Act-specific) |
-| **Parliament** | co-legislator | Referred to **ITRE** (lead); rapporteur **Oliver Schenk** (EPP); draft report PE797.426 tabled 9 Nov 2026 — rapporteur's draft amendments (whole-value-chain approach, research-to-industry transition, demand-side reinforcement, funding continuity beyond 2027, a European Semiconductor Strategy), **not yet an adopted committee position**; committee members' **amendments now tabled** (227–524, PE798.662, 7 Dec 2026; companion 1–226 separate) — per-amendment text not yet transcribed; opinions from IMCO and JURI pending |
+| **Parliament** | co-legislator | Referred to **ITRE** (lead); rapporteur **Oliver Schenk** (EPP); draft report PE797.426 tabled 9 Nov 2026 — rapporteur's draft amendments (whole-value-chain approach, research-to-industry transition, demand-side reinforcement, funding continuity beyond 2027, a European Semiconductor Strategy), **not yet an adopted committee position**; committee members' **amendments now tabled** (227–524, PE798.662 and 525–861, PE798.762, both 7 Dec 2026; companion 1–226 separate) — per-amendment text not yet transcribed; opinions from IMCO and JURI pending |
 
 The file is early in the ordinary legislative procedure. The adopted institutional text is still only
 the Commission proposal, tabled on 3 June 2026 ([digest](commission-proposal.md) ·
 [register](../sources/README.md)); on the Parliament side the first committee text now exists — the
 ITRE **draft report** PE797.426 (rapporteur Oliver Schenk, EPP; 9 Nov 2026), a set of the rapporteur's
 proposed amendments, not an adopted committee position, with committee members' **amendments now tabled**
-(the 227–524 block PE798.662, 7 Dec 2026, plus a companion 1–226 set). Both the draft report and the
+(the 227–524 block PE798.662 and the 525–861 block PE798.762, both 7 Dec 2026, plus a companion 1–226 set). Both the draft report and the
 amendments are committed under [`sources/parliament/`](../sources/README.md) but not yet transcribed into
 the extracts layer.
 The first formal position signals to watch (see
@@ -31,8 +31,8 @@ The first formal position signals to watch (see
   — broad baseline support for the exercise, not for any specific provision. National non-papers are
   tracked in [`member-state-positions.md`](member-state-positions.md).
 - **Parliament** — referral and rapporteur appointment are **done** (ITRE lead; rapporteur Oliver
-  Schenk, EPP), and committee members' **amendments are now tabled** (227–524, PE798.662; a companion
-  1–226 block separately). The next signals are the **ITRE vote** on the draft report (amendment deadline
+  Schenk, EPP), and committee members' **amendments are now tabled** (227–524, PE798.662 and 525–861,
+  PE798.762; a companion 1–226 block separately). The next signals are the **ITRE vote** on the draft report (amendment deadline
   passed 2 Dec 2026), the **IMCO and JURI opinions**, and — in this repo — transcription of PE797.426 and
   the tabled amendments into
   [`extracts/parliament/`](../extracts/parliament/), which will populate the Parliament cells of
