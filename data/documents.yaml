@@ -129,7 +129,7 @@ documents:
       Parliament procedure file — link-only, no committed file. Referred to ITRE as lead committee;
       rapporteur Oliver Schenk (EPP) appointed; first ITRE draft report (PE797.426) tabled 9 Nov 2026
       (registered as ITRE-PR-797426); committee amendments to it tabled (amendment deadline 2 Dec 2026),
-      the 227–524 block registered as ITRE-AM-798662.
+      the 227–524 block registered as ITRE-AM-798662 and the 525–861 block as ITRE-AM-798762.
 
   - id: ITRE-PR-797426
     title: "ITRE draft report on the Chips Act 2.0 proposal (COM(2026) 504) — rapporteur Oliver Schenk (PE797.426v01-00)"
@@ -187,6 +187,37 @@ documents:
       data/positions.csv and docs/what-changed.md and clear this flag.
       Companion: the set begins at 227, so a lower "AMENDMENTS 1–226" block is tabled separately under
       its own PE number — not yet flagged/registered; retrieve via fetch_blocked_doc.py when surfaced.
+      The upper "AMENDMENTS 525–861" block is registered as ITRE-AM-798762.
+
+  - id: ITRE-AM-798762
+    title: "ITRE amendments 525–861 to the Chips Act 2.0 draft report (SCHENK, PE797.426) — PE798.762v01-00"
+    body: Parliament
+    date: 2026-12-07
+    limite: false
+    pending_operative_text: true
+    url: https://www.europarl.europa.eu/doceo/document/ITRE-AM-798762_EN.pdf
+    local: sources/parliament/ITRE-AM-798762_amendments-525-861-schenk-draft-report_2026-12-07.pdf
+    lead_source: >-
+      Surfaced by the daily tracker (T1-13 — EP ITRE committee latest-documents listing) as GitHub
+      issue #50, detected 2026-12-16, once the T1-13 ITRE parser recovered; confirmed against the
+      committed doceo PDF (see docs/triage/2026-12-16-issue-50.md).
+    notes: >-
+      Committee members' tabled AMENDMENTS 525–861 to the ITRE draft report (SCHENK, PE797.426 —
+      registered as ITRE-PR-797426) on the Chips Act 2.0 proposal this repo tracks (2026/0139 (COD);
+      cover page COM(2026)0504 – 2026/0139(COD)) — NOT the sibling CADA (2026/0138). Committee on
+      Industry, Research and Energy (ITRE) as lead; type AM_Com_LegReport. Dated 7 Dec 2026
+      (PE798.762v01-00; doc ref ITRE_AM(2026)798762); amendments tabled after the 2 Dec 2026 deadline.
+      191 pp; the range opens at Amendment 525 (Article 5 §1 point a point i) and closes at
+      Amendment 861 (new fast-track-permitting single-instance-court paragraph), tabled by MEPs across
+      political groups. Operative text retrieved via the shared fetcher (fetch_blocked_doc.py browser
+      tier solves the doceo AWS-WAF) and committed in full.
+      **pending_operative_text: the full PDF is committed and public, but the per-amendment extract is
+      NOT yet built** — 337 tabled amendments over 191 pp are a dedicated transcribe-parliament-extract
+      job (see the triage plan). When the extract is produced, cascade to docs/provisions/*,
+      data/positions.csv and docs/what-changed.md and clear this flag.
+      Third tabled-amendment tranche; with ITRE-AM-798662 (227–524) this completes the flagged 227–861
+      range. The companion "AMENDMENTS 1–226" block is still tabled separately under its own PE number —
+      not yet flagged/registered; retrieve via fetch_blocked_doc.py when surfaced.
 
   - id: NL-NONPAPER-2026-04-17
     title: "Non-paper by the Netherlands — 'An Integrated Approach for the EU Tech Sovereignty Package' (Sovereign Tech Stack)"
