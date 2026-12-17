@@ -5,63 +5,64 @@
 # same T1-*/T2-*/T3-* codes. STATUS.md's "As of" date = this file's `last_run`.
 #
 # Ships EMPTY — the first tracker run populates it. Nothing to seed by hand.
-last_run: 2026-12-16T13:35:37Z
+last_run: 2026-12-17T13:35:00Z
 sources:
   T1-01:
-    last_seen_hash: "sha256:c8f7b47ff12bfa9f57ec451ff97bb5243744f49240bc209c37798cde14abb41e"
-    last_seen_at: 2026-12-16T13:35:37Z   # OEIL HTTP 200 (128,412 B). Hash drifted vs 12-15; SUBSTANTIVE new content = the documentation gateway now also lists PE798.762 (ITRE amendments 525-861, 07/12/2026) alongside PE797.426 (draft report) + PE798.662 (amendments 227-524) — the SAME new EP document captured cleanly this run under T1-13 (issue #50). No duplicate issue opened here. Legislative stage UNCHANGED: still "Awaiting committee decision" (ITRE/10/05880); key events still only 03/06/2026 (COM(2026)0504) + 14/09/2026 (committee referral); rapporteur SCHENK Oliver (EPP, 31/08/2026); opinion cmtes IMCO/JURI/BUDG; no ST ref. Suppressed (new doc issued via T1-13 #50), hash rebaselined
+    last_seen_hash: "sha256:3c2a73a23847d7f7521034b63a3ed60200eca9258c5ceff1899e778c274dbef4"
+    last_seen_at: 2026-12-17T13:35:00Z   # OEIL HTTP 200 (129,201 B). Hash drifted vs 12-16; SUBSTANTIVE new content = the documentation gateway now also lists PE798.763 (07/12/2026, "Amendments tabled in committee") alongside PE797.426 (draft report), PE798.662 (am. 227-524) + PE798.762 (am. 525-861) — the SAME new EP document captured cleanly this run under T1-13 (issue #52). No duplicate issue opened here. Other drift = lobby-meeting churn (GROOTHUIS shadow-rapporteur meetings 17/12 Nebius, 11/12 ASML/IMEC). Legislative stage UNCHANGED: still "Awaiting committee decision" (ITRE/10/05880); key events still only 03/06/2026 (COM(2026)0504) + 14/09/2026 (committee referral); rapporteur SCHENK Oliver (EPP, 31/08/2026); opinion cmtes IMCO/JURI/BUDG (BUDG declined); no ST ref. Suppressed (new doc issued via T1-13 #52), hash rebaselined
   T1-02:
-    last_seen_hash: "sha256:abf7264fb94f38fed1b1b43b54df71ca24fd301f96c507d0de4c68780cdc1d1e"
-    last_seen_at: 2026-12-16T13:35:37Z   # Cellar object notice for CELEX 52026PC0504 — MAJOR change: endpoint now returns the FULL procedure notice (raw ~6.7 KB stub → ~204 KB WORK/EVENT graph), not the minimal expression stub of prior runs. HIT → commented on open #31 (not a new issue; #31 already owns this URL). Two signals new vs #31: (1) German national-parliament political-dialogue opinion NPO_2026_0504 (POL_DIAL_NP, DEU) on COM(2026)504 — member-state parliament position NOT yet in repo; register-document triage candidate. (2) Dense Council working-party cadence DELIB_WP_byCONSIL/RDG1 through autumn, most recent meetings 2026-12-07/-08/-14 — watch T1-04 for a forthcoming ST compromise text. Also confirms already-issued events: draft report 09/11 (#45), tabled amendments 07/12 (#44,#50), EESC opinion 21/10 (#40). No ST number referenced yet. Hash updated
+    last_seen_hash: "sha256:314193a3667ba45f553b54841f331368c92f52f3589ea5fe0db5e794245f2bac"
+    last_seen_at: 2026-12-17T13:35:00Z   # Cellar object notice for CELEX 52026PC0504 — REVERTED to the minimal ~6.7 KB EXPRESSION stub (COM(2026)504 final manifest: en xhtml/docx/pdf, creation 03/06, lastmod 15/06/2026). The 12-16 run caught an anomalous ~204 KB full WORK/EVENT graph; this run is back to the normal stub, so hash differs vs 12-16 but substance is unchanged (same proposal expression, no new document, no ST number). The German NPO political-dialogue opinion + working-party cadence seen in the 12-16 full graph are NOT re-asserted (already a 12-16 triage note). Suppressed, hash rebaselined
   T1-03:
-    last_seen_hash: "sha256:b4cca1fbfea10aa55d26bcb09d9a40dd95b6f49cbc1940001058e3f68f757aca"
-    last_seen_at: 2026-12-16T13:35:37Z   # curl AWS-WAF 202; re-polled via fetch_blocked_doc.py browser tier, 115,288 B. Normalized hash IDENTICAL to last run — HIS content unchanged (event dates still 03/06, 21/10, 22/10 2026; still carries EESC opinion 21/10/2026 from #40 + the proposal; no new legislative event after it). No change
+    last_seen_hash: "sha256:6450730595c9c3077868f692e7331b9c3754aa4663b8b3b5fa5d2b369a2c676f"
+    last_seen_at: 2026-12-17T13:35:00Z   # curl AWS-WAF 202; re-polled via fetch_blocked_doc.py browser tier, 115,288 B (raw sha 40aa73a5). Normalized hash drifted vs 12-16 (embedded session nonce not stripped by normalization — same byte count as 12-16), but HIS CONTENT verified unchanged: events still EESC opinion 21/10/2026 (internal procedure, plenary 609, 21-22/10/2026) + Commission adoption 03/06/2026 (52026PC0504); no new legislative event after EESC. Suppressed, hash rebaselined
   T1-04:
     last_seen_hash: "sha256:bb938ca8313967697179dc4a29661ace92314fd88445e03a5574681c4ae6638c"
-    last_seen_at: 2026-12-16T13:35:37Z   # HTTP 200, 1,392,570 B PDF — normalized pdftotext text hash IDENTICAL to all prior runs. Same original 10094/26 COVER NOTE + proposal, COM(2026) 504, 2026/0139. No new ST number referenced. No change
+    last_seen_at: 2026-12-17T13:35:00Z   # HTTP 200, 1,392,570 B PDF — normalized pdftotext text hash IDENTICAL to all prior runs. Same original 10094/26 COVER NOTE + proposal, COM(2026) 504, 2026/0139. No new ST number referenced. No change
   T1-05:
-    last_seen_hash: "sha256:af00303ae5deb2a7619dc1009dc8b72f12654dd98d3880bfcaebfbc22bc050ce"
-    last_seen_at: 2026-12-16T13:35:37Z   # HTTP 200 (54,886 B). Hash drifted (digital-strategy widget churn); policy body unchanged — still the same 3 download objects (940648 Tech Sovereignty Package, 940653 Chips Act 2.0 proposal, 940660 CADA), 0 corrigendum, no new Chips Act 2.0 document link. Suppressed, hash rebaselined
+    last_seen_hash: "sha256:5120c194a5f33393daf7b670b11dc6826e070ecbc8851220df844d5600643a1a"
+    last_seen_at: 2026-12-17T13:35:00Z   # HTTP 200 (54,904 B). Hash drifted (digital-strategy widget churn); policy body unchanged — still the same 3 download objects (940648 Tech Sovereignty Package, 940653 Chips Act 2.0 proposal, 940660 CADA), 0 corrigendum, no new Chips Act 2.0 document link. Suppressed, hash rebaselined
   T1-06:
-    last_seen_hash: "sha256:9dd60f36c87bae0b0ec63084369cfa44a728be3377df0b013d2a933ff5051953"
-    last_seen_at: 2026-12-16T13:35:37Z   # HTTP 200 (52,804 B). Normalized hash IDENTICAL to last run — library body unchanged (proposal in its language versions, newsroom redirect docs 129104–129109 dated 03 June 2026 + Tech Sovereignty communication link; 0 corrigendum, no new download id). No change
+    last_seen_hash: "sha256:6f4a7166095d692f47b4955ab5e04d8a046fe9ccef563bafa5baaa29279e290c"
+    last_seen_at: 2026-12-17T13:35:00Z   # HTTP 200 (52,822 B). Hash drifted (body churn); library body unchanged — same newsroom redirect doc ids 129104-129109 all dated 03 June 2026 + Tech Sovereignty communication link, 0 corrigendum, 0 download-uuid, no new download id. Suppressed, hash rebaselined
   T1-07:
     last_seen_hash: "sha256:8cbae01189823001a89ac670f7c281fb03d1b8c51b9dc235ed5c2edf65d720c5"
     last_seen_at: 2026-11-26T13:36:50Z   # AUTO-PAUSED 2026-12-10 — AWS-WAF block persisted 14 consecutive days since last success 2026-11-26. Hash NOT updated (kept from last successful 11-26 recovery). Skip on subsequent runs; resume only after manual intervention. Pause logged in weekly health #29. Primary procedure state covered by T1-01/T1-02
     paused: true
     paused_at: 2026-12-10T13:40:00Z
   T1-08:
-    last_seen_hash: "sha256:6e1d0218abedd4f28f41af2c9a3b6c04804ff83e2c6da464e736b3e1d897e194"
-    last_seen_at: 2026-12-16T13:35:37Z   # HTTP 200 (84,142 B). Hash drifted (widget churn); page is the 2023 European Chips Act pillars (I/II/III) + "Chips Act 2.0" pointer — no 2026/0139 legislative step, single download/940653 (Chips Act 2.0 proposal) + historical 2023-act ids, 0 corrigendum, no EESC/CoR opinion link here. Out of scope — suppressed, hash rebaselined
+    last_seen_hash: "sha256:230a0825b9a83e16e52d695a0da521474afa058c243fa7256936d1831f860ddc"
+    last_seen_at: 2026-12-17T13:35:00Z   # HTTP 200 (84,176 B). Hash drifted (widget churn); page is the 2023 European Chips Act pillars (I/II/III) + "Chips Act 2.0" pointer — no 2026/0139 legislative step, single download/940653 (Chips Act 2.0 proposal) + historical 2023-act related links (chips JU WP 2027, joint statement), 0 corrigendum, no EESC/CoR opinion link here. Out of scope — suppressed, hash rebaselined
   T1-09:
-    last_seen_hash: "sha256:2eef35e8748248869abc4ce4b1d61b531a73fded5feab77e619c49b69a5470fc"
-    last_seen_at: 2026-12-16T13:35:37Z   # HTTP 200 (64,454 B). RSS normalized hash drifted vs 12-15. Newest items (pubDate 16/12/2026) are OUT OF SCOPE: kst-1286068/blg-1286069 = reaction to ATR advice on the Commission AGILE programme; kst-1286044/blg-1286045/blg-1286046 = agriculture-ministry (LVVN) quarterly report on pending EU legislative proposals Q3 2026 (generic, not chip-specific). The 15/12 in-scope "Chipsverordening 2.0" schriftelijk-overleg items (kst-1285698/blg-1285699) were already issued #46. No new in-scope hit — suppressed, hash rebaselined
+    last_seen_hash: "sha256:ef48bf78e1bc4fd4bae0b2fa4b82033daa9764234f3e894dfc56fe02402ea389"
+    last_seen_at: 2026-12-17T13:35:00Z   # HTTP 200 (64,466 B). RSS normalized hash drifted vs 12-16 (feed rotation). Newest items (16/12/2026) OUT OF SCOPE: kst-1286068/blg-1286069 = reaction to ATR advice on Commission AGILE programme; kst-1286044/blg-1286045/blg-1286046 = LVVN (agriculture) quarterly report on pending EU proposals Q3 2026 (generic). The 15/12 in-scope "Fiche: Chipsverordening 2.0" schriftelijk-overleg items (kst-1285698/blg-1285699, 22112-4407) were already issued #46; kst-1285648 = Fiche Mededeling Visie (out of scope). No new in-scope hit — suppressed, hash rebaselined
   T1-10:
-    last_seen_hash: "sha256:4a4a7dfbfe94747b4df045667ad8ef36915c0ace39a579581791ca681a9dab59"
-    last_seen_at: 2026-12-16T13:35:37Z   # HTTP 200 (68,928 B). RSS normalized hash drifted vs 12-15 (dossier 21501-33 Telecomraad, feed rotation). Scanned descriptions of newest ~10 items: all environment/transport/energy (Q3 milieu-en-transport quarterly report, Transportraad 30/11 schriftelijk overleg, energy-saving/gas-security moties). ZERO chip/halfgeleider/semicon content. No new in-scope hit — suppressed, hash rebaselined
+    last_seen_hash: "sha256:d0a903ab68045bff04626ca802ab7152d16817b99891b903c69e1576af67b7d4"
+    last_seen_at: 2026-12-17T13:35:00Z   # HTTP 200 (68,940 B). RSS normalized hash drifted vs 12-16 (dossier 21501-33 Telecomraad feed rotation). Scanned newest ~8 items: all environment/transport/energy (Q3 milieu-en-transport quarterly report, Transportraad 30/11 schriftelijk overleg, transport moties Van den Berg/Van Oosterhout). ZERO chip/halfgeleider/semicon content. No new in-scope hit — suppressed, hash rebaselined
   T1-11:
-    last_seen_hash: "sha256:414cf2e1076720f5c126b58ee5c039271bc4c42bd8c661ef5d8465cee727531b"
-    last_seen_at: 2026-12-16T13:35:37Z   # HTTP 200 (99,064 B). Hash drifted (news-loop churn); keyword scan over all headlines/anchors ZERO chip/halfgeleid/semicon/sovereign-policy/ASML/NXP/foundry/504/2026-0139 in-scope hit (all generic NL digital-government items). Suppressed, hash rebaselined
+    last_seen_hash: "sha256:4da7d6431976a0407bab57350abe0abf2ce102986f072857eb5679ea15c5b601"
+    last_seen_at: 2026-12-17T13:35:00Z   # HTTP 200 (99,063 B). Hash drifted (news-loop churn); headline scan ZERO chip/halfgeleid/semicon/sovereign-policy/ASML/NXP/foundry/504/2026-0139 in-scope hit (all generic NL digital-government items: Open Overheid, NL Wallet, archiefbeheer, BIO2, Rijksinkoop). Suppressed, hash rebaselined
   T1-12:
     last_seen_hash: "sha256:8681912e932988dc3048d7acd3aa08f042f1f6ca1248a2162549cce8ab905a93"
-    last_seen_at: 2026-12-16T13:35:37Z   # HTTP 200 (10,454 B). Kamervragen RSS normalized hash IDENTICAL to last run — no new in-scope Kamervraag on the EU Chips Act 2.0. The ASML/Nexperia debate items remain out of scope. No change
+    last_seen_at: 2026-12-17T13:35:00Z   # HTTP 200 (10,454 B). Kamervragen RSS normalized hash IDENTICAL to last run — no new in-scope Kamervraag on the EU Chips Act 2.0. The ASML/Nexperia debate items remain out of scope. No change
   T1-13:
     seen_refs:
       - PE798.662v01-00
       - PE797.426v01-00
       - PE798.762v01-00
-    last_seen_at: 2026-12-16T13:35:37Z   # ep_committee_docs.py ITRE exit 0. Returns 3 in-scope 2026/0139 docs; two already in seen_refs (PE798.662, PE797.426). ONE NEW → hit: PE798.762v01-00 "AMENDMENTS 525 - 861 - Draft report Chips Act 2.0" (ITRE_AM(2026)798762, 07/12/2026, SCHENK) → issue #50 (the companion "AMENDMENTS 525-861" tranche predicted at the 12-15 triage; third tabled-amendment doc after #44 amendments 227-524 + #45 draft report). Added to seen_refs. doceo WAF-blocks the PDF/DOCX (HTTP 202) — listing = metadata only; operative text to be fetched at triage via fetch_blocked_doc.py
+      - PE798.763v01-00
+    last_seen_at: 2026-12-17T13:35:00Z   # ep_committee_docs.py ITRE exit 0. Returns 4 in-scope 2026/0139 docs; three already in seen_refs (PE798.662, PE797.426, PE798.762). ONE NEW → hit: PE798.763v01-00 "AMENDMENTS 862 - 1194 - Draft report Chips Act 2.0" (ITRE_AM(2026)798763, 07/12/2026, SCHENK) → issue #52 (third/final tabled-amendment tranche, completing the 227-1194 set after #44 am.227-524 + #50 am.525-861). Added to seen_refs. doceo WAF-blocks the PDF/DOCX (HTTP 202) — listing = metadata only; operative text to be fetched at triage via fetch_blocked_doc.py
   T2-01:
-    last_seen_hash: "sha256:1db1128d89e8b4059e7b97c8258d9e2bef55df373e709b9900b1a8daf34cb572"
-    last_seen_at: 2026-12-16T13:35:37Z   # ESIA news HTTP 200 (76,113 B). Normalized hash IDENTICAL to last run — newest item still the 14/12/2026 Eindhoven-visit PR (issue #42 from 12-14). No new item. No change
+    last_seen_hash: "sha256:dab4cfc1fc3a0d7bd35379ff191286d5e37662687280dd668a40cf18e3b62078"
+    last_seen_at: 2026-12-17T13:35:00Z   # ESIA news HTTP 200 (76,130 B). Normalized hash drifted (page churn) but newest item UNCHANGED — still the 14/12/2026 Eindhoven-visit PR (issue #42 from 12-14); no item above it. No new item. Suppressed, hash rebaselined
   T2-02:
-    last_seen_hash: "sha256:e39a7d8a5714211144106d615f8f944be17373097dd8ca006e2814012c1455c7"
-    last_seen_at: 2026-12-16T13:35:37Z   # bits-chips homepage HTTP 200 (217,347 B). Hash drifted (article-loop churn). Filter keywords present but all industry/other-file items: "EU backs Dutch opposition to US Match Act" (US bill), "Brussels proposes Quantum Act, €50B sovereign technology equity fund" (Quantum Act — different file), "Dutch semiconductor ecosystem produces too few equipment startups" (industry commentary). NONE reference Chips Act 2.0 / 2026/0139 / a Council or EP step on this file. Out of scope — suppressed, hash rebaselined
+    last_seen_hash: "sha256:d422319064be072b1ec8e5e5ec57b9ef93345b54697ad25b85052274e0e4d654"
+    last_seen_at: 2026-12-17T13:35:00Z   # bits-chips homepage HTTP 200 (217,366 B). Hash drifted (article-loop churn). Filter keywords present but all industry/other-file items: "EU backs Dutch opposition to US Match Act" + "The Match Act could hand China the keys to advanced lithography" (US bill), "Dutch semiconductor ecosystem produces too few equipment startups" (industry commentary), "European tech industry backs chip design house for physical AI", ASML/Nexperia/photonics items. NONE reference Chips Act 2.0 / 2026/0139 / a Council or EP step on this file. Out of scope — suppressed, hash rebaselined
   T2-03:
     last_seen_hash: "sha256:36016ba05f1fd12acd53a726f72990da1b097cec0481bb51c9a37fa0685ba15e"
     last_seen_at: 2026-07-16T12:37:24Z   # AUTO-PAUSED 2026-07-31 (Wordfence HTTP 503, >14 consecutive failing days, last good 2026-07-16). Not polled this run. Resume only after manual intervention. Health #29/#25/#14
     paused: true
     paused_at: 2026-07-31T12:33:42Z
   T2-04:
-    last_seen_hash: "sha256:2c688644c335dbfd9a78a89f2aa6becdb1c9afda3d3b5c7b992dcde9c3c96574"
-    last_seen_at: 2026-12-16T13:35:37Z   # eunews.it RSS HTTP 200 (59,087 B, 10 items). Hash drifted (feed rotation); keyword scan over all titles+descriptions ZERO match (16/12 & 15/12 items are EU-budget negotiations, green-homes infringement, eurozone trade deficit, rail safety, new EDPS Gencarelli, conservatives, waste/import-dependency — no Chips-Act-2.0/2026-0139/semiconduttori/sovranità/COMPET-step content). Out of scope — suppressed, hash rebaselined
+    last_seen_hash: "sha256:e34cc52d04f7ea3ed779b628dd3a573c26d52c4c263faa025cd11105477ecf11"
+    last_seen_at: 2026-12-17T13:35:00Z   # eunews.it RSS HTTP 200 (56,375 B, 10 items). Hash drifted (feed rotation); keyword scan over all titles+descriptions ZERO match (16-17/12 items are 22nd Russia sanctions package, Ukraine/Moldova accession clusters, TikTok DSA fine, eurozone inflation, Italy VAT ruling, EU common budget pressure — no Chips-Act-2.0/2026-0139/semiconduttori/sovranita/COMPET-step content). Out of scope — suppressed, hash rebaselined
