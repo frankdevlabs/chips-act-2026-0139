@@ -5,7 +5,7 @@ and, in a crisis, extra duties.
 
 ## Where it stands
 - **Commission:** two kinds of status, both for "domestic undertakings"; one Union-based open foundry for advanced chips gets the highest priority — [Commission Art 14](../../extracts/commission/COM-2026-504_manufacturing-capabilities-art13-20.md#article-14), [Art 16](../../extracts/commission/COM-2026-504_manufacturing-capabilities-art13-20.md#article-16), [Art 19](../../extracts/commission/COM-2026-504_manufacturing-capabilities-art13-20.md#article-19).
-- **Council — first compromise ST 13545/1/26 REV 1 (20 Oct 2026):** Art 19 deleted; the priority moves to Art 17(1a) and must leave room for other areas — [ST 13545/26 Art 17](../../extracts/council/ST-13545-REV1-2026_manufacturing-capabilities-art13-20.md#article-17). Not an agreed position.
+- **Council — second compromise ST 16380/26 (27 Nov 2026):** Art 19 deleted; Art 17(1a) makes the foundry *"a priority"*, no longer the highest, and asks for economic viability — [ST 16380/26 Art 17](https://aeur.eu/f/ot9). Not an agreed position.
 - **Parliament:** no position; the ITRE draft report makes the open foundry optional ([Am 136–138](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-136)), the IMCO draft opinion keeps a "high priority" ([IMCO Am 33](../../extracts/parliament/IMCO-PA-797554_draft-opinion.md#amendment-33)).
 
 ## Current law
@@ -28,6 +28,26 @@ it ([Commission Art 59](../../extracts/commission/COM-2026-504_delegation-final-
 - **Open foundry** ([Commission Art 19](../../extracts/commission/COM-2026-504_manufacturing-capabilities-art13-20.md#article-19)). A plant or a network of plants in the Union that makes and packages advanced chips, with
   *"the highest priority"*. The explanatory memorandum pictures pilot production in 2030–2033.
 - **Financing** ([Commission Art 20](../../extracts/commission/COM-2026-504_manufacturing-capabilities-art13-20.md#article-20)). Coordination with the EIB, promotional banks and export credit agencies.
+
+## Council — second compromise ST 16380/26 (27 November 2026)
+
+Cited from the [copy published by Agence Europe](https://aeur.eu/f/ot9); the text is not in the Council register. Changes compared with the first compromise:
+
+- **Open foundry** ([ST 16380/26 Art 17](https://aeur.eu/f/ot9)). *"highest priority"* becomes *"a priority, with due regard to the feasibility and long-term independent
+  economic viability of such a project and to the advancement of other priority areas across the semiconductor value chain"*.
+  The definition of an open foundry and the clause on buyers are deleted.
+- **Domestic-or-partner entity** ([ST 16380/26 Art 2(31)](https://aeur.eu/f/ot9)). The new name for "domestic entity". A Union entity counts, as does an entity it owns
+  and controls. Direct participants in a chip-related Important Project of Common European Interest are added.
+- **Public interest** ([ST 16380/26 Art 13](https://aeur.eu/f/ot9)). Projects still count as a contribution to security of supply; the words *"and therefore to be in the
+  public interest"* are deleted.
+- **Supply chain** ([ST 16380/26 Art 14](https://aeur.eu/f/ot9), [Art 16](https://aeur.eu/f/ot9)). Applicants show how they reduce critical dependencies, with *"transparency on the location of
+  the manufacturing steps"*, and promote Union entities in their supply chain.
+- **Strategic projects** ([ST 16380/26 Art 16](https://aeur.eu/f/ot9)). A *"roadmap towards economic viability"*. The Commission takes *"utmost account"* of the Board's opinion.
+  Partner entities take part only if they have, or commit to, business activities in the Union.
+- **Selection** ([ST 16380/26 Art 17a](https://aeur.eu/f/ot9), [Art 18](https://aeur.eu/f/ot9)). A *"competent Union body, such as the Chips Joint Undertaking or any potential successor"* prepares and monitors
+  projects. Calls follow the rules of the Union programme concerned; the sentence on open and transparent calls is deleted.
+- **Annex II** ([ST 16380/26 Annex II](https://aeur.eu/f/ot9)). The car processor no longer has to use RISC-V. The indicative cost of the foundry stays €20–40 billion.
+- **Existing projects** ([ST 16380/26 Art 59](https://aeur.eu/f/ot9)). Pending applications under the 2023 Act can convert too; decision within three months.
 
 ## Council — first compromise ST 13545/1/26 REV 1 (20 October 2026)
 
@@ -67,11 +87,13 @@ No position adopted; ITRE has not voted.
   the ownership test of more than 50% is too strict — [positions](../member-state-positions.md#netherlands).
 
 ## Open questions
-- Does the priority survive as a legal duty, or as an option?
+- Does the priority survive as a legal duty, or as an option? The Council weakens it, the draft report makes it optional.
 - Which firms with non-European owners pass the ownership test?
 - Who pays? The proposal contains no budget for the foundry.
 
 ## History
 - **3 Jun 2026** — Commission proposal.
 - **29 Sep and 20 Oct 2026** — first Council compromise and its revision (ST 13545/26, REV 1).
-- **5 Nov, 9 Nov and 14 Dec 2026** — IMCO draft opinion, ITRE draft report, JURI opinion.
+- **5 Nov and 9 Nov 2026** — IMCO draft opinion, ITRE draft report.
+- **27 Nov 2026** — second Council compromise (ST 16380/26).
+- **14 Dec 2026** — JURI opinion.

@@ -5,7 +5,7 @@ common purchasing.
 
 ## Where it stands
 - **Commission:** a supply-chain platform for businesses, and a crisis stage activated by the Council for at most 12 months — [Commission Art 34](../../extracts/commission/COM-2026-504_monitoring-art33-36.md#article-34), [Art 39](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-39), [Art 42](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-42).
-- **Council — first compromise ST 13545/1/26 REV 1 (20 Oct 2026):** same tools with more safeguards; industry leads the platform — [ST 13545/26 Art 34](../../extracts/council/ST-13545-REV1-2026_monitoring-art33-36.md#article-34), [Art 38](../../extracts/council/ST-13545-REV1-2026_alerts-crisis-response-art37-43.md#article-38), [Art 39](../../extracts/council/ST-13545-REV1-2026_alerts-crisis-response-art37-43.md#article-39), [Art 42](../../extracts/council/ST-13545-REV1-2026_alerts-crisis-response-art37-43.md#article-42). Not an agreed position.
+- **Council — second compromise ST 16380/26 (27 Nov 2026):** same tools with more safeguards; industry leads the platform — [ST 16380/26 Art 34](https://aeur.eu/f/ot9), [Art 38](https://aeur.eu/f/ot9), [Art 39](https://aeur.eu/f/ot9), [Art 42](https://aeur.eu/f/ot9). Not an agreed position.
 - **Parliament:** no position; the ITRE draft report makes the platform optional ([Am 181](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-181), [184](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-184)) and informs Parliament at the same time as the Council ([Am 195](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-195)).
 
 ## Current law
@@ -24,6 +24,21 @@ order), common purchasing and the same fines. New are the platform and the reque
 - **Priority-rated orders** ([Commission Art 42](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-42)). For supported projects, and for firms in the Union that are under a third-country order.
   Fair price, no contractual liability, penalties up to 1.5% of daily turnover.
 - **Common purchasing** ([Commission Art 43](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-43)) at the request of two or more Member States.
+
+## Council — second compromise ST 16380/26 (27 November 2026)
+
+Cited from the [copy published by Agence Europe](https://aeur.eu/f/ot9); the text is not in the Council register. Changes compared with the first compromise:
+
+- **Platform** ([ST 16380/26 Art 34](https://aeur.eu/f/ot9)). Open *"only to undertakings that are domestic-or-partner entities"*.
+- **Preventive requests** ([ST 16380/26 Art 38](https://aeur.eu/f/ot9)). Only for information that *"has not already been obtained"*. The Industrial Alliance can be asked too. The
+  Member State is informed before a Union firm gets a request.
+- **Crisis stage** ([ST 16380/26 Art 39](https://aeur.eu/f/ot9)). Regular reports also cover *"the impact of any measures applied"*.
+- **Mandatory information** ([ST 16380/26 Art 41](https://aeur.eu/f/ot9)) *"only where the equivalent information has not already been provided"*.
+- **Priority-rated orders** ([ST 16380/26 Art 42](https://aeur.eu/f/ot9)). *"Before adopting the decision, the Commission shall inform the national competent authorities"* of the Member
+  State with the production site.
+- **Common purchasing** ([ST 16380/26 Art 43](https://aeur.eu/f/ot9)). Unchanged.
+- **Fines** ([ST 16380/26 Art 51](https://aeur.eu/f/ot9)). The ceilings for small mid-caps are fixed: €70 000 and 0.7% of daily turnover. The platform's representative can be fined up to
+  €300 000.
 
 ## Council — first compromise ST 13545/1/26 REV 1 (20 October 2026)
 
@@ -61,11 +76,13 @@ No position adopted; ITRE has not voted.
   [positions](../member-state-positions.md#netherlands).
 
 ## Open questions
-- Who may join the platform: only "domestic" firms, or every firm established in the Union?
+- Who may join the platform: only "domestic-or-partner" firms, or every firm established in the Union?
 - How do these powers relate to the defence regime in Regulation (EU) 2025/2643?
 
 ## History
 - **3 Jun 2026** — Commission proposal. One slip in the explanatory memorandum:
   [drafting quirks](../commission-proposal.md#drafting-quirks-in-the-source).
 - **29 Sep and 20 Oct 2026** — first Council compromise and its revision (ST 13545/26, REV 1).
-- **5 Nov, 9 Nov and 14 Dec 2026** — IMCO draft opinion, ITRE draft report, JURI opinion.
+- **5 Nov and 9 Nov 2026** — IMCO draft opinion, ITRE draft report.
+- **27 Nov 2026** — second Council compromise (ST 16380/26).
+- **14 Dec 2026** — JURI opinion.

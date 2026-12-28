@@ -5,7 +5,7 @@ procurement and rules for sectors at risk.
 
 ## Where it stands
 - **Commission:** Initiative continued and extended with photonics; new demand instruments; buyers in critical sectors may ask for a declaration on the origin of chips — [Commission Art 4](../../extracts/commission/COM-2026-504_chips-initiative-art3-12.md#article-4), [Art 8–10](../../extracts/commission/COM-2026-504_chips-initiative-art3-12.md#article-8), [Art 30](../../extracts/commission/COM-2026-504_supply-chain-resilience-art30-32.md#article-30).
-- **Council — first compromise ST 13545/1/26 REV 1 (20 Oct 2026):** instruments kept, with voluntary buyer groups and a fixed period for binding measures — [ST 13545/26 Art 8](../../extracts/council/ST-13545-REV1-2026_chips-initiative-art3-12.md#article-8), [Art 10](../../extracts/council/ST-13545-REV1-2026_chips-initiative-art3-12.md#article-10), [Art 32](../../extracts/council/ST-13545-REV1-2026_supply-chain-resilience-art30-32.md#article-32). Not an agreed position.
+- **Council — second compromise ST 16380/26 (27 Nov 2026):** instruments kept; a buyer who asks for the origin declaration must act on it, and a risk assessment can become mandatory — [ST 16380/26 Art 8](https://aeur.eu/f/ot9), [Art 30](https://aeur.eu/f/ot9), [Art 32](https://aeur.eu/f/ot9). Not an agreed position.
 - **Parliament:** no position; the ITRE draft report adds a First-Buyer Commitment ([Am 105](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-105)).
 
 ## Current law
@@ -24,6 +24,23 @@ no procurement rules for chips.
   declaration mandatory for specific products ([Commission Art 31](../../extracts/commission/COM-2026-504_supply-chain-resilience-art30-32.md#article-31)).
 - **Risk-prone sectors** ([Commission Art 32](../../extracts/commission/COM-2026-504_supply-chain-resilience-art30-32.md#article-32)). The Commission can designate a sector, recommend measures and, if these are not taken up, impose
   them: dual sourcing, stockpiling, diversification.
+
+## Council — second compromise ST 16380/26 (27 November 2026)
+
+Cited from the [copy published by Agence Europe](https://aeur.eu/f/ot9); the text is not in the Council register. Changes compared with the first compromise:
+
+- **Grand challenges** ([ST 16380/26 Art 7](https://aeur.eu/f/ot9)). Support for research, development and integration through *"industrial prototypes or demonstrators"*. Five
+  aims, among them leadership in *"leading-edge and mainstream semiconductor technologies"* and a shorter time to market.
+- **Accelerators** ([ST 16380/26 Art 8](https://aeur.eu/f/ot9)). "Sectors" instead of "markets"; projects may combine chips, software and applications with *"full-stack approaches"*.
+- **Annex I** ([ST 16380/26 Art 12](https://aeur.eu/f/ot9)). The Commission informs the Chips Joint Undertaking and the Board before it starts to change the technical actions.
+- **Declaration** ([ST 16380/26 Art 30](https://aeur.eu/f/ot9)). Asking stays optional. A buyer who asks *"shall include in the procurement documents at least one requirement
+  concerning the security of supply of the chips"*: a specification, a selection or award criterion, or a contract clause. The conditions of
+  Art 30(4), among them *"ancillary and non-decisive"*, are deleted. Buyers also ask where the manufacturing steps take place, if proportionate.
+- **Exceptions** ([ST 16380/26 Art 31](https://aeur.eu/f/ot9)). The 25% is measured against the *"estimated project or contract value"* and may include transition, validation
+  and compatibility costs.
+- **Risk-prone sectors** ([ST 16380/26 Art 32](https://aeur.eu/f/ot9)). Named by implementing act. Firms *"may carry out security of supply risk assessments"*; if these fall short, the
+  Commission can adopt *"a mandatory risk assessment"*. A separate implementing act can impose mitigation measures. Both have a
+  period of application. The condition that dual sourcing must be technically feasible is deleted.
 
 ## Council — first compromise ST 13545/1/26 REV 1 (20 October 2026)
 
@@ -71,4 +88,6 @@ No position adopted; ITRE has not voted.
 ## History
 - **3 Jun 2026** — Commission proposal.
 - **29 Sep and 20 Oct 2026** — first Council compromise and its revision (ST 13545/26, REV 1).
-- **5 Nov, 9 Nov and 14 Dec 2026** — IMCO draft opinion, ITRE draft report, JURI opinion.
+- **5 Nov and 9 Nov 2026** — IMCO draft opinion, ITRE draft report.
+- **27 Nov 2026** — second Council compromise (ST 16380/26).
+- **14 Dec 2026** — JURI opinion.
