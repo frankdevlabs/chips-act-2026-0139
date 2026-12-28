@@ -7,7 +7,7 @@
 | **Legal bases** | Articles 173(3) and 114 TFEU |
 | **OLP stage** | 1st reading — **proposal tabled**; Council at working-party start (COMPET.1 routing); Parliament in committee — **ITRE lead, rapporteur Oliver Schenk (EPP), draft report tabled 9 Nov 2026** (PE797.426); **no general approach, no trilogue** |
 | **Latest text** | The Commission proposal itself — **COM(2026) 504 final** (3 June 2026) · [register](sources/README.md) (no compromise text exists yet) |
-| **As of** | **15 December 2026** (= `data/tracker-state.yaml` `last_run`) |
+| **As of** | **25 December 2026** (= `data/tracker-state.yaml` `last_run`) |
 
 > Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)). Procedure is sourced from
 > [`sources/`](sources/) + [`TIMELINE.md`](TIMELINE.md); substance reflects the operative text of
@@ -54,18 +54,20 @@ been transcribed into the extracts layer; no adopted co-legislator position exis
 |---|---|---|
 | **EESC** | Mandatory consultee; no opinion page exists yet (checked 10 June 2026) | — |
 | **CoR** | Mandatory consultee (cited in the preamble); no opinion scheduled yet | — |
-| **Member States** | Semicon Coalition Declaration for a Chips Act 2.0 (27 MS, 29 Sep 2025); NL non-paper "An Integrated Approach for the EU Tech Sovereignty Package" (17 Apr 2026); **NL BNC-fiche "Chips Act 2.0"** (Kamerstuk 22 112 nr. 4407; 10 Jul 2026, published 22 Jul); **NL consultation response** on the Chips Act review (pre-legislative Have-Your-Say submission, Kamerstuk 22 112 nr. 4410; published 5 Aug 2026) — [register](sources/README.md) | NL: broadly positive on the main lines; positive on competence/subsidiarity, proportionality with caveats; presses for stronger Member-State steering via the ESB (as coordinator, not decision-maker), a less strict *domestic-undertaking* >50% test, objection to the direct Art 19 designation, clearer procurement/crisis obligations, and — from the pre-legislative consultation — a demand-side-first framing, an EU-preference procurement principle (heavily hedged), a UiD-definition fix and a "next-of-a-kind"/offtake take on the IPF status — [`docs/member-state-positions.md`](docs/member-state-positions.md) |
+| **Member States** | Semicon Coalition Declaration for a Chips Act 2.0 (27 MS, 29 Sep 2025); NL non-paper "An Integrated Approach for the EU Tech Sovereignty Package" (17 Apr 2026); **NL BNC-fiche "Chips Act 2.0"** (Kamerstuk 22 112 nr. 4407; 10 Jul 2026, published 22 Jul); **NL consultation response** on the Chips Act review (pre-legislative Have-Your-Say submission, Kamerstuk 22 112 nr. 4410; published 5 Aug 2026); **NL written-consultation report** on the Chips Act 2.0 fiche (kabinet's answers, Kamerstuk 22 112 nr. 4492; 24 Nov 2026, published 15 Dec) — [register](sources/README.md) | NL: broadly positive on the main lines; positive on competence/subsidiarity, proportionality with caveats; presses for stronger Member-State steering via the ESB (as coordinator, not decision-maker), a less strict *domestic-undertaking* >50% test, objection to the direct Art 19 designation, clearer procurement/crisis obligations, and — from the pre-legislative consultation — a demand-side-first framing, an EU-preference procurement principle (heavily hedged), a UiD-definition fix and a "next-of-a-kind"/offtake take on the IPF status. The 24 Nov written-consultation answers sharpen this: "not per se against" the Art 19 project but against its procedure-bypassing designation, a standalone Grand Challenge for next-gen chip machines in Annex I, an operational-presence + FDI-screening alternative to the >50% test, a quasi-equity UiD fix pursued with other MS, and no stricter 6-month permitting target — [`docs/member-state-positions.md`](docs/member-state-positions.md) |
 
 ## Next milestones to watch
 
 - [x] **NL BNC-fiche** on Chips Act 2.0 (dossier 22112) — delivered 10 Jul 2026 (Kamerstuk 22 112 nr. 4407), see [`docs/member-state-positions.md`](docs/member-state-positions.md)
 - [x] **NL consultation response** on the Chips Act review (pre-legislative Have-Your-Say submission) — published 5 Aug 2026 (Kamerstuk 22 112 nr. 4410; bijlage blg-1265000), see [`docs/member-state-positions.md`](docs/member-state-positions.md)
+- [x] **NL written-consultation report** on the Chips Act 2.0 fiche (kabinet's answers to 54 committee questions on COM(2026) 504) — adopted 24 Nov 2026, published 15 Dec 2026 (Kamerstuk 22 112 nr. 4492; kst-1285698), see [`docs/member-state-positions.md`](docs/member-state-positions.md)
 - [ ] **EZK quarterly report** on EU legislative negotiations Q1/Q2 2026 (same dossier-22112 batch, 5 Aug 2026) — procedural reportage covering the Chips Act 2.0 Council working-party stage; confirm reference and cite by URL if it adds a procedural fact
 - [x] **EP committee referral + rapporteur** — done: referred to **ITRE** (lead), rapporteur **Oliver Schenk** (EPP); draft report [PE797.426](sources/README.md) tabled 9 Nov 2026
 - [ ] **ITRE draft report PE797.426 — per-amendment extract** pending transcription into [`extracts/parliament/`](extracts/parliament/) (full PDF committed; ~138 pp of two-column amendments — `transcribe-parliament-extract`), then the `docs/provisions/*` + `data/positions.csv` cascade
 - [ ] **ITRE vote on the draft report** (amendment deadline passed 2 Dec 2026) and **IMCO / JURI opinions**
 - [ ] **First Presidency compromise text** in the Council (Irish Presidency, H2 2026) — would trigger the first `extracts/council/` version
-- [ ] **EESC/CoR opinions** on Chips Act 2.0 (no opinion pages yet)
+- [x] **EESC opinion** on Chips Act 2.0 — adopted 21 Oct 2026 (EESC 2026-01180; INT/1127), see [`docs/advisory/EESC-2026-01180.md`](docs/advisory/EESC-2026-01180.md)
+- [ ] **CoR opinion** on Chips Act 2.0 (mandatory consultee; no HIS opinion row yet)
 - [ ] **Commission call for AI Gigafactories** (announced for July 2026 — package-level demand-side signal)
 - [ ] Indicative political-agreement window **~Q2 2027** per the Joint Roadmap "One Europe, One Market" — political planning, not a legal deadline
 - [ ] Watch-item: the **open foundry strategic project (Art 19)** and the investment figures circulating in secondary reporting (e.g. ~€120bn chips investment, ~€30bn foundry) — treat as indicative until confirmed in SWD(2026) 504/the financing instruments
