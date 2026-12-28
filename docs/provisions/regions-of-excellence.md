@@ -5,7 +5,7 @@ the label is worth.
 
 ## Where it stands
 - **Commission:** a label for regions with an investment plan, awarded by implementing act; no budget attached — [Commission Art 26](../../extracts/commission/COM-2026-504_regions-of-excellence-art26-29.md#article-26), [Art 27](../../extracts/commission/COM-2026-504_regions-of-excellence-art26-29.md#article-27).
-- **Council — first compromise ST 13545/1/26 REV 1 (20 Oct 2026):** several regions can apply together, and a developed ecosystem is not required — [ST 13545/26 Art 26](../../extracts/council/ST-13545-REV1-2026_regions-of-excellence-art26-29.md#article-26), [Art 28](../../extracts/council/ST-13545-REV1-2026_regions-of-excellence-art26-29.md#article-28). Not an agreed position.
+- **Council — second compromise ST 16380/26 (27 Nov 2026):** regions from different Member States can apply together, and a developed ecosystem is not required — [ST 16380/26 Art 26](https://aeur.eu/f/ot9), [Art 28](https://aeur.eu/f/ot9). Not an agreed position.
 - **Parliament:** no position; the ITRE draft report adds competitive calls at least every three years, open to regions without a label ([Am 170](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-170)).
 
 ## Current law
@@ -18,6 +18,17 @@ The 2023 Act has no regional layer.
 - **Investment plan** ([Commission Art 27](../../extracts/commission/COM-2026-504_regions-of-excellence-art26-29.md#article-27)) with a shared long-term vision on land, energy, skills and permits.
 - **Assessment** ([Commission Art 28](../../extracts/commission/COM-2026-504_regions-of-excellence-art26-29.md#article-28)) within three months, on the quality of the plan and the commitment of the authorities.
 - **Network** ([Commission Art 29](../../extracts/commission/COM-2026-504_regions-of-excellence-art26-29.md#article-29)) of labelled regions.
+
+## Council — second compromise ST 16380/26 (27 November 2026)
+
+Cited from the [copy published by Agence Europe](https://aeur.eu/f/ot9); the text is not in the Council register. Changes compared with the first compromise:
+
+- **Applicants** ([ST 16380/26 Art 26](https://aeur.eu/f/ot9)). Also *"one or more regional authorities from more than one Member State"*, jointly and with the endorsement of
+  all Member States concerned.
+- **Plan** ([ST 16380/26 Art 27](https://aeur.eu/f/ot9)). One plan for a joint application, with *"a coherent cross-border strategy"* and the added value of the cooperation. The
+  Commission publishes the format and the assessment criteria.
+- **Duration** ([ST 16380/26 Art 28](https://aeur.eu/f/ot9)). The label lasts as long as the strategic vision in the plan, unless the Commission decides otherwise.
+- **Funding** ([ST 16380/26 Art 26](https://aeur.eu/f/ot9)). Unchanged: the label *"may be considered"* in Union funding programmes.
 
 ## Council — first compromise ST 13545/1/26 REV 1 (20 October 2026)
 
@@ -50,9 +61,11 @@ No position adopted; ITRE has not voted.
 
 ## Open questions
 - Does the label give an advantage in Union funding?
-- Can regions from different Member States apply together? The Council text says no.
+- Do cross-border applications survive? The second Council text allows them; the proposal does not mention them.
 
 ## History
 - **3 Jun 2026** — Commission proposal.
 - **29 Sep and 20 Oct 2026** — first Council compromise and its revision (ST 13545/26, REV 1).
-- **5 Nov, 9 Nov and 14 Dec 2026** — IMCO draft opinion, ITRE draft report, JURI opinion.
+- **5 Nov and 9 Nov 2026** — IMCO draft opinion, ITRE draft report.
+- **27 Nov 2026** — second Council compromise (ST 16380/26).
+- **14 Dec 2026** — JURI opinion.

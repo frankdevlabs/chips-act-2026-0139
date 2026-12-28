@@ -182,12 +182,13 @@ documents:
     body: Council
     date: 2026-11-27
     limite: true
-    url: https://data.consilium.europa.eu/doc/document/CM-5401-2026-REV-1/en/pdf
+    url: https://aeur.eu/f/ot9
     access: cite-only
     notes: >-
-      Text not public: the register does not serve it. Number per the agenda of the working party of 14
-      December 2026 (CM 5401/1/26 REV 1, linked here); date per WK 18508/2026. Ask for access or retry
-      when the register opens it.
+      Link-only, no copy committed. The Council register does not serve it (404 on 28 December 2026); the
+      link is the copy published by Agence Europe (Europe Daily Bulletin 13997, 5 December 2026,
+      article 16). 220 pages, all three pillars. Also listed on the agenda of the working party of 14 December 2026
+      (CM 5401/1/26 REV 1). Transcribe when the register opens it.
 
   - id: OEIL-2026-0139
     title: "Procedure file 2026/0139(COD) — Chips Act 2.0"

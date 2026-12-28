@@ -5,7 +5,7 @@ visibly: 6, 10 or 12 months.
 
 ## Where it stands
 - **Commission:** at most 12 months from a complete application, through one national one stop shop — [Commission Art 21](../../extracts/commission/COM-2026-504_permitting-art21-25.md#article-21), [Art 22](../../extracts/commission/COM-2026-504_permitting-art21-25.md#article-22).
-- **Council — first compromise ST 13545/1/26 REV 1 (20 Oct 2026):** 12 months kept, plus an extension of up to six months — [ST 13545/26 Art 21](../../extracts/council/ST-13545-REV1-2026_permitting-art21-25.md#article-21). Not an agreed position.
+- **Council — second compromise ST 16380/26 (27 Nov 2026):** 12 months kept, plus an extension of up to six months; one digital access point for all information — [ST 16380/26 Art 21](https://aeur.eu/f/ot9), [Art 22](https://aeur.eu/f/ot9). Not an agreed position.
 - **Parliament:** no position; the ITRE draft report asks for six months ([Am 145](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-145)), the IMCO draft opinion for ten ([IMCO Am 37](../../extracts/parliament/IMCO-PA-797554_draft-opinion.md#amendment-37)).
 
 ## Current law
@@ -23,6 +23,19 @@ no time limit and no single application.
 
 The Commission's reasoning: permits in the EU take on average 7.5 months longer than elsewhere, and each year of delay adds
 about 5% to the cost of a plant ([digest](../commission-proposal.md)).
+
+## Council — second compromise ST 16380/26 (27 November 2026)
+
+Cited from the [copy published by Agence Europe](https://aeur.eu/f/ot9); the text is not in the Council register. Changes compared with the first compromise:
+
+- **Time limit** ([ST 16380/26 Art 21](https://aeur.eu/f/ot9)). Unchanged: 12 months from the confirmation of completeness, extension *"by a maximum of six months"*.
+- **Digital single access point** ([ST 16380/26 Art 22](https://aeur.eu/f/ot9)). The new name for the single point of contact: *"a communication interface between competent
+  authorities and the permit applicant"*, set up or offered through existing structures. The power to decide does not move.
+- **Completeness** ([ST 16380/26 Art 22](https://aeur.eu/f/ot9)). The competent authority answers within 45 days of the first submission. After an addition it has 30 days to
+  ask for outstanding information.
+- **No single application any more** ([ST 16380/26 Art 22](https://aeur.eu/f/ot9), [Art 24](https://aeur.eu/f/ot9)). The rule on one procedure based on one application is deleted. In its place comes *"a single
+  submission of information required to apply for all permits"*, with later additions where needed.
+- **No duplicate studies** ([ST 16380/26 Art 24a](https://aeur.eu/f/ot9)). The rule of the former Art 23 moves here.
 
 ## Council — first compromise ST 13545/1/26 REV 1 (20 October 2026)
 
@@ -63,3 +76,4 @@ No position adopted; ITRE has not voted.
 - **3 Jun 2026** — Commission proposal.
 - **29 Sep and 20 Oct 2026** — first Council compromise and its revision (ST 13545/26, REV 1).
 - **5 Nov and 9 Nov 2026** — IMCO draft opinion, ITRE draft report.
+- **27 Nov 2026** — second Council compromise (ST 16380/26).

@@ -31,12 +31,16 @@ The European Semiconductor Board stays (Arts 44–47). An Industrial Alliance fo
 
 ## What the Council text changes
 
-Revised first compromise text, 20 October 2026. Not an agreed position. A second text exists but is not public.
+Second compromise text, 27 November 2026 ([copy published by Agence Europe](https://aeur.eu/f/ot9)). Not an agreed position.
 
-- **The open foundry stays first, but not at the expense of the rest.** The separate article is gone.
+- **The open foundry becomes one priority among others**, and only if it is feasible and can stand on its own economically. The
+  separate article is gone.
 - **Permits:** 12 months stays, with a possible extension of six months.
-- **A wider circle of European firms.** Holders of a recognised status also count as European.
-- **Less compulsion.** The platform is led by industry; information requests come only when other sources fall short.
+- **A wider circle of firms.** Partner firms, holders of a recognised status and participants in a chip IPCEI count along with
+  European ones.
+- **Firmer rules for buyers.** Asking for a declaration on the origin of chips stays optional, but a buyer who asks must act on it.
+- **Regions can apply for the label across borders.**
+- **Fewer information duties.** The platform is led by industry; information requests come only when other sources fall short.
 
 ## What the Parliament drafts change
 
