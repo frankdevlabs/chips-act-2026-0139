@@ -7,7 +7,7 @@
 | **Legal bases** | Articles 173(3) and 114 TFEU |
 | **OLP stage** | 1st reading — **proposal tabled**; Council at working-party start (COMPET.1 routing); Parliament in committee — **ITRE lead, rapporteur Oliver Schenk (EPP), draft report tabled 9 Nov 2026** (PE797.426); **no general approach, no trilogue** |
 | **Latest text** | The Commission proposal itself — **COM(2026) 504 final** (3 June 2026) · [register](sources/README.md) (no compromise text exists yet) |
-| **As of** | **25 December 2026** (= `data/tracker-state.yaml` `last_run`) |
+| **As of** | **28 December 2026** (= `data/tracker-state.yaml` `last_run`) |
 
 > Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)). Procedure is sourced from
 > [`sources/`](sources/) + [`TIMELINE.md`](TIMELINE.md); substance reflects the operative text of
