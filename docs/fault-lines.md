@@ -13,7 +13,8 @@
   - The Netherlands is not against the project, but against naming it in the law. ESIA warns that it must not crowd out
     other projects.
 - **Who is European enough?** The test decides who can get a status, join the platform and count in tenders ([Commission Art 2](../extracts/commission/COM-2026-504_general-provisions-art1-2.md#article-2), [ST 16380/26 Art 2](https://aeur.eu/f/ot9)).
-  - The Council speaks of "domestic-or-partner" entities. It and the draft report accept firms that already hold a recognised
+  - The Council speaks of "domestic-or-partner" entities. Any entity under the law of a Member State counts, without an
+    ownership test ([ST 16380/26 Art 2(31) and (34)](https://aeur.eu/f/ot9)). The Council and the draft report also accept firms that already hold a recognised
     status ([ST 16380/26 Art 2(31)](https://aeur.eu/f/ot9), [Am 40](../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-40)).
   - Tabled: remove the routes for trading partners ([Am 435](../extracts/parliament/ITRE-AM-798662_amendments-227-524.md#amendment-435), [439](../extracts/parliament/ITRE-AM-798662_amendments-227-524.md#amendment-439)), or tie them to reciprocity ([Am 436](../extracts/parliament/ITRE-AM-798662_amendments-227-524.md#amendment-436)).
   - The Netherlands finds the 50% ownership test too strict and looks at presence in the EU plus an investment screening.
