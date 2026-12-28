@@ -194,3 +194,32 @@ documents:
       see docs/member-state-positions.md. A separate dossier-22112 item published the same day (an EZK
       quarterly report on EU legislative negotiations Q1/Q2 2026) is procedural reportage, tracked as a
       watch note — not registered here.
+
+  - id: EESC-2026-01180
+    title: "European Economic and Social Committee opinion on the Chips Act 2.0 (COM(2026) 504) — INT/1127"
+    body: EESC
+    date: 2026-10-21
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/HIS/?uri=CELEX:52026PC0504
+    register: ST 15512/26 (Council transmission to delegations, 6 November 2026)
+    mirror: https://data.consilium.europa.eu/doc/document/ST-15512-2026-INIT/en/pdf
+    local: sources/advisory/EESC-2026-01180_opinion-chips-act-2_2026-10-21.pdf
+    access: public-via-register
+    lead_source: >-
+      Surfaced by the daily tracker (T1-03 — EUR-Lex Chips Act 2.0 procedure history / HIS page) as
+      GitHub issue #40, detected 2026-12-08: a new "Opinions" step appeared for 2026/0139(COD). The
+      EUR-Lex HIS page is AWS-WAF-blocked to plain clients; metadata confirmed via the headless-browser
+      fetcher and the operative text obtained from the Council transmission (see docs/triage/2026-12-08-issue-40.md).
+    notes: >-
+      The mandatory-consultee opinion of the EESC on COM(2026) 504, the Chips Act 2.0 proposal this repo
+      tracks (2026/0139) — NOT the sibling CADA (2026/0138). Adopted at EESC plenary session 609 on
+      21 October 2026 (document EESC-2026-01180-00-00-AC-TRA, EN, 8 pp; President Séamus Boland). File
+      INT/1127, Section for the Single Market, Production and Consumption; rapporteur Gonçalo Lobo Xavier
+      (Gr. I), co-rapporteur Dirk Bergrath (Gr. II). The committed PDF is Council document ST 15512/26
+      (6 November 2026, COMPET.1), which forwards the adopted opinion to Council delegations and
+      reproduces the full English text — obtained from the Council register (the EESC/EUR-Lex copies are
+      WAF-blocked / not separately committed). Broadly supportive — welcomes the proposal as a timely
+      evolution of the original Chips Act — with 15 recommendations stressing social conditionalities on
+      public funding, a whole-value-chain (incl. mature-node) approach, SME access, demand-side
+      instruments, proportionate crisis powers, non-fragmenting coordinated financing, skills/social
+      dialogue and accountable governance. Digest: docs/advisory/EESC-2026-01180.md.
