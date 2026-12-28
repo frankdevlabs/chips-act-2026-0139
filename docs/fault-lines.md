@@ -44,6 +44,10 @@
   Industry pushes the other way: ESIA (14 Sep 2026 position) calls for a **six-month** target and a
   Europe-wide **digital one-stop shop**, and to *simplify* procedures rather than merely shorten the
   formal timeline — see [`stakeholders.md`](stakeholders.md).
+  Early EP-side signals point the other way: at the ESIA Eindhoven visit (11 Dec 2026) shadow rapporteur
+  Groothuis (Renew) framed the Act's success as *"months of reduction of permitting"* and Ecke (S&D) called
+  to *"accelerate permitting and state aid approvals across the entire value chain"* — informal remarks, not
+  a tabled position (see [`stakeholders.md`](stakeholders.md)).
 - **Scope of crisis-stage powers** ([crisis-response](provisions/crisis-response.md)) — mandatory
   information requests backed by fines (Arts 41, 51), **priority-rated orders** overriding private
   contracts (Art 42) and Commission-led **common purchasing** (Art 43) were the most contested part
@@ -62,6 +66,9 @@
   demand instruments (not top-down Commission/Chips-JU design), that **design porting** be a co-funded
   demand-side instrument, and that procurement requirements stay technology-neutral and
   administratively light — see [`stakeholders.md`](stakeholders.md).
+  duties. Shadow rapporteur Ecke (S&D) has signalled the demand side as a priority — boosting demand by
+  *"strengthening links between the European semiconductor sector and downstream industries"* (ESIA
+  Eindhoven visit, 11 Dec 2026; see [`stakeholders.md`](stakeholders.md)).
 - **"Domestic undertaking" gatekeeping** — ESTI status, strategic projects and the B2B Platform are
   reserved to "domestic undertakings" (EU seat/ownership-and-control, extended to FTA/GPA partners,
   Art 2(31)); how this sits with non-EU manufacturers invested in the EU under the 2023 Act
