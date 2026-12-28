@@ -27,11 +27,10 @@ AWS-WAF JS challenge to all non-browser clients (PDF *and* DOCX), so `curl`/WebF
 Obtain the file via a real browser download (which solves the challenge) or a non-WAF mirror, commit
 it to `sources/parliament/`, then transcribe.
 
-## How to read the PDF (primary: the Read tool)
-The **primary** transcription method is to **Read the committed PDF directly with Claude Code's Read
-tool** — it renders the PDF pages, so the two-column amendment tables, the target references, and the
-*Justification* blocks are legible without any extra tooling. Read the cover page first to fix
-metadata, then the amendment pages. This is the method used in practice.
+## How to read the PDF (primary: `ep_amendments.py`)
+`.claude/skills/transcribe-parliament-extract/ep_amendments.py` splits the two columns and emits one block per
+amendment. Its count must equal the range on the cover page. **Read** the cover page for the metadata and check a
+sample against the PDF: the first and last amendment, a deletion, a new provision, one across a page break.
 
 > **No-pip / no-pymupdf caveat.** The `render_pdf.py` driver (page-image cross-check) needs `pymupdf`
 > (`fitz`), which is often unavailable on the host. Treat it as an **optional cross-check only, if

@@ -48,7 +48,33 @@ and **not** the operative text: **do not create an extract.** Register metadata 
 `pending_operative_text: true` (see `register-document` and `resolve-tracker-issue`), so the tracker
 re-surfaces it.
 
-## Reading the PDF — the Read tool is the primary path
+## `ep_amendments.py` — parse the two-column amendment tables
+
+Reads the PDF's word boxes (`pdftotext -bbox`), splits the two columns at the table gutter and emits one
+guide-format block per amendment (heading, `<a id="amendment-N">`, Target, Action, both columns,
+Justification; Author on AM documents). For two-column amendment tables it **replaces the manual
+transcription in step 3** — never retype amendment text.
+
+```bash
+PA=.claude/skills/transcribe-parliament-extract/ep_amendments.py
+python3 $PA "<source.pdf>" --stats               # JSON: count, range, gaps, actions — compare with the cover/PDF
+python3 $PA "<source.pdf>" --sections --strict --out /tmp/body.md   # body with "## …" headings per part
+python3 $PA "<source.pdf>" --json                # parsed amendments (n, page, target, action, left, right)
+```
+
+`--first/--last` limit the page range. `--strict` exits 2 on a numbering gap, duplicate, empty Amendment
+column or missing target (exit 2 also when nothing parses; 3 = usage). What it does **not** do:
+- **No bold/italic.** EP emphasis marking is not reproduced; the two columns diff against each other.
+- **No header, short justification, procedure page or cross-references** — write those by hand (step 5).
+- **It can be wrong.** Always spot-check a sample against the PDF (first, last, a deletion, a new
+  provision, a long list, one with footnotes, one across a page break) with `render_pdf.py` or
+  `pdftotext -layout`.
+- **Run-on at the end of AD/PA documents.** The last amendment can swallow the annex / procedure / roll-call
+  pages that follow it (seen on JURI-AD-789142 Am 69 and IMCO-AD-789877 Am 113): cut it at the end of the
+  table and re-check its Action.
+
+
+## Reading the PDF — cover page, metadata and spot-checks
 
 The committed PDF is read with **Claude Code's Read tool**, which renders the PDF pages directly. This
 is the workflow in practice:
@@ -59,8 +85,8 @@ is the workflow in practice:
    document number (e.g. PE-number), rapporteur, date, the interinstitutional file (must match this
    repo's `file_id` from `tracker.yaml` — guard against a `keep_apart` sibling file), and which lead
    committee it feeds.
-3. **Read the amendment pages** (Read tool) and transcribe each amendment's two-column table faithfully
-   (Commission text + Amendment), plus its target reference and *Justification*.
+3. **Extract the amendments** with `ep_amendments.py` and check the count against the cover page; read a sample of
+   pages next to the output.
 4. **Read the matching `../commission/` (and `../council/`) anchors** for the same articles so you can
    cross-link and so the diff lines up.
 5. Write `extracts/parliament/<DOC-ID>_<short-desc>.md` per the guide: header blockquote (committee +

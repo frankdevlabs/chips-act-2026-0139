@@ -119,6 +119,76 @@ documents:
       Future Presidency compromise texts on this file will appear as new ST numbers — watch this
       register stream.
 
+  - id: ST-13545-2026
+    title: "First Presidency compromise text on the Chips Act 2.0 — Pillars I and II (ST 13545/26)"
+    body: Council
+    date: 2026-09-29
+    limite: true
+    url: https://data.consilium.europa.eu/doc/document/ST-13545-2026-INIT/en/pdf
+    local: sources/council/ST-13545-2026_first-presidency-compromise-pillars-1-2_2026-09-29.pdf
+    access: public-via-register
+    notes: >-
+      144 pp. Prepared for the Working Party on Competitiveness and Growth (Industry) of 7 October 2026.
+      Superseded by REV 1, which repeats Pillars I and II and adds Pillar III. No separate extract.
+
+  - id: ST-13545-2026-REV-1
+    title: "First Presidency compromise text, revised — all three pillars (ST 13545/1/26 REV 1)"
+    body: Council
+    date: 2026-10-20
+    limite: true
+    url: https://data.consilium.europa.eu/doc/document/ST-13545-2026-REV-1/en/pdf
+    local: sources/council/ST-13545-2026-REV-1_first-presidency-compromise-all-pillars_2026-10-20.pdf
+    access: public-via-register
+    notes: >-
+      208 pp. Latest Council text that is public. Articles 1–60, Annexes and recitals; prepared for the
+      Working Party on Competitiveness and Growth (Industry) of 29 October 2026. A Presidency working
+      text, not a Council position. Extracts: extracts/council/ST-13545-REV1-2026_*.md.
+
+  - id: WK-14980-2026
+    title: "Presidency explanatory note to the first compromise text — Pillars I and II (WK 14980/2026)"
+    body: Council
+    date: 2026-09-29
+    limite: true
+    url: https://data.consilium.europa.eu/doc/document/WK-14980-2026-INIT/en/pdf
+    local: sources/council/WK-14980-2026_explanatory-note-pillars-1-2_2026-09-29.pdf
+    access: public-via-register
+    notes: >-
+      Explains the changes in ST 13545/26 article by article.
+
+  - id: WK-16215-2026
+    title: "Presidency explanatory note to the revised first compromise text (WK 16215/2026)"
+    body: Council
+    date: 2026-10-20
+    limite: true
+    url: https://data.consilium.europa.eu/doc/document/WK-16215-2026-INIT/en/pdf
+    local: sources/council/WK-16215-2026_explanatory-note-all-pillars_2026-10-20.pdf
+    access: public-via-register
+    notes: >-
+      Explains the changes in ST 13545/1/26 REV 1: Pillar III and the final provisions.
+
+  - id: WK-18508-2026
+    title: "Presidency flash note for December 2026 — Industry Working Party (WK 18508/2026)"
+    body: Council
+    date: 2026-11-27
+    limite: true
+    url: https://data.consilium.europa.eu/doc/document/WK-18508-2026-INIT/en/pdf
+    access: cite-only
+    notes: >-
+      Link-only. Announces the second compromise text (dated 27 November 2026) and its examination on 7,
+      8 and 14 December 2026, the last meetings under the Irish Presidency.
+
+  - id: ST-16380-2026
+    title: "Second Presidency compromise text on the Chips Act 2.0 (ST 16380/26)"
+    body: Council
+    date: 2026-11-27
+    limite: true
+    url: https://data.consilium.europa.eu/doc/document/CM-5401-2026-REV-1/en/pdf
+    access: cite-only
+    notes: >-
+      Text not public: the register does not serve it. Number per the agenda of the working party of 14
+      December 2026 (CM 5401/1/26 REV 1, linked here); date per WK 18508/2026. Ask for access or retry
+      when the register opens it.
+
   - id: OEIL-2026-0139
     title: "Procedure file 2026/0139(COD) — Chips Act 2.0"
     body: Parliament
@@ -126,23 +196,15 @@ documents:
     limite: false
     url: https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0139(COD)
     notes: >-
-      Parliament procedure file — link-only, no committed file. Referred to ITRE as lead committee;
-      rapporteur Oliver Schenk (EPP) appointed; first ITRE draft report (PE797.426) tabled 9 Nov 2026
-      (registered as ITRE-PR-797426).
-      (registered as ITRE-PR-797426); committee amendments to it tabled (amendment deadline 2 Dec 2026),
-      the 227–524 block registered as ITRE-AM-798662.
-      (registered as ITRE-PR-797426); committee amendments to it tabled (amendment deadline 2 Dec 2026),
-      the 227–524 block registered as ITRE-AM-798662 and the 525–861 block as ITRE-AM-798762.
-      (registered as ITRE-PR-797426); committee amendments to it tabled (amendment deadline 2 Dec 2026),
-      the 227–524 block registered as ITRE-AM-798662, the 525–861 block as ITRE-AM-798762 and the
-      862–1194 block as ITRE-AM-798763 (the flagged 227–1194 range is now complete).
+      Parliament procedure file — link-only. Lead committee ITRE, rapporteur Oliver Schenk (EPP);
+      opinions IMCO (Paulius Saudargas, EPP) and JURI (Maravillas Abadía Jover, EPP); BUDG gives none.
+      Referral announced 14 September 2026.
 
   - id: ITRE-PR-797426
     title: "ITRE draft report on the Chips Act 2.0 proposal (COM(2026) 504) — rapporteur Oliver Schenk (PE797.426v01-00)"
     body: Parliament
     date: 2026-11-09
     limite: false
-    pending_operative_text: true
     url: https://www.europarl.europa.eu/doceo/document/ITRE-PR-797426_EN.pdf
     local: sources/parliament/ITRE-PR-797426_schenk-draft-report_2026-11-09.pdf
     lead_source: >-
@@ -160,18 +222,15 @@ documents:
       (passed). 146 pp: the draft legislative resolution with the rapporteur's amendments (pp. 5–143),
       an explanatory statement (pp. 143–144) and the Annex: Declaration of Input (pp. 145–146).
       Operative text retrieved via the shared fetcher (fetch_blocked_doc.py browser tier solves the
-      doceo AWS-WAF) and committed in full. **pending_operative_text: the full PDF is committed and
-      public, but the per-amendment extract is NOT yet built** — the ~138 pp of dense two-column
-      amendments are a dedicated transcribe-parliament-extract job (see the triage plan). When the
-      extract is produced, cascade to docs/provisions/*, data/positions.csv and docs/what-changed.md
-      and clear this flag.
+      doceo AWS-WAF) and committed in full.
+      Contains the rapporteur's Amendments 1–226; the committee members' amendments continue at 227.
+      Extract: extracts/parliament/ITRE-PR-797426_draft-report.md.
 
   - id: ITRE-AM-798662
     title: "ITRE amendments 227–524 to the Chips Act 2.0 draft report (SCHENK, PE797.426) — PE798.662v01-00"
     body: Parliament
     date: 2026-12-07
     limite: false
-    pending_operative_text: true
     url: https://www.europarl.europa.eu/doceo/document/ITRE-AM-798662_EN.pdf
     local: sources/parliament/ITRE-AM-798662_amendments-227-524-schenk-draft-report_2026-12-07.pdf
     lead_source: >-
@@ -187,20 +246,14 @@ documents:
       207 pp; the range opens at Amendment 227 (Recital 2) and closes at Amendment 524 (Article 4 §4b
       new), tabled by MEPs across political groups. Operative text retrieved via the shared fetcher
       (fetch_blocked_doc.py browser tier solves the doceo AWS-WAF) and committed in full.
-      **pending_operative_text: the full PDF is committed and public, but the per-amendment extract is
-      NOT yet built** — 298 tabled amendments over 207 pp are a dedicated transcribe-parliament-extract
-      job (see the triage plan). When the extract is produced, cascade to docs/provisions/*,
-      data/positions.csv and docs/what-changed.md and clear this flag.
-      Companion: the set begins at 227, so a lower "AMENDMENTS 1–226" block is tabled separately under
-      its own PE number — not yet flagged/registered; retrieve via fetch_blocked_doc.py when surfaced.
-      The upper "AMENDMENTS 525–861" block is registered as ITRE-AM-798762.
+      Amendments 1–226 are the rapporteur's own, in the draft report ITRE-PR-797426.
+      Extract: extracts/parliament/ITRE-AM-798662_amendments-227-524.md.
 
   - id: ITRE-AM-798762
     title: "ITRE amendments 525–861 to the Chips Act 2.0 draft report (SCHENK, PE797.426) — PE798.762v01-00"
     body: Parliament
     date: 2026-12-07
     limite: false
-    pending_operative_text: true
     url: https://www.europarl.europa.eu/doceo/document/ITRE-AM-798762_EN.pdf
     local: sources/parliament/ITRE-AM-798762_amendments-525-861-schenk-draft-report_2026-12-07.pdf
     lead_source: >-
@@ -217,21 +270,14 @@ documents:
       Amendment 861 (new fast-track-permitting single-instance-court paragraph), tabled by MEPs across
       political groups. Operative text retrieved via the shared fetcher (fetch_blocked_doc.py browser
       tier solves the doceo AWS-WAF) and committed in full.
-      **pending_operative_text: the full PDF is committed and public, but the per-amendment extract is
-      NOT yet built** — 337 tabled amendments over 191 pp are a dedicated transcribe-parliament-extract
-      job (see the triage plan). When the extract is produced, cascade to docs/provisions/*,
-      data/positions.csv and docs/what-changed.md and clear this flag.
-      Third tabled-amendment tranche; with ITRE-AM-798662 (227–524) this completes the flagged 227–861
-      range. The companion "AMENDMENTS 1–226" block is still tabled separately under its own PE number —
-      not yet flagged/registered; retrieve via fetch_blocked_doc.py when surfaced.
-      The upper "AMENDMENTS 862–1194" block is registered as ITRE-AM-798763.
+      Amendments 1–226 are the rapporteur's own, in the draft report ITRE-PR-797426.
+      Extract: extracts/parliament/ITRE-AM-798762_amendments-525-861.md.
 
   - id: ITRE-AM-798763
     title: "ITRE amendments 862–1194 to the Chips Act 2.0 draft report (SCHENK, PE797.426) — PE798.763v01-00"
     body: Parliament
     date: 2026-12-07
     limite: false
-    pending_operative_text: true
     url: https://www.europarl.europa.eu/doceo/document/ITRE-AM-798763_EN.pdf
     local: sources/parliament/ITRE-AM-798763_amendments-862-1194-schenk-draft-report_2026-12-07.pdf
     lead_source: >-
@@ -248,14 +294,73 @@ documents:
       closes at Amendment 1194 (Annex 6a new — critical digital equipment and semiconductor components),
       tabled by MEPs across political groups. Operative text retrieved via the shared fetcher
       (fetch_blocked_doc.py browser tier solves the doceo AWS-WAF) and committed in full.
-      **pending_operative_text: the full PDF is committed and public, but the per-amendment extract is
-      NOT yet built** — 333 tabled amendments over 199 pp are a dedicated transcribe-parliament-extract
-      job (see the triage plan). When the extract is produced, cascade to docs/provisions/*,
-      data/positions.csv and docs/what-changed.md and clear this flag.
-      Third and final flagged tabled-amendment tranche; with ITRE-AM-798662 (227–524) and
-      ITRE-AM-798762 (525–861) this completes the flagged 227–1194 range. The companion "AMENDMENTS
-      1–226" block is still tabled separately under its own PE number — not yet flagged/registered;
-      retrieve via fetch_blocked_doc.py when surfaced.
+      Amendments 1–226 are the rapporteur's own, in the draft report ITRE-PR-797426.
+      Extract: extracts/parliament/ITRE-AM-798763_amendments-862-1194.md.
+
+  - id: JURI-PA-797386
+    title: "JURI draft opinion on the Chips Act 2.0 — rapporteur Maravillas Abadía Jover (PE797.386v01-00)"
+    body: Parliament
+    date: 2026-10-21
+    limite: false
+    url: https://www.europarl.europa.eu/doceo/document/JURI-PA-797386_EN.pdf
+    local: sources/parliament/JURI-PA-797386_abadia-jover-draft-opinion_2026-10-21.pdf
+    notes: >-
+      Amendments 1–64. Superseded by the adopted opinion JURI-AD-797386. Extract:
+      extracts/parliament/JURI-PA-797386_draft-opinion.md.
+
+  - id: JURI-AM-797677
+    title: "JURI amendments 65–191 to the draft opinion (PE797.677v01-00)"
+    body: Parliament
+    date: 2026-11-12
+    limite: false
+    url: https://www.europarl.europa.eu/doceo/document/JURI-AM-797677_EN.pdf
+    local: sources/parliament/JURI-AM-797677_amendments-65-191-draft-opinion_2026-11-12.pdf
+    notes: >-
+      127 amendments. Extract: extracts/parliament/JURI-AM-797677_amendments-65-191.md.
+
+  - id: JURI-AD-797386
+    title: "JURI opinion on the Chips Act 2.0, adopted (PE797.386v02-00)"
+    body: Parliament
+    date: 2026-12-14
+    limite: false
+    url: https://www.europarl.europa.eu/doceo/document/JURI-AD-797386_EN.pdf
+    local: sources/parliament/JURI-AD-797386_adopted-opinion_2026-12-14.pdf
+    notes: >-
+      Adopted 14 December 2026 by 15 votes for, 0 against, 3 abstentions; 103 amendments. An opinion to
+      ITRE, not a position of Parliament. Extract:
+      extracts/parliament/JURI-AD-797386_committee-opinion.md.
+
+  - id: IMCO-PA-797554
+    title: "IMCO draft opinion on the Chips Act 2.0 — rapporteur Paulius Saudargas (PE797.554v02-00)"
+    body: Parliament
+    date: 2026-11-05
+    limite: false
+    url: https://www.europarl.europa.eu/doceo/document/IMCO-PA-797554_EN.pdf
+    local: sources/parliament/IMCO-PA-797554_saudargas-draft-opinion_2026-11-05.pdf
+    notes: >-
+      Amendments 1–60. Extract: extracts/parliament/IMCO-PA-797554_draft-opinion.md.
+
+  - id: IMCO-AM-797688
+    title: "IMCO amendments 61–313 to the draft opinion (PE797.688v01-00)"
+    body: Parliament
+    date: 2026-11-18
+    limite: false
+    url: https://www.europarl.europa.eu/doceo/document/IMCO-AM-797688_EN.pdf
+    local: sources/parliament/IMCO-AM-797688_amendments-61-313-draft-opinion_2026-11-18.pdf
+    notes: >-
+      253 amendments. Extract: extracts/parliament/IMCO-AM-797688_amendments-61-313.md.
+
+  - id: IMCO-TIMETABLE-2026-11
+    title: "IMCO legislative timetable, November 2026"
+    body: Parliament
+    date: 2026-11-01
+    limite: false
+    url: https://www.europarl.europa.eu/telastatic/cmsdata/313474/November_2026.pdf
+    access: cite-only
+    notes: >-
+      Link-only. Lists the IMCO opinion on the Chips Act 2.0 (IMCO/10/05881): draft opinion and amendments
+      considered 30 November / 1 December 2026, committee vote 25/26 January 2027. No ITRE dates. The
+      document carries a month, not a day; the first of the month is used here.
 
   - id: NL-NONPAPER-2026-04-17
     title: "Non-paper by the Netherlands — 'An Integrated Approach for the EU Tech Sovereignty Package' (Sovereign Tech Stack)"
@@ -351,6 +456,20 @@ documents:
       public funding, a whole-value-chain (incl. mature-node) approach, SME access, demand-side
       instruments, proportionate crisis powers, non-fragmenting coordinated financing, skills/social
       dialogue and accountable governance. Digest: docs/advisory/EESC-2026-01180.md.
+
+  - id: CDR-2440-2026
+    title: "European Committee of the Regions opinion on the Chips Act 2.0 (CDR 2440/2026)"
+    body: CoR
+    date: 2026-12-02
+    limite: false
+    url: https://www.cor.europa.eu/en/our-work/opinions/cdr-2440-2026
+    access: cite-only
+    notes: >-
+      Link-only: the document server did not return the text on 28 December 2026. Adopted at the plenary
+      session of 2 December 2026; rapporteur Thomas Schmidt (DE/EPP). Summary per the CoR press release
+      of 3 December 2026:
+      https://www.cor.europa.eu/en/news/chips-act-20-regions-push-development-strong-regional-semiconductor-hubs
+
   - id: NL-SO-22112-4492
     title: "Verslag van een schriftelijk overleg over het fiche Chips Act 2.0 — Netherlands government answers on COM(2026) 504 (Kamerstuk 22 112, nr. 4492)"
     body: Netherlands
