@@ -37,7 +37,7 @@ Cited from the [copy published by Agence Europe](https://aeur.eu/f/ot9); the tex
   economic viability of such a project and to the advancement of other priority areas across the semiconductor value chain"*.
   The definition of an open foundry and the clause on buyers are deleted.
 - **Domestic-or-partner entity** ([ST 16380/26 Art 2(31)](https://aeur.eu/f/ot9)). The new name for "domestic entity". A Union entity counts, as does an entity it owns
-  and controls. Direct participants in a chip-related Important Project of Common European Interest are added.
+  and controls. A Union entity is one established under the law of a Member State (point 34), so there is no ownership test for it. Direct participants in a chip-related Important Project of Common European Interest are added.
 - **Public interest** ([ST 16380/26 Art 13](https://aeur.eu/f/ot9)). Projects still count as a contribution to security of supply; the words *"and therefore to be in the
   public interest"* are deleted.
 - **Supply chain** ([ST 16380/26 Art 14](https://aeur.eu/f/ot9), [Art 16](https://aeur.eu/f/ot9)). Applicants show how they reduce critical dependencies, with *"transparency on the location of
