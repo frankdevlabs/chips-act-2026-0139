@@ -290,7 +290,7 @@ The Commission and Member States should coordinate their international efforts, 
 
 _________________
 
-⁵ Terms of Reference - https://ec.europa.eu/newsroom/dae/redirect ion/document/78326
+⁵ Terms of Reference - https://ec.europa.eu/newsroom/dae/redirection/document/78326
 
 **Amendment**
 
@@ -298,7 +298,7 @@ _________________
 
 _________________
 
-⁵ Terms of Reference - https://ec.europa.eu/newsroom/dae/redirect ion/document/78326
+⁵ Terms of Reference - https://ec.europa.eu/newsroom/dae/redirection/document/78326
 
 ### Amendment 243 — Recital 12
 <a id="amendment-243"></a>
@@ -314,7 +314,7 @@ _________________
 
 _________________
 
-⁵ Terms of Reference - https://ec.europa.eu/newsroom/dae/redirect ion/document/78326
+⁵ Terms of Reference - https://ec.europa.eu/newsroom/dae/redirection/document/78326
 
 **Amendment**
 
@@ -322,7 +322,7 @@ _________________
 
 _________________
 
-⁵ Terms of Reference - https://ec.europa.eu/newsroom/dae/redirect ion/document/78326
+⁵ Terms of Reference - https://ec.europa.eu/newsroom/dae/redirection/document/78326
 
 ### Amendment 244 — Recital 12 a (new)
 <a id="amendment-244"></a>

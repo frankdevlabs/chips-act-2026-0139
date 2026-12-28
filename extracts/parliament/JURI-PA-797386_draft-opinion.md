@@ -46,7 +46,7 @@ Generated from the PDF text layer with [`ep_amendments.py`](../../.claude/skills
 
 __________________
 
-¹ᵃ OJ L 123, 12.5.2016, p. 1, ELI: http://data.europa.eu/eli/agree_interinstit/ 2016/512/oj.
+¹ᵃ OJ L 123, 12.5.2016, p. 1, ELI: http://data.europa.eu/eli/agree_interinstit/2016/512/oj.
 
 ### Amendment 3 — Recital 86
 <a id="amendment-3"></a>

@@ -190,13 +190,13 @@ Skills and education related work that is being carried out by the Union is fund
 
 > Footnote 13: https://pact-for-skills.ec.europa.eu/index_en
 
-> Footnote 14: https://digital-strategy.ec.europa.eu/en/news/new-digital-skills-academies-support-eus- technological-sovereignty-competitiveness-and-preparedness
+> Footnote 14: https://digital-strategy.ec.europa.eu/en/news/new-digital-skills-academies-support-eus-technological-sovereignty-competitiveness-and-preparedness
 
 > Footnote 15: Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions ‘a blueprint for a European degree’
 
-> Footnote 16: https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/15892-Fair-labour- mobility-package-Skills-portability-1-digitalised-cross-border-portability-of-qualifications- and-skills_en
+> Footnote 16: https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/15892-Fair-labour-mobility-package-Skills-portability-1-digitalised-cross-border-portability-of-qualifications-and-skills_en
 
-> Footnote 17: https://education.ec.europa.eu/education-levels/higher-education/european-universities- initiative/map
+> Footnote 17: https://education.ec.europa.eu/education-levels/higher-education/european-universities-initiative/map
 
 > Footnote 18: Regulation (EU) 2026/1047 of the European Parliament and of the Council of 29 April 2026 establishing an EU Talent Pool
 
@@ -738,7 +738,7 @@ To develop and ensure a coherent framework for the conclusion of future strategi
 
 To strengthen the Union’s strategic autonomy and leadership in chip technologies, the Industrial Alliance on Processors and Semiconductor Technologies should cease to exist and its operations should be taken over by the Industrial Alliance for Semiconductors (the ‘Alliance’), established by this Regulation, under the Commission’s oversight. All members and participants of the existing Industrial Alliance on Processors and Semiconductor Technologies should automatically become members and participants of the Alliance. The terms of reference under which the functioning, tasks and composition of the Alliance are detailed, should be published in a Commission website for clarification<sup>38</sup>. The Alliance should bring together stakeholders from across the value chain, including industry, SMEs, research and knowledge-dissemination organisations, and key user sectors, to identify critical gaps in the Union’s capabilities and drive the technological and industrial advancements needed to enhance competitiveness. The Alliance should ensure, as far as possible, a balanced representation of different stakeholder groups as well as participation from across the Union. By fostering collaboration and innovation, the Alliance should help reduce dependencies, reinforce supply chain resilience and support the scaling of smaller Union actors. To ensure coherence with the Union’s semiconductor strategy and priorities, and to facilitate a smooth and effective implementation of this Regulation, the Alliance’s Steering Committee should maintain a regular dialogue with the European Semiconductor Board, while its working groups may present updates upon request. This structured engagement should enable the Board to integrate industry insights into policy decisions, ensuring that public and private efforts remain aligned in advancing the Union’s technological sovereignty.
 
-> Footnote 38: European Commission: Directorate-General for Communications Networks, Content and Technology, Alliance on Processors and Semiconductors Technologies, https://digital- strategy.ec.europa.eu/en/policies/alliance-processors-and-semiconductor-technologies
+> Footnote 38: European Commission: Directorate-General for Communications Networks, Content and Technology, Alliance on Processors and Semiconductors Technologies, https://digital-strategy.ec.europa.eu/en/policies/alliance-processors-and-semiconductor-technologies
 
 ### <a id="recital-119"></a>Recital (119)
 

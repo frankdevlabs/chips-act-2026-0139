@@ -181,7 +181,7 @@ _________________
 
 _________________
 
-⁵ Terms of Reference - https://ec.europa.eu/newsroom/dae/redirect ion/document/78326
+⁵ Terms of Reference - https://ec.europa.eu/newsroom/dae/redirection/document/78326
 
 **Amendment**
 
@@ -189,7 +189,7 @@ _________________
 
 _________________
 
-⁵ Terms of Reference - https://ec.europa.eu/newsroom/dae/redirect ion/document/78326
+⁵ Terms of Reference - https://ec.europa.eu/newsroom/dae/redirection/document/78326
 
 ### Amendment 71 — Recital 13
 <a id="amendment-71"></a>
