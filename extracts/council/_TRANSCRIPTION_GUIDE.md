@@ -2,8 +2,7 @@
 
 Internal standard for every file in `extracts/council/`. The goal: each version's extract is a
 faithful, diffable transcription of that version's operative text, structured identically across
-versions so `git diff` between them is meaningful. (No compromise text exists yet on this file —
-this guide is ready for the first one.)
+versions so `git diff` between them is meaningful.
 
 ## Source of truth
 The committed PDF under `sources/council/` for that document. Transcribe from the PDF on disk.
@@ -14,6 +13,9 @@ Each compromise text shows changes *against the Commission proposal* (additions 
 deletions strikethrough). Transcribe the **consolidated** result — i.e. apply the changes and write
 the resulting operative text. Do NOT reproduce the strikethrough/bold markup itself; render the
 resulting text.
+
+`council_extract.py` (in the `transcribe-council-extract` skill) reads the additions and deletions per character from
+the PDF and writes the consolidated paragraphs as JSON, with the marked version next to each. Do not retype text.
 
 ## Faithfulness rules (hard)
 - Transcribe operative wording verbatim from the PDF. This is primary legal text, not prose to

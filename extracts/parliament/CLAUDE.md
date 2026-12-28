@@ -12,9 +12,9 @@ amendments, adopted texts).
 Unlike [`../council/`](../council/) consolidated compromise texts, EP committee texts are **discrete
 numbered amendments** in two-column tables — transcribe them as tabled, do **not** consolidate, and do
 **not** use `pdf_changes.py` (there are no tracked-change redlines to recover). One file per committee
-document, named `<DOC-ID>_<short-desc>.md`. The **primary** read method is the **Read tool on the
-committed PDF** (it renders the pages); `render_pdf.py` is an optional cross-check only if pymupdf is
-available. Source of truth is the committed file under
+document, named `<DOC-ID>_<short-desc>.md`. Use `ep_amendments.py`
+(in the `transcribe-parliament-extract` skill) to extract the amendments; never retype amendment text. Read the cover
+page and spot-check a sample against the PDF. Source of truth is the committed file under
 [`../../sources/parliament/`](../../sources/parliament/); `doceo` bot-blocks automated fetches (HTTP
 202 / AWS-WAF), so obtain the file via a browser download or non-WAF mirror first. Use explicit
 `<a id="...">` HTML anchors, **not** `{#...}` heading suffixes.
