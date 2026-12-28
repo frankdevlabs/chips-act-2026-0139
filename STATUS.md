@@ -7,7 +7,7 @@
 | **Legal bases** | Articles 173(3) and 114 TFEU |
 | **OLP stage** | 1st reading — **proposal tabled**; Council at working-party start (COMPET.1 routing), Parliament **referred to ITRE** (rapporteur SCHENK (EPP), appointed 31 Aug 2026; referral announced 14 Sep 2026) — awaiting committee decision; **no draft report, no general approach, no trilogue** |
 | **Latest text** | The Commission proposal itself — **COM(2026) 504 final** (3 June 2026) · [register](sources/README.md) (no compromise text exists yet) |
-| **As of** | **25 September 2026** (= `data/tracker-state.yaml` `last_run`) |
+| **As of** | **25 December 2026** (= `data/tracker-state.yaml` `last_run`) |
 
 > Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)). Procedure is sourced from
 > [`sources/`](sources/) + [`TIMELINE.md`](TIMELINE.md); substance reflects the operative text of
@@ -19,8 +19,8 @@
 Chips Act 2.0 was tabled on 3 June 2026 as one of the two legislative halves of the Tech Sovereignty
 Package (together with CADA, file 2026/0138 — tracked elsewhere); it repeals and replaces the 2023
 European Chips Act (Regulation (EU) 2023/1781). The Council received it on 3 June (cover note
-[ST 10094/26](sources/README.md)), while Parliament has not yet referred it to committee — no
-co-legislator position of any kind exists yet.
+[ST 10094/26](sources/README.md)); Parliament referred it to committee (ITRE lead) on 14 September
+2026 and has appointed a rapporteur, but no co-legislator position of any kind exists yet.
 
 ## Where each institution stands
 
