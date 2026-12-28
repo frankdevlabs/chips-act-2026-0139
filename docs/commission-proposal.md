@@ -99,8 +99,7 @@ Observed while reading the proposal text (verify against the committed PDF; flag
   (the **5 September 2025** date is the opening of the public consultation / call for evidence, a
   separate event; some secondary reporting conflates the two).
 
-These are the kind of points a first Presidency compromise text typically cleans up — useful markers
-for diffing the first ST version.
+The Council's compromise text corrects part of these — see [`what-changed.md`](what-changed.md).
 
 > Figures are cited from the proposal/press material; provision-level statements can be verified
 > against the operative text in [`extracts/commission/`](../extracts/commission/) (working

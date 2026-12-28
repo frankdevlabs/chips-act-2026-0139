@@ -62,7 +62,7 @@ extract_slices:
 # OLP actor skeleton for STATUS.md "Where each institution stands".
 co_legislators:
   council:
-    config: "COMPET.1 secretariat lead (per ST 10094/26 cover note routing: COMPET 666, IND 388, MI 582, RC 13, RECH 258, TELECOM 290, FIN 812, CADREFIN 262, CODEC 1088) — competitiveness/industry working party expected; verify once the Presidency schedules first examination"
+    config: "Working Party on Competitiveness and Growth (Industry) (compromise texts ST 13545/26, REV 1 and ST 16380/26)"
   parliament:
     committees_responsible: ["ITRE"]      # confirmed: ITRE lead, rapporteur Oliver Schenk (EPP); draft report PE797.426 (9 Nov 2026)
     committees_opinion: ["IMCO", "JURI"]  # opinions; BUDG budgetary assessment (per PE797.426 draft legislative resolution)
@@ -133,13 +133,9 @@ watchlist:
       url: "https://digital-strategy.ec.europa.eu/en/library/proposal-chips-act-20"
       document_id: COM-2026-504
       affects: [extracts/commission/, sources/, STATUS.md]
-    T1-07:
-      tier: T1
-      kind: institutional
-      label: "EP Legislative Train — Chips Act II"
-      url: "https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-chips-act-ii"
-      affects: [STATUS.md, TIMELINE.md, docs/institutional-positions.md]
-      notes: "Watch for committee referral + rapporteur appointment (ITRE expected)."
+    # T1-07 — RETIRED 2026-12-28 (EP Legislative Train), ID not to be reused. The page is behind the
+    #   EP bot wall, its body differs on every fetch, and the
+    #   procedure itself is followed through Oeil (T1-01).
     T1-08:
       tier: T1
       kind: institutional
@@ -153,7 +149,7 @@ watchlist:
       label: "Officiële bekendmakingen — dossier 22112 (BNC-fiches; NL government position on new Commission proposals)"
       url: "https://zoek.officielebekendmakingen.nl/rss?q=(c.product-area==%22officielepublicaties%22)and(w.dossiernummer==%2222112%22)&svel=Publicatiedatum&svol=Aflopend"
       affects: [docs/member-state-positions.md, STATUS.md, TIMELINE.md]
-      notes: "Watch for the BNC-fiche on Chips Act 2.0 / CADA (expected ~6 weeks after 2026-06-03). Switched 2026-07-08 from the /dossier/22112 HTML page (server-side 500 for all clients) to the RSS query endpoint."
+      notes: "The BNC-fiche on this file is registered; watch for follow-up documents. Switched 2026-07-08 from the /dossier/22112 HTML page (server-side 500 for all clients) to the RSS query endpoint."
     T1-10:
       tier: T1
       kind: institutional
@@ -182,28 +178,29 @@ watchlist:
     T1-13:
       tier: T1
       kind: institutional
-      label: "EP ITRE committee — latest documents (Chips Act 2.0 draft opinion/report/amendments)"
+      label: "EP ITRE committee — latest documents on the Chips Act 2.0"
       url: "https://www.europarl.europa.eu/committees/en/documents/latest-documents?committeeMnemoCode=ITRE"
       affects: [extracts/parliament/, docs/provisions/, docs/institutional-positions.md, STATUS.md, TIMELINE.md, data/positions.csv]
       notes: >-
-        ITRE is the EXPECTED lead committee, but the file is PRE-REFERRAL (no rapporteur appointed yet) —
-        watch for committee referral + rapporteur appointment, then for the first ITRE committee text
-        (draft opinion / draft report / tabled amendments). Confirm any hit concerns THIS file
-        2026/0139 (COD) and not the keep-apart package sibling CADA 2026/0138 (COD) — check the
-        document's own interinstitutional reference and the rapporteur, not just the topic. doceo
-        (www.europarl.europa.eu/doceo/...) bot-blocks the operative text (HTTP 202 / AWS-WAF) for both
-        PDF and DOCX — the listing page confirms existence/metadata only; obtain the text via a browser
-        download or non-WAF mirror. Hand a confirmed hit to the parliament-text playbook
-        (resolve-tracker-issue) → transcribe-parliament-extract.
-        WAF NOTE (Source health #25, 2026-08-06): the LISTING endpoint itself is now behind the same
-        AWS-WAF as doceo — a plain fetch returns HTTP 202 / 0 bytes, so ep_committee_docs.py hands a
-        challenge page (zero es_document blocks) to its parser and MISREPORTS it as "no es_document
-        blocks found (page layout changed?)". The layout is UNCHANGED: fetched via the browser tier the
-        page is ~305 KB with 80 `class="es_document "` blocks — the exact markup the parser splits on.
-        Before concluding a layout change or a nil result, fetch this URL through
-        ~/law-tracker/lib/fetch_blocked_doc.py (browser tier solves the WAF). url = the
-        committeeMnemoCode form ep_committee_docs.py actually polls (the /en/itre/… pretty URL redirects
-        to it; both 202). Real fix is an infra patch to ep_committee_docs.py's fetch, not this repo.
+        ITRE: lead committee (rapporteur Schenk). Poll with ~/law-tracker/lib/ep_committee_docs.py ITRE --match-title '(?i)chips act';
+        compare each pe_ref with seen_refs. A document already in data/documents.yaml is not a hit.
+        Check that a hit concerns 2026/0139 (COD) and not CADA (2026/0138). The listing gives metadata only:
+        fetch the PDF with ~/law-tracker/lib/fetch_blocked_doc.py, then use the `parliament-text`
+        playbook of resolve-tracker-issue.
+    T1-14:
+      tier: T1
+      kind: institutional
+      label: "EP IMCO committee — latest documents on the Chips Act 2.0"
+      url: "https://www.europarl.europa.eu/committees/en/documents/latest-documents?committeeMnemoCode=IMCO"
+      affects: [extracts/parliament/, docs/provisions/, docs/institutional-positions.md, STATUS.md, TIMELINE.md, data/positions.csv]
+      notes: "IMCO: opinion committee (rapporteur Saudargas). Same method as T1-13."
+    T1-15:
+      tier: T1
+      kind: institutional
+      label: "EP JURI committee — latest documents on the Chips Act 2.0"
+      url: "https://www.europarl.europa.eu/committees/en/documents/latest-documents?committeeMnemoCode=JURI"
+      affects: [extracts/parliament/, docs/provisions/, docs/institutional-positions.md, STATUS.md, TIMELINE.md, data/positions.csv]
+      notes: "JURI: opinion committee (rapporteur Abadía Jover); opinion adopted 14 December 2026. Same method as T1-13."
     # --- Tier 2: stakeholder / analysis -------------------------------------
     T2-01:
       tier: T2

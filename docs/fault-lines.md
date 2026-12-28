@@ -1,83 +1,42 @@
 # Fault lines — the contested issues
 
-> The issues likely to dominate negotiation, each linked to its [`provisions/`](provisions/) page.
-> At this stage (proposal tabled, no co-legislator position) these are **projected** fault lines from
-> the 2023 Chips Act's negotiation history, early analyses and stakeholder reactions — expectation,
-> not fact. Recalibrate once Council/EP texts exist.
+> Where the public Council compromise text (October 2026), the Parliament texts and the main stakeholders pull in different
+> directions. None of these texts is an adopted position. "Tabled" marks amendments by members of ITRE: competing
+> proposals, not a committee line. Provision pages: [`provisions/`](provisions/).
 
-- **The financing gap** — the proposal's only quantified new expenditure is ~EUR 70m for the B2B
-  Supply Chain Platform; Initiative 2.0 rides on existing Horizon Europe/Digital Europe budgets, and
-  the strategic-project money is deferred to the (un-agreed) next MFF and the proposed European
-  Competitiveness Fund. **Caveat:** the investment figures circulating in secondary reporting
-  (~€120bn for chips, ~€30bn for the open foundry) are **indicative and not confirmed in the
-  proposal** — the memorandum names no envelope. The evaluation itself concedes the Chips Fund's
-  EIC-Accelerator budget was exhausted in two years. Expect the EP to push on budget here (as it did
-  on the 2023 Act's EUR 3.3bn), and Member States to resist new EU-level money — see
-  [strategic-projects-open-foundry](provisions/strategic-projects-open-foundry.md). Industry is now
-  lobbying on the financing vehicle itself: on **22 July 2026** ESIA co-signed a cross-industry call for
-  an *ambitious* European Competitiveness Fund — better ECF governance/industry engagement, tight
-  ECF–Horizon Europe alignment, and **no cuts to the ECF/Horizon in the final MFF agreement** (a
-  horizontal ECF ask, not a Chips-Act-specific one; see [`stakeholders.md`](stakeholders.md)). Its
-  **14 September 2026** position paper on the proposal itself sharpens this into a Chips-Act-specific
-  demand: an *ambitious, dedicated semiconductor funding envelope within the ECF* (covering strategic
-  projects, ESTIs, FOAK, leading-edge and mature/specialty technologies, demand instruments and
-  industrial deployment), ECF top-ups/synergies for IPCEIs, and **coordinated tax incentives** to
-  close Europe's manufacturing-cost gap with Asia — see [`stakeholders.md`](stakeholders.md).
-- **Open-foundry feasibility and state aid** ([strategic-projects-open-foundry](provisions/strategic-projects-open-foundry.md)) —
-  Art 19 obliges the Commission to treat a Union-based open foundry "with the highest priority", but
-  the regulation supplies status, not money: financing runs through the CCT/next-MFF instruments and
-  national first-of-a-kind aid. Whether a leading-edge-node + chiplet + 3D-packaging facility with
-  pilot production "envisaged 2030–2033" is commercially realistic — and who the operator and
-  state-aid-compatible funders would be — is the package's biggest open question. The widened
-  first-of-a-kind scope (materials, equipment, PCBs, advanced packaging, manufacturing-centred
-  design) also re-opens the 2023 debate on how far "first-of-a-kind" stretches Art 107 TFEU practice.
-  ESIA (14 Sep 2026 position) warns the <5nm open foundry **must not crowd out** other strategic
-  projects and that mature/specialty nodes, advanced packaging and power technologies should get
-  strategic-project status *on an equal footing* with leading edge; it also asks that the annex lists
-  of strategic-project areas be treated as tentative and updated with industry — see
-  [`stakeholders.md`](stakeholders.md).
-- **Permitting deadlines vs national planning autonomy** ([permitting](provisions/permitting.md)) —
-  the hard ≤12-month cap, mandatory one stop shops and the "highest national significance" status
-  cut into national/regional planning and environmental-procedure competences, and depend on two
-  *pending* proposals (environmental-assessment speed-up; European Business Wallets). Expect
-  delegations to soften deadlines into best-effort language, as in other recent permitting files.
-  Industry pushes the other way: ESIA (14 Sep 2026 position) calls for a **six-month** target and a
-  Europe-wide **digital one-stop shop**, and to *simplify* procedures rather than merely shorten the
-  formal timeline — see [`stakeholders.md`](stakeholders.md).
-  Early EP-side signals point the other way: at the ESIA Eindhoven visit (11 Dec 2026) shadow rapporteur
-  Groothuis (Renew) framed the Act's success as *"months of reduction of permitting"* and Ecke (S&D) called
-  to *"accelerate permitting and state aid approvals across the entire value chain"* — informal remarks, not
-  a tabled position (see [`stakeholders.md`](stakeholders.md)).
-- **Scope of crisis-stage powers** ([crisis-response](provisions/crisis-response.md)) — mandatory
-  information requests backed by fines (Arts 41, 51), **priority-rated orders** overriding private
-  contracts (Art 42) and Commission-led **common purchasing** (Art 43) were the most contested part
-  of the 2023 Chips Act, and return strengthened (third-country order pass-through, B2B Platform
-  obligations). Council activation by QMV (Art 39) keeps Member States in control of the trigger,
-  but industry will again push for narrower duties and clearer compensation; watch confidentiality
-  and the penalty ceilings.
-- **Demand-side instruments' bite** ([chips-initiative-demand](provisions/chips-initiative-demand.md)) —
-  Demand Accelerators and the Demand Forum are run by the Industrial Alliance with no purchase
-  obligations; the procurement lever (Arts 30–32) is largely optional for contracting authorities
-  ("may require" a security-of-supply declaration) until the Commission hardens it by implementing
-  act, with broad opt-outs (a >25% cost difference is presumed disproportionate). Analyses note the
-  sovereignty/"domestic undertaking" preferences may come under pressure in negotiation — both from
-  free-trade-minded delegations (WTO GPA compatibility) and from those wanting harder buy-European
-  duties. ESIA (14 Sep 2026 position) asks that industry get **co-decision/voting rights** over the
-  demand instruments (not top-down Commission/Chips-JU design), that **design porting** be a co-funded
-  demand-side instrument, and that procurement requirements stay technology-neutral and
-  administratively light — see [`stakeholders.md`](stakeholders.md).
-  duties. Shadow rapporteur Ecke (S&D) has signalled the demand side as a priority — boosting demand by
-  *"strengthening links between the European semiconductor sector and downstream industries"* (ESIA
-  Eindhoven visit, 11 Dec 2026; see [`stakeholders.md`](stakeholders.md)).
-- **"Domestic undertaking" gatekeeping** — ESTI status, strategic projects and the B2B Platform are
-  reserved to "domestic undertakings" (EU seat/ownership-and-control, extended to FTA/GPA partners,
-  Art 2(31)); how this sits with non-EU manufacturers invested in the EU under the 2023 Act
-  (transitional Art 59) is a likely lobbying front. ESIA (14 Sep 2026 position) is already on it:
-  it asks that domestic status be assessed at the level of the **operating entity established in
-  Europe and its direct controlling undertaking** — not by looking through to an upstream,
-  non-operational ultimate shareholder — and that the B2B Platform be **open to all Europe-established
-  companies**, not only domestic undertakings (flagging a tension with the Art 14(6)(e) duty on
-  production-facility ESTIs to participate) — see [`stakeholders.md`](stakeholders.md).
-
-> Marked throughout as **expectation**: no Council or Parliament text exists yet (10 June 2026).
-> Stakeholder inputs feeding this page are sourced in [`stakeholders.md`](stakeholders.md).
+- **Does the open foundry belong in the law?** ([open foundry](provisions/strategic-projects-open-foundry.md))
+  This is the widest gap.
+  - The Commission gives one project the highest priority ([Commission Art 19](../extracts/commission/COM-2026-504_manufacturing-capabilities-art13-20.md#article-19)). The Council keeps the priority, with due regard to other areas
+    ([ST 13545/26 Art 17](../extracts/council/ST-13545-REV1-2026_manufacturing-capabilities-art13-20.md#article-17)).
+  - The draft report makes it optional ([Am 136–138](../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-136)). Tabled: from deletion ([Am 809](../extracts/parliament/ITRE-AM-798762_amendments-525-861.md#amendment-809)) to firm purchase commitments first ([Am 821](../extracts/parliament/ITRE-AM-798762_amendments-525-861.md#amendment-821)).
+  - The Netherlands is not against the project, but against naming it in the law. ESIA warns that it must not crowd out
+    other projects.
+- **Who is European enough?** The test decides who can get a status, join the platform and count in tenders ([Commission Art 2](../extracts/commission/COM-2026-504_general-provisions-art1-2.md#article-2), [ST 13545/26 Art 2](../extracts/council/ST-13545-REV1-2026_general-provisions-art1-2.md#article-2)).
+  - The Council and the draft report accept firms that already hold a recognised status ([ST 13545/26 Art 2](../extracts/council/ST-13545-REV1-2026_general-provisions-art1-2.md#article-2), [Am 40](../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-40)).
+  - Tabled: remove the routes for trading partners ([Am 435](../extracts/parliament/ITRE-AM-798662_amendments-227-524.md#amendment-435), [439](../extracts/parliament/ITRE-AM-798662_amendments-227-524.md#amendment-439)), or tie them to reciprocity ([Am 436](../extracts/parliament/ITRE-AM-798662_amendments-227-524.md#amendment-436)).
+  - The Netherlands finds the 50% ownership test too strict and looks at presence in the EU plus an investment screening.
+- **How fast is a permit?** ([permitting](provisions/permitting.md)) Twelve months plus six in the Council ([ST 13545/26 Art 21](../extracts/council/ST-13545-REV1-2026_permitting-art21-25.md#article-21)), six plus three
+  in the draft report ([Am 145](../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-145), [146](../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-146)), ten in the IMCO draft opinion ([IMCO Am 37](../extracts/parliament/IMCO-PA-797554_draft-opinion.md#amendment-37)). Tabled: from tacit approval ([Am 832](../extracts/parliament/ITRE-AM-798762_amendments-525-861.md#amendment-832)) to 27 months
+  ([Am 836](../extracts/parliament/ITRE-AM-798762_amendments-525-861.md#amendment-836)) or no fixed limit ([Am 835](../extracts/parliament/ITRE-AM-798762_amendments-525-861.md#amendment-835)). The Netherlands does not want a six-month target.
+- **How hard are the demand instruments?** ([demand](provisions/chips-initiative-demand.md))
+  - A buyer may ask for a declaration on the origin of chips, but it cannot decide the award: *"ancillary and non-decisive"*
+    in the proposal and in the Council text ([Commission Art 30](../extracts/commission/COM-2026-504_supply-chain-resilience-art30-32.md#article-30), [ST 13545/26 Art 30](../extracts/council/ST-13545-REV1-2026_supply-chain-resilience-art30-32.md#article-30)).
+  - The draft report adds a First-Buyer Commitment ([Am 105](../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-105)). Tabled: a fixed share of European-designed chips in data centres,
+    rising from 10% to 30% ([Am 670](../extracts/parliament/ITRE-AM-798762_amendments-525-861.md#amendment-670)).
+- **Binding measures for risk-prone sectors.** The Council keeps the Commission's power, for a fixed period ([ST 13545/26 Art 32](../extracts/council/ST-13545-REV1-2026_supply-chain-resilience-art30-32.md#article-32)). JURI wants
+  guidance first and objective evidence ([JURI Am 59–66](../extracts/parliament/JURI-AD-797386_committee-opinion.md#amendment-59)). Tabled: delete it ([Am 988](../extracts/parliament/ITRE-AM-798763_amendments-862-1194.md#amendment-988)), or make it a duty to act ([Am 992](../extracts/parliament/ITRE-AM-798763_amendments-862-1194.md#amendment-992)).
+- **Crisis powers.** ([crisis response](provisions/crisis-response.md)) All texts keep priority-rated orders, with more
+  safeguards ([ST 13545/26 Art 42](../extracts/council/ST-13545-REV1-2026_alerts-crisis-response-art37-43.md#article-42), [Am 198](../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-198), [JURI Am 74–76](../extracts/parliament/JURI-AD-797386_committee-opinion.md#amendment-74)). Tabled: delete the article ([Am 1042](../extracts/parliament/ITRE-AM-798763_amendments-862-1194.md#amendment-1042)). The Netherlands accepts the powers only for extreme
+  emergencies.
+- **Business data.** Industry leads the platform in the Council text ([ST 13545/26 Art 34](../extracts/council/ST-13545-REV1-2026_monitoring-art33-36.md#article-34)); the draft report makes even its creation optional
+  ([Am 181](../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-181)). Information requests become a last resort in both ([ST 13545/26 Art 38](../extracts/council/ST-13545-REV1-2026_alerts-crisis-response-art37-43.md#article-38), [Am 191](../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-191)).
+- **Money.** The proposal only puts a figure on the platform, about €70 million. The rest depends on the next long-term
+  budget. The proposal and the Council text tie the Initiative to the current budget period, which ends in 2027 ([Commission Art 3](../extracts/commission/COM-2026-504_chips-initiative-art3-12.md#article-3), [ST 13545/26 Art 3](../extracts/council/ST-13545-REV1-2026_chips-initiative-art3-12.md#article-3)); the
+  draft report looks at 2028–2034 ([Am 43](../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-43)).
+  Industry, the CoR and tabled amendments want a dedicated semiconductor budget. Totals of €120 billion for chips and
+  €30 billion for the foundry circulate in the press; they are not in the proposal.
+- **State aid.** The status does not replace state aid approval. The draft report extends "first of a kind" to expanded plants
+  ([Am 33–36](../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-33)). Tabled: a state aid decision within six months ([Am 808](../extracts/parliament/ITRE-AM-798762_amendments-525-861.md#amendment-808)).
+- **Who decides?** The Commission decides on strategic projects, after the opinion of the Member States in the Board
+  ([Commission Art 18](../extracts/commission/COM-2026-504_manufacturing-capabilities-art13-20.md#article-18), [ST 13545/26 Art 16](../extracts/council/ST-13545-REV1-2026_manufacturing-capabilities-art13-20.md#article-16)). The draft report adds an expert panel ([Am 135](../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-135)) and an industry group without a vote ([Am 204–206](../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-204)). ESIA wants voting rights for industry; the Netherlands sees
+  no reason for a permanent industry seat.

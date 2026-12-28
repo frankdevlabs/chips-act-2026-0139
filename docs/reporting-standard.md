@@ -17,6 +17,19 @@ dates and links differ between files.
 4. `## Next milestones to watch`
 5. `## What changed in the latest text vs earlier reporting` (optional; see below)
 
+## Writing rules
+
+1. **Current state first.** The first sentence of every field, section and page says what is true now.
+2. **One or two sentences per field.** Key fact in bold, then the date, then the links.
+3. **Replace, do not append.** No "update:", no chains of dates. The old state moves to
+   [`TIMELINE.md`](../TIMELINE.md) or to a `## History` section at the bottom of the page.
+4. **Remove expectations once they are met or missed.**
+5. **Event date, not detection date.** The day the tracker noticed something belongs in [`triage/`](triage/).
+6. **Mark what is not confirmed:** "reported, not confirmed", with the source. Say what is not decided.
+7. **A draft is not a position.** A draft report, a draft opinion or a tabled amendment is not Parliament's position; a
+   compromise text is not a general approach.
+8. **Same claim, same words** in `README.md`, `STATUS.md` and [`summary.md`](summary.md).
+
 ## Dashboard table (top of file)
 
 Six rows, always: **Procedure** · **Proposal** · **Legal bases** · **OLP stage** · **Latest text** · **As of**.
@@ -46,9 +59,10 @@ and [`docs/provisions/`](provisions/), opinion substance in [`docs/advisory/`](a
 
 ## "Next milestones to watch"
 
-A `[ ]` checklist of forward-looking events, dated where possible. Flag any item sourced only via a national
-parliament as "verify against the institution". **Keep this heading verbatim** — the skills route new
-milestones to it by name.
+A checklist of forward-looking events, dated where possible. Only open `- [ ]` items: a resolved item leaves the list
+and gets a row in [`TIMELINE.md`](../TIMELINE.md). No past date in an open item; `check_deadlines.py` reads it as an overdue
+deadline. Flag any item sourced only via a national parliament as "verify against the institution". **Keep this heading
+verbatim** — the skills route new milestones to it by name.
 
 ## "What changed in the latest text vs earlier reporting"
 
@@ -58,8 +72,8 @@ specific version in the intro line — this way the heading and every reference 
 text. This table is the **authority on what moved**; it is referenced from [`CLAUDE.md`](../CLAUDE.md) and the
 skills. Omit the whole section only while nothing has diverged from first reporting.
 
-**Columns trace provenance, three lanes:** `Provision | Current law → Commission proposal | Latest
-[co-legislator] text`. The point is to show *which institution changed what* — so always **state the
+**Columns trace provenance, per institution:** `Provision | Current law → Commission proposal | Latest Council text |
+Parliament`. Until Parliament has voted, the header of the last column says that it holds drafts, not a position. The point is to show *which institution changed what* — so always **state the
 current-law baseline AND the proposal separately; never fold a status-quo figure into the "proposal" cell**
 (e.g. GDPR's 72h breach deadline is *current law*, not the Commission's 96h proposal — getting this wrong is
 the classic error this table exists to prevent).
@@ -94,7 +108,8 @@ host, confirm it returns an accepted code, else add it to the exclude list.
 
 Set **As of** to the **date of `last_run`** in [`data/tracker-state.yaml`](../data/tracker-state.yaml) — the
 day the daily tracker last checked the watched sources. This ties the human snapshot date to the machine
-freshness signal. (Documented, not automated — the repo has no build step.)
+freshness signal. `sync_status_asof.py` in the tracker keeps the date in step; it means "sources last checked", not "text
+reviewed".
 
 ## Routing map — where each update lands
 

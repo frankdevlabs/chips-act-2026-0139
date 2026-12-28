@@ -1,44 +1,65 @@
-# Fast-track permitting and the one stop shop (Chapter III s2, Arts 21–25)
+# Fast-track permits (Arts 21–25)
 
-> **Baseline: Commission proposal COM(2026) 504.** Operative text:
-> [extracts — Ch III s2, Arts 21–25](../../extracts/commission/COM-2026-504_permitting-art21-25.md).
-> No co-legislator position yet.
+**Tracked because:** the time limit binds national permit authorities. It is the point on which the three texts differ most
+visibly: 6, 10 or 12 months.
 
-## What the proposal does
+## Where it stands
+- **Commission:** at most 12 months from a complete application, through one national one stop shop — [Commission Art 21](../../extracts/commission/COM-2026-504_permitting-art21-25.md#article-21), [Art 22](../../extracts/commission/COM-2026-504_permitting-art21-25.md#article-22).
+- **Council — first compromise ST 13545/1/26 REV 1 (20 Oct 2026):** 12 months kept, plus an extension of up to six months — [ST 13545/26 Art 21](../../extracts/council/ST-13545-REV1-2026_permitting-art21-25.md#article-21). Not an agreed position.
+- **Parliament:** no position; the ITRE draft report asks for six months ([Am 145](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-145)), the IMCO draft opinion for ten ([IMCO Am 37](../../extracts/parliament/IMCO-PA-797554_draft-opinion.md#amendment-37)).
 
-- **Art 21** — the permit-granting procedure for European semiconductor technology initiatives and
-  strategic projects **shall not exceed 12 months** from a complete application to the one stop
-  shop; where national law knows such a status, projects get the **"highest national significance"**
-  treatment —
-  [Art 21](../../extracts/commission/COM-2026-504_permitting-art21-25.md#article-21).
-- **Art 22** — Member States designate a **one stop shop** running a **single permit-granting
-  procedure based on a single application** covering all required permits; completeness must be
-  acknowledged (or missing information requested) within 45 days, with one bounded second request;
-  cross-border projects require one-stop-shop coordination —
-  [Art 22](../../extracts/commission/COM-2026-504_permitting-art21-25.md#article-22).
-- **Art 23** — ESTIs and strategic projects count as "strategic projects contributing to resilience"
-  under the pending **Regulation on speeding-up environmental assessments**; no duplicate
-  studies/permits —
-  [Art 23](../../extracts/commission/COM-2026-504_permitting-art21-25.md#article-23).
-- **Art 24** — a national **single access portal** for the single application, built on the pending
-  **European Business Wallets** Regulation (automated routing, status tracking, deadline
-  compliance, data re-use) —
-  [Art 24](../../extracts/commission/COM-2026-504_permitting-art21-25.md#article-24).
-- **Art 25** — centralised online information (permitting, financing, business support), mirrored on
-  a Commission website —
-  [Art 25](../../extracts/commission/COM-2026-504_permitting-art21-25.md#article-25).
+## Current law
+The 2023 Act asks for the fastest treatment legally possible, and lets a Member State appoint a coordinator (Article 18). It sets
+no time limit and no single application.
 
-## The Commission's case
+## Commission proposal
 
-EU permitting and design phases run on average **7.5 months longer** than in competing
-jurisdictions; each year of delay adds ~5% to total project cost — illustratively ~EUR 625m on a
-EUR 20bn advanced fab (explanatory memorandum). The 2023 Act asked only for "efficient" national
-treatment; the hard 12-month cap, one stop shop and portal are new.
+- **Time limit** ([Commission Art 21](../../extracts/commission/COM-2026-504_permitting-art21-25.md#article-21)). 12 months for initiatives and strategic projects. Shorter national limits stay possible. The highest
+  national significance only where national law already knows that status.
+- **One stop shop** ([Commission Art 22](../../extracts/commission/COM-2026-504_permitting-art21-25.md#article-22)). One application for all permits. The one stop shop checks completeness within 45 days.
+- **Environmental assessments** ([Commission Art 23](../../extracts/commission/COM-2026-504_permitting-art21-25.md#article-23)). The projects count as strategic projects under the proposed regulation on faster
+  environmental assessments; no duplicate studies.
+- **Portal** ([Commission Art 24](../../extracts/commission/COM-2026-504_permitting-art21-25.md#article-24)). Applications through a single access portal, with European Business Wallets.
 
-## Why it's contested
+The Commission's reasoning: permits in the EU take on average 7.5 months longer than elsewhere, and each year of delay adds
+about 5% to the cost of a plant ([digest](../commission-proposal.md)).
 
-Hard deadlines and mandatory one stop shops cut into national/regional planning and
-environmental-procedure autonomy, and the design depends on **two pending proposals**
-(environmental-assessment speed-up; European Business Wallets) whose own timelines are open —
-expect softening attempts in Council, as in other recent permitting files — see
-[`fault-lines.md`](../fault-lines.md).
+## Council — first compromise ST 13545/1/26 REV 1 (20 October 2026)
+
+- **Start of the clock** ([ST 13545/26 Art 21](../../extracts/council/ST-13545-REV1-2026_permitting-art21-25.md#article-21)). *"from the date of acknowledgement of the completeness of the application by the single point
+  of contact"*.
+- **Extension** ([ST 13545/26 Art 21](../../extracts/council/ST-13545-REV1-2026_permitting-art21-25.md#article-21)). In exceptional and duly justified cases, *"by a maximum of six months"*, with written reasons.
+- **Single points of contact** ([ST 13545/26 Art 22](../../extracts/council/ST-13545-REV1-2026_permitting-art21-25.md#article-22)). One or more per Member State. They act as *"coordination and communication interface"*;
+  the power to decide stays where it is, unless the Member State chooses otherwise.
+- **Portal** ([ST 13545/26 Art 24](../../extracts/council/ST-13545-REV1-2026_permitting-art21-25.md#article-24)) may build on existing national structures.
+
+## Parliament
+
+No position adopted; ITRE has not voted.
+
+- **ITRE draft report** (PE797.426, 9 Nov 2026): six months ([Am 145](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-145)); one extension of at most three months, not for workload
+  or staffing ([Am 146](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-146)); completeness check in 30 days ([Am 151](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-151)); overriding public interest ([Am 153](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-153)); one or more portals ([Am 155](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-155)).
+- **IMCO draft opinion** (PE797.554): ten months ([IMCO Am 37](../../extracts/parliament/IMCO-PA-797554_draft-opinion.md#amendment-37)); existing national digital systems can be used ([IMCO Am 38](../../extracts/parliament/IMCO-PA-797554_draft-opinion.md#amendment-38)).
+- **Tabled in ITRE** (competing amendments, 7 Dec 2026):
+  - six months with tacit approval when no EU environmental assessment is needed ([Am 832](../../extracts/parliament/ITRE-AM-798762_amendments-525-861.md#amendment-832)); tacit approval ([Am 840](../../extracts/parliament/ITRE-AM-798762_amendments-525-861.md#amendment-840));
+  - six months ([Am 834](../../extracts/parliament/ITRE-AM-798762_amendments-525-861.md#amendment-834), [837](../../extracts/parliament/ITRE-AM-798762_amendments-525-861.md#amendment-837), [838](../../extracts/parliament/ITRE-AM-798762_amendments-525-861.md#amendment-838)); six months extra for significant environmental effects ([Am 833](../../extracts/parliament/ITRE-AM-798762_amendments-525-861.md#amendment-833));
+  - 27 months ([Am 836](../../extracts/parliament/ITRE-AM-798762_amendments-525-861.md#amendment-836)); no fixed limit, only *"completed without undue delay"* ([Am 835](../../extracts/parliament/ITRE-AM-798762_amendments-525-861.md#amendment-835));
+  - an aggregated baseline permit for labelled regions ([Am 841](../../extracts/parliament/ITRE-AM-798762_amendments-525-861.md#amendment-841)); energy and water infrastructure ([Am 842](../../extracts/parliament/ITRE-AM-798762_amendments-525-861.md#amendment-842)).
+
+## Advisory opinions
+- **EESC** (21 Oct 2026): faster permits and a single contact point, without weaker environmental protection —
+  [digest](../advisory/EESC-2026-01180.md).
+- **CoR** (2 Dec 2026): at most 12 months — [opinion page](https://www.cor.europa.eu/en/our-work/opinions/cdr-2440-2026).
+
+## Member-State signals
+- **Netherlands:** no six-month target; deadlines must be feasible, national coordination must stay possible, and the roles of
+  portal and Business Wallet are unclear — [positions](../member-state-positions.md#netherlands).
+
+## Open questions
+- Which limit, and how long an extension?
+- What happens when the limit passes? Neither the proposal nor the Council text attaches a consequence.
+
+## History
+- **3 Jun 2026** — Commission proposal.
+- **29 Sep and 20 Oct 2026** — first Council compromise and its revision (ST 13545/26, REV 1).
+- **5 Nov and 9 Nov 2026** — IMCO draft opinion, ITRE draft report.
