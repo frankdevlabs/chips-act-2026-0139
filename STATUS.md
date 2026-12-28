@@ -5,9 +5,9 @@
 | **Procedure** | **2026/0139 (COD)** — EU Ordinary Legislative Procedure · [Oeil procedure file](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0139(COD)) |
 | **Proposal** | **COM(2026) 504 final** (3 June 2026) + SWD(2026) 504 (impact assessment, 3 parts) + SWD(2026) 505 (summary) — [digest](docs/commission-proposal.md) · [base-text extracts](extracts/commission/) · [register](sources/README.md) · [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0504) |
 | **Legal bases** | Articles 173(3) and 114 TFEU |
-| **OLP stage** | 1st reading — **proposal tabled**; Council at working-party start (COMPET.1 routing), Parliament at pre-referral (no committee, no rapporteur); **no general approach, no trilogue** |
+| **OLP stage** | 1st reading — **proposal tabled**; Council at working-party start (COMPET.1 routing), Parliament **referred to ITRE** (rapporteur SCHENK (EPP), appointed 31 Aug 2026; referral announced 14 Sep 2026) — awaiting committee decision; **no draft report, no general approach, no trilogue** |
 | **Latest text** | The Commission proposal itself — **COM(2026) 504 final** (3 June 2026) · [register](sources/README.md) (no compromise text exists yet) |
-| **As of** | **15 December 2026** (= `data/tracker-state.yaml` `last_run`) |
+| **As of** | **25 December 2026** (= `data/tracker-state.yaml` `last_run`) |
 
 > Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)). Procedure is sourced from
 > [`sources/`](sources/) + [`TIMELINE.md`](TIMELINE.md); substance reflects the operative text of
@@ -19,8 +19,8 @@
 Chips Act 2.0 was tabled on 3 June 2026 as one of the two legislative halves of the Tech Sovereignty
 Package (together with CADA, file 2026/0138 — tracked elsewhere); it repeals and replaces the 2023
 European Chips Act (Regulation (EU) 2023/1781). The Council received it on 3 June (cover note
-[ST 10094/26](sources/README.md)), while Parliament has not yet referred it to committee — no
-co-legislator position of any kind exists yet.
+[ST 10094/26](sources/README.md)); Parliament referred it to committee (ITRE lead) on 14 September
+2026 and has appointed a rapporteur, but no co-legislator position of any kind exists yet.
 
 ## Where each institution stands
 
@@ -39,11 +39,11 @@ co-legislator position of any kind exists yet.
 - **Next:** First working-party examinations (competitiveness/industry working party expected) under the Irish Presidency; watch the Council register for the first compromise ST number
 
 ### European Parliament — co-legislator
-- **Stage:** Pre-referral — procedure file open, no committee referral, no rapporteur
-- **Latest act:** Procedure file opened — [Oeil](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0139(COD)) · [Legislative Train "Chips Act II"](https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-chips-act-ii)
-- **Owner:** Not yet assigned (ITRE expected as lead committee — verify at referral)
-- **Position:** None yet; early individual reactions only (see [stakeholders](docs/stakeholders.md) for MEP comments)
-- **Next:** Committee referral and rapporteur appointment
+- **Stage:** Committee stage — referral to **ITRE** announced in plenary 14 September 2026 (1st reading); awaiting committee decision, no draft report tabled yet
+- **Latest act:** Committee referral announced 14 Sep 2026; ITRE rapporteur appointed 31 Aug 2026 — [Oeil](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0139(COD)) · [Legislative Train "Chips Act II"](https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-chips-act-ii)
+- **Owner:** **ITRE** (lead) — rapporteur **Oliver SCHENK (EPP)**, appointed 31 Aug 2026; shadows László András (PfE), Francesco Torselli (ECR), Bart Groothuis (Renew), Virginijus Sinkevičius (Greens/EFA). Opinion committees: **JURI** (rapporteur Maravillas Abadía Jover (EPP), appointed 23 Jun 2026) and **IMCO** (no rapporteur yet); **BUDG** decided no opinion
+- **Position:** None yet — no draft report or opinion tabled; early individual reactions only (see [stakeholders](docs/stakeholders.md) for MEP comments)
+- **Next:** ITRE draft report (rapporteur SCHENK); JURI/IMCO draft opinions — the `transcribe-parliament-extract` layer becomes relevant once ITRE tables text
 
 ### Advisory bodies & Member States
 
@@ -59,9 +59,11 @@ co-legislator position of any kind exists yet.
 - [x] **NL consultation response** on the Chips Act review (pre-legislative Have-Your-Say submission) — published 5 Aug 2026 (Kamerstuk 22 112 nr. 4410; bijlage blg-1265000), see [`docs/member-state-positions.md`](docs/member-state-positions.md)
 - [x] **NL written-consultation report** on the Chips Act 2.0 fiche (kabinet's answers to 54 committee questions on COM(2026) 504) — adopted 24 Nov 2026, published 15 Dec 2026 (Kamerstuk 22 112 nr. 4492; kst-1285698), see [`docs/member-state-positions.md`](docs/member-state-positions.md)
 - [ ] **EZK quarterly report** on EU legislative negotiations Q1/Q2 2026 (same dossier-22112 batch, 5 Aug 2026) — procedural reportage covering the Chips Act 2.0 Council working-party stage; confirm reference and cite by URL if it adds a procedural fact
-- [ ] **EP committee referral + rapporteur** (ITRE expected)
+- [x] **EP committee referral + rapporteur** — ITRE referral announced 14 Sep 2026; rapporteur Oliver SCHENK (EPP) appointed 31 Aug 2026 (opinion committees JURI + IMCO; BUDG none) — see the [European Parliament section](#european-parliament--co-legislator) above
+- [ ] **ITRE draft report** (rapporteur SCHENK) and **JURI/IMCO draft opinions** — first EP operative text; triggers the `extracts/parliament/` layer
 - [ ] **First Presidency compromise text** in the Council (Irish Presidency, H2 2026) — would trigger the first `extracts/council/` version
-- [ ] **EESC/CoR opinions** on Chips Act 2.0 (no opinion pages yet)
+- [x] **EESC opinion** on Chips Act 2.0 — adopted 21 Oct 2026 (EESC 2026-01180; INT/1127), see [`docs/advisory/EESC-2026-01180.md`](docs/advisory/EESC-2026-01180.md)
+- [ ] **CoR opinion** on Chips Act 2.0 (mandatory consultee; no HIS opinion row yet)
 - [ ] **Commission call for AI Gigafactories** (announced for July 2026 — package-level demand-side signal)
 - [ ] Indicative political-agreement window **~Q2 2027** per the Joint Roadmap "One Europe, One Market" — political planning, not a legal deadline
 - [ ] Watch-item: the **open foundry strategic project (Art 19)** and the investment figures circulating in secondary reporting (e.g. ~€120bn chips investment, ~€30bn foundry) — treat as indicative until confirmed in SWD(2026) 504/the financing instruments
