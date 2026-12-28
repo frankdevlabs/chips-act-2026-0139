@@ -11,9 +11,8 @@ A personal, open tracker for the EU **Chips Act 2.0** proposal. Strand: Union se
 > track. See [`tracker.yaml`](tracker.yaml) (`file_id` vs `keep_apart`) and `STATUS.md`
 > for why the two are kept apart.
 
-**Current status (high level):** Proposal tabled 3 June 2026 (Tech Sovereignty Package); Council at
-working-party start (cover note ST 10094/26, COMPET.1 routing); European Parliament at pre-referral —
-no committee, no rapporteur; no compromise text, no general approach, no trilogue. Full snapshot in
+**Current status:** both institutions work on their own text. The Council is on its second compromise text; in Parliament the
+ITRE committee has a draft report and 968 tabled amendments. No general approach, no ITRE vote, no trilogue. Full snapshot in
 **[`STATUS.md`](STATUS.md)**.
 
 ---

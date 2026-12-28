@@ -1,41 +1,58 @@
-# European Semiconductor Regions of Excellence (Chapter III s3, Arts 26–29)
+# European Semiconductor Regions of Excellence (Arts 26–29)
 
-> **Baseline: Commission proposal COM(2026) 504.** Operative text:
-> [extracts — Ch III s3, Arts 26–29](../../extracts/commission/COM-2026-504_regions-of-excellence-art26-29.md).
-> No co-legislator position yet.
+**Tracked because:** the label is new, and regions such as Brainport Eindhoven are obvious candidates. The debate is about what
+the label is worth.
 
-## What the proposal does
+## Where it stands
+- **Commission:** a label for regions with an investment plan, awarded by implementing act; no budget attached — [Commission Art 26](../../extracts/commission/COM-2026-504_regions-of-excellence-art26-29.md#article-26), [Art 27](../../extracts/commission/COM-2026-504_regions-of-excellence-art26-29.md#article-27).
+- **Council — first compromise ST 13545/1/26 REV 1 (20 Oct 2026):** several regions can apply together, and a developed ecosystem is not required — [ST 13545/26 Art 26](../../extracts/council/ST-13545-REV1-2026_regions-of-excellence-art26-29.md#article-26), [Art 28](../../extracts/council/ST-13545-REV1-2026_regions-of-excellence-art26-29.md#article-28). Not an agreed position.
+- **Parliament:** no position; the ITRE draft report adds competitive calls at least every three years, open to regions without a label ([Am 170](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-170)).
 
-- **Art 26** — the Commission may award a **European Semiconductor Region of Excellence label** by
-  implementing act, on application by a **regional authority**, explicitly endorsed by the Member
-  State; the label "may be taken into account" when assessing operations under Union funding
-  programmes —
-  [Art 26](../../extracts/commission/COM-2026-504_regions-of-excellence-art26-29.md#article-26).
-- **Art 27** — the application's core is a **Semiconductor Region Investment Plan**: a ten-year
-  strategic vision plus enabling conditions (clean energy and grid capacity, land/zoning, transport/
-  water infrastructure, permitting simplification linked to the [one stop shop](permitting.md)),
-  research and innovation links (pilot lines, competence centres), skills/workforce measures and
-  investment-attraction measures incl. SME integration —
-  [Art 27](../../extracts/commission/COM-2026-504_regions-of-excellence-art26-29.md#article-27).
-- **Art 28** — Commission assessment on **coherence and credibility** of the Plan and the level of
-  commitment of the authorities; decision within three months of a complete application; label
-  duration set by the decision; yearly progress reporting to the Commission and the ESB; a
-  non-sensitive summary of the Plan is published to attract investment —
-  [Art 28](../../extracts/commission/COM-2026-504_regions-of-excellence-art26-29.md#article-28).
-- **Art 29** — a **Network of European Semiconductor Regions of Excellence** (self-organising,
-  rotating chair; best-practice exchange, cross-regional synergies, visibility for investment),
-  with Commission facilitation —
-  [Art 29](../../extracts/commission/COM-2026-504_regions-of-excellence-art26-29.md#article-29).
+## Current law
+The 2023 Act has no regional layer.
 
-## What it is (and is not)
+## Commission proposal
 
-A **signalling instrument**: per the memorandum, the label tells international investors a region
-has a high-potential semiconductor ecosystem. It carries **no own budget and no automatic funding
-preference** — only the soft "may be taken into account" link to Union programmes. New vs the 2023
-Act (no regional layer existed). The Network feeds the ESB as a stakeholder organisation (Art 46(4)).
+- **Label** ([Commission Art 26](../../extracts/commission/COM-2026-504_regions-of-excellence-art26-29.md#article-26)). A regional authority applies, the Member State endorses, the Commission may award. The label may count when
+  projects are selected for Union programmes.
+- **Investment plan** ([Commission Art 27](../../extracts/commission/COM-2026-504_regions-of-excellence-art26-29.md#article-27)) with a shared long-term vision on land, energy, skills and permits.
+- **Assessment** ([Commission Art 28](../../extracts/commission/COM-2026-504_regions-of-excellence-art26-29.md#article-28)) within three months, on the quality of the plan and the commitment of the authorities.
+- **Network** ([Commission Art 29](../../extracts/commission/COM-2026-504_regions-of-excellence-art26-29.md#article-29)) of labelled regions.
 
-## Why to watch it
+## Council — first compromise ST 13545/1/26 REV 1 (20 October 2026)
 
-Low-conflict on substance, but a natural vehicle for cohesion-minded delegations and the CoR (a
-mandatory consultee — [advisory](../advisory/README.md)) to seek harder funding links; watch whether
-Council or EP tie the label to ERDF/ECF eligibility — see [`fault-lines.md`](../fault-lines.md).
+- **Applicants** ([ST 13545/26 Art 26](../../extracts/council/ST-13545-REV1-2026_regions-of-excellence-art26-29.md#article-26)). One or more regions of the same Member State, or the Member State itself where there is no regional level.
+- **Emerging regions** ([ST 13545/26 Art 28](../../extracts/council/ST-13545-REV1-2026_regions-of-excellence-art26-29.md#article-28)). *"The assessment shall not be conditional on the existence of a developed semiconductor
+  ecosystem."*
+- **Funding** ([ST 13545/26 Art 26](../../extracts/council/ST-13545-REV1-2026_regions-of-excellence-art26-29.md#article-26)). The label *"may be considered when assessing and selecting relevant operations proposed under Union
+  funding programmes"*.
+
+## Parliament
+
+No position adopted; ITRE has not voted.
+
+- **ITRE draft report** (PE797.426, 9 Nov 2026): help with access to funding ([Am 163](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-163)); a proportionate plan with a template
+  ([Am 165](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-165), [166](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-166)); competitive calls at least every three years, label not a condition ([Am 170](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-170)).
+- **JURI opinion** (PE797.386, adopted 14 Dec 2026): a Member State gives reasons when it refuses ([JURI Am 53](../../extracts/parliament/JURI-AD-797386_committee-opinion.md#amendment-53)); objective, public
+  criteria and attention for emerging ecosystems ([JURI Am 54](../../extracts/parliament/JURI-AD-797386_committee-opinion.md#amendment-54), [55](../../extracts/parliament/JURI-AD-797386_committee-opinion.md#amendment-55)).
+- **IMCO draft opinion** (PE797.554): the label is no condition for funding and gives other regions no disadvantage ([IMCO Am 42](../../extracts/parliament/IMCO-PA-797554_draft-opinion.md#amendment-42)).
+- **Tabled in ITRE** (competing amendments, 7 Dec 2026): cross-border applications ([Am 874](../../extracts/parliament/ITRE-AM-798763_amendments-862-1194.md#amendment-874), [878–882](../../extracts/parliament/ITRE-AM-798763_amendments-862-1194.md#amendment-878)); the label "shall" count for
+  funding ([Am 887](../../extracts/parliament/ITRE-AM-798763_amendments-862-1194.md#amendment-887), [889](../../extracts/parliament/ITRE-AM-798763_amendments-862-1194.md#amendment-889), [890](../../extracts/parliament/ITRE-AM-798763_amendments-862-1194.md#amendment-890)) or not at all ([Am 886](../../extracts/parliament/ITRE-AM-798763_amendments-862-1194.md#amendment-886)); state aid handled within three months ([Am 892](../../extracts/parliament/ITRE-AM-798763_amendments-862-1194.md#amendment-892)); a dedicated budget share
+  ([Am 893](../../extracts/parliament/ITRE-AM-798763_amendments-862-1194.md#amendment-893)).
+
+## Advisory opinions
+- **CoR** (2 Dec 2026): a label based on existing capabilities or financially secured projects, without explicit consent of the
+  Member State — [opinion page](https://www.cor.europa.eu/en/our-work/opinions/cdr-2440-2026).
+
+## Member-State signals
+- **Netherlands:** selection on merit; asks what the label means for funding (Art 26(3)) —
+  [positions](../member-state-positions.md#netherlands).
+
+## Open questions
+- Does the label give an advantage in Union funding?
+- Can regions from different Member States apply together? The Council text says no.
+
+## History
+- **3 Jun 2026** — Commission proposal.
+- **29 Sep and 20 Oct 2026** — first Council compromise and its revision (ST 13545/26, REV 1).
+- **5 Nov, 9 Nov and 14 Dec 2026** — IMCO draft opinion, ITRE draft report, JURI opinion.

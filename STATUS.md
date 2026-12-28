@@ -3,81 +3,88 @@
 | Field | Value |
 |---|---|
 | **Procedure** | **2026/0139 (COD)** — EU Ordinary Legislative Procedure · [Oeil procedure file](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0139(COD)) |
-| **Proposal** | **COM(2026) 504 final** (3 June 2026) + SWD(2026) 504 (impact assessment, 3 parts) + SWD(2026) 505 (summary) — [digest](docs/commission-proposal.md) · [base-text extracts](extracts/commission/) · [register](sources/README.md) · [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0504) |
+| **Proposal** | **COM(2026) 504 final** (3 June 2026) + SWD(2026) 504 (impact assessment) + SWD(2026) 505 (summary) — [digest](docs/commission-proposal.md) · [extracts](extracts/commission/) · [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0504) |
 | **Legal bases** | Articles 173(3) and 114 TFEU |
-| **OLP stage** | 1st reading — **proposal tabled**; Council at working-party start (COMPET.1 routing); Parliament in committee — **ITRE lead, rapporteur Oliver Schenk (EPP), draft report tabled 9 Nov 2026** (PE797.426); **no general approach, no trilogue** |
-| **Latest text** | The Commission proposal itself — **COM(2026) 504 final** (3 June 2026) · [register](sources/README.md) (no compromise text exists yet) |
-| **As of** | **25 December 2026** (= `data/tracker-state.yaml` `last_run`) |
+| **OLP stage** | **First reading, committee and working-party stage.** No general approach, no vote in the lead committee, no trilogue |
+| **Latest text** | **Revised first Council compromise text** ST 13545/1/26 REV 1 (20 October 2026, whole regulation) — [extracts](extracts/council/) · [register](sources/README.md#council). A second compromise text (ST 16380/26, 27 November 2026) exists but is not public |
+| **As of** | **28 December 2026** (= `data/tracker-state.yaml` `last_run`) |
 
 > Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)). Procedure is sourced from
-> [`sources/`](sources/) + [`TIMELINE.md`](TIMELINE.md); substance reflects the operative text of
-> COM(2026) 504 in [`extracts/commission/`](extracts/commission/) — working transcriptions, verify
-> against the committed proposal PDF before relying on them.
+> [`sources/`](sources/) + [`TIMELINE.md`](TIMELINE.md); Council substance from the Presidency compromise text in
+> [`extracts/council/`](extracts/council/); Parliament substance from the committee texts in
+> [`extracts/parliament/`](extracts/parliament/). None of them is an adopted position of either institution. Extracts are
+> working transcriptions — verify before relying on them.
 
 ## One-line status
 
-Chips Act 2.0 was tabled on 3 June 2026 as one of the two legislative halves of the Tech Sovereignty
-Package (together with CADA, file 2026/0138 — tracked elsewhere); it repeals and replaces the 2023
-European Chips Act (Regulation (EU) 2023/1781). The Council received it on 3 June (cover note
-[ST 10094/26](sources/README.md)) and has no formal position yet. Parliament has referred the file to
-**ITRE** as lead committee (rapporteur **Oliver Schenk**, EPP), which tabled its **draft report
-[PE797.426](sources/README.md)** on 9 Nov 2026 — the first EP committee text on the file — with
-committee members' **amendments now tabled** (227–524, PE798.662; 525–861, PE798.762; and 862–1194,
-PE798.763 — all 7 Dec 2026; a companion 1–226 block tabled separately). Those are the rapporteur's draft and members' proposed amendments, not yet an adopted
-committee position, and their per-amendment content has not yet been transcribed into the extracts layer;
-no adopted co-legislator position exists on either side.
+**Both institutions work on their own text.** The Council is on its second compromise text; in Parliament the ITRE committee
+has a draft report and 968 tabled amendments. No general approach, no ITRE vote, no trilogue. History:
+[`TIMELINE.md`](TIMELINE.md).
 
 ## Where each institution stands
 
 ### European Commission — proposer
-- **Stage:** Proposal adopted and transmitted to both co-legislators (3 June 2026)
-- **Latest act:** COM(2026) 504 final + Annexes 1–7 + SWD(2026) 504/505 — [digest](docs/commission-proposal.md) · [library page](https://digital-strategy.ec.europa.eu/en/library/proposal-chips-act-20)
-- **Owner:** DG CNECT; political leads President von der Leyen and EVP Virkkunen (Tech Sovereignty, Security and Democracy)
-- **Position:** Defends a full replacement of the 2023 Chips Act: Chips for Europe Initiative 2.0 (Grand Challenges, Demand Accelerators, Demand Forum, chip innovation procurement), strategic projects with fast-track permitting (≤12 months), a Union-based **open foundry for advanced semiconductor manufacturing** treated "with the highest priority" (Art 19; pilot production envisaged 2030–2033), a European Semiconductor Regions of Excellence label, strengthened supply-chain monitoring/crisis response and a continued European Semiconductor Board — [fault lines](docs/fault-lines.md)
-- **Next:** Implementation groundwork via the Chips Joint Undertaking; package-level: call for AI Gigafactories expected July 2026 (demand-side link). External-policy context: the EU joined the **non-binding** US-led *Pax Silica* declaration (signed 25 June 2026, without prejudice to EU regulatory autonomy) — adjacent to the file, not a procedural step ([timeline](TIMELINE.md))
+- **Stage:** **Proposal tabled** on 3 June 2026.
+- **Latest act:** **COM(2026) 504 final** with seven annexes — [digest](docs/commission-proposal.md).
+- **Owner:** DG CNECT; Executive Vice-President Virkkunen.
+- **Position:** **Replace the 2023 Chips Act** with stronger demand instruments, strategic projects with an open foundry first,
+  permits within 12 months and crisis powers — [digest](docs/commission-proposal.md).
+- **Next:** takes part in the talks in both institutions; no own step planned.
 
 ### Council of the EU — co-legislator
-- **Stage:** Working-party start — proposal received and circulated 3 June 2026 as [ST 10094/26 + ADD 1](sources/README.md) (COMPET.1 secretariat; routing COMPET/IND/MI/RC/RECH/TELECOM/FIN/CADREFIN/CODEC)
-- **Latest act:** Package-level policy debate "Technological Sovereignty" at the formal Telecom Council, 9 June 2026 — ministers **welcomed the package**; no Chips-Act-specific commitments — [timeline](TIMELINE.md) · [main results (IEU mirror)](https://ieu-monitoring.com/editorial/main-results-of-the-eu-telecommunications-council-on-9-june-2026/1243080)
-- **Owner:** Cyprus Presidency (until 30 June 2026), then Ireland (from 1 July 2026)
-- **Position:** No formal position — no Presidency compromise text, no general approach; 27 Member States signed the Semicon Coalition Declaration calling for a Chips Act 2.0 (29 September 2025), signalling broad baseline support
-- **Next:** First working-party examinations (competitiveness/industry working party expected) under the Irish Presidency; watch the Council register for the first compromise ST number
+- **Stage:** **Working Party on Competitiveness and Growth (Industry)**; the second compromise text is on the table.
+- **Latest act:** **Working-party meeting of 14 December 2026** on the second compromise text, the last under the Irish
+  Presidency — [timeline](TIMELINE.md).
+- **Owner:** Irish Presidency until 31 December 2026; **Lithuanian Presidency** from 1 January 2027.
+- **Position:** **None adopted.** The public compromise text keeps the structure, softens the open-foundry priority and adds
+  safeguards to information requests and crisis powers — [comparison](docs/what-changed.md).
+- **Next:** **decision on a mandate**, under the Lithuanian Presidency at the earliest; no date set.
 
 ### European Parliament — co-legislator
-- **Stage:** In committee — referred to **ITRE** (lead, Rule 60); **rapporteur Oliver Schenk (EPP)**; first draft report tabled 9 Nov 2026
-- **Latest act:** ITRE **committee amendments tabled** — AMENDMENTS 227–524 (PE798.662v01-00), 525–861 (PE798.762v01-00) and 862–1194 (PE798.763v01-00), all 7 Dec 2026, from MEPs across groups, following the **draft report PE797.426v01-00** (9 Nov 2026); amendment deadline 2 Dec 2026 (passed). The flagged 227–1194 range is now complete; a companion "AMENDMENTS 1–226" block is tabled separately (not yet flagged) — [register](sources/README.md) · [draft report](https://www.europarl.europa.eu/doceo/document/ITRE-PR-797426_EN.pdf) · [amendments 227–524](https://www.europarl.europa.eu/doceo/document/ITRE-AM-798662_EN.pdf) · [amendments 525–861](https://www.europarl.europa.eu/doceo/document/ITRE-AM-798762_EN.pdf) · [amendments 862–1194](https://www.europarl.europa.eu/doceo/document/ITRE-AM-798763_EN.pdf)
-- **Owner:** ITRE as lead; **opinions** from IMCO and JURI, **budgetary assessment** by BUDG (per the draft legislative resolution); report reference A10-0000/2026 (placeholder)
-- **Position:** Rapporteur's **draft** line (not yet an adopted committee position): welcomes the proposal but seeks a more coherent, whole-value-chain approach — strengthening the research-to-industrial-application transition in the Chips for Europe Initiative 2.0 (technology transfer, pilot lines, design tools, advanced packaging, photonics, quantum), funding continuity beyond 2027, reinforced Demand Accelerators / Demand Forum and first-buyer commitments via innovation procurement, recognition of upgrading/expanding existing facilities alongside new projects, independent expert advice and commercial-viability / cross-border-benefit / resilience tests in strategic-project assessment, regional diversity (established clusters + emerging regions), skills measures, and keeping crisis monitoring/information requests necessary, targeted and proportionate; proposes a European Semiconductor Strategy to tie the measures together (explanatory statement, PE797.426 pp. 143–144). **Per-amendment operative text not yet transcribed** — see pending extract below
-- **Next:** ITRE consideration/vote on the draft report; IMCO and JURI opinions; transcription of PE797.426 and the tabled amendments (PE798.662, PE798.762, PE798.763 + the 1–226 companion) into `extracts/parliament/` then the provisions/positions cascade
+- **Stage:** **ITRE** leads; IMCO and JURI give opinions.
+- **Latest act:** **JURI opinion adopted** on 14 December 2026 (15 for, 0 against, 3 abstentions); ITRE amendments 227–1194
+  tabled on 7 December 2026 — [texts](docs/institutional-positions.md#parliament-texts-behind-the-column).
+- **Owner:** Oliver Schenk (EPP, ITRE); opinions Paulius Saudargas (EPP, IMCO) and Maravillas Abadía Jover (EPP, JURI).
+- **Position:** **None adopted.** The draft report halves the permit deadline to six months, turns the open-foundry priority
+  into an option and adds a first-buyer commitment — [positions](docs/institutional-positions.md).
+- **Next:** **IMCO vote on its opinion on 25 or 26 January 2027**; no date found for the ITRE vote.
 
 ### Advisory bodies & Member States
 
 | Body | Latest act (date) | Position |
 |---|---|---|
-| **EESC** | Mandatory consultee; no opinion page exists yet (checked 10 June 2026) | — |
-| **CoR** | Mandatory consultee (cited in the preamble); no opinion scheduled yet | — |
-| **Member States** | Semicon Coalition Declaration for a Chips Act 2.0 (27 MS, 29 Sep 2025); NL non-paper "An Integrated Approach for the EU Tech Sovereignty Package" (17 Apr 2026); **NL BNC-fiche "Chips Act 2.0"** (Kamerstuk 22 112 nr. 4407; 10 Jul 2026, published 22 Jul); **NL consultation response** on the Chips Act review (pre-legislative Have-Your-Say submission, Kamerstuk 22 112 nr. 4410; published 5 Aug 2026); **NL written-consultation report** on the Chips Act 2.0 fiche (kabinet's answers, Kamerstuk 22 112 nr. 4492; 24 Nov 2026, published 15 Dec) — [register](sources/README.md) | NL: broadly positive on the main lines; positive on competence/subsidiarity, proportionality with caveats; presses for stronger Member-State steering via the ESB (as coordinator, not decision-maker), a less strict *domestic-undertaking* >50% test, objection to the direct Art 19 designation, clearer procurement/crisis obligations, and — from the pre-legislative consultation — a demand-side-first framing, an EU-preference procurement principle (heavily hedged), a UiD-definition fix and a "next-of-a-kind"/offtake take on the IPF status. The 24 Nov written-consultation answers sharpen this: "not per se against" the Art 19 project but against its procedure-bypassing designation, a standalone Grand Challenge for next-gen chip machines in Annex I, an operational-presence + FDI-screening alternative to the >50% test, a quasi-equity UiD fix pursued with other MS, and no stricter 6-month permitting target — [`docs/member-state-positions.md`](docs/member-state-positions.md) |
+| **EESC** | Opinion INT/1127 (21 October 2026) — [digest](docs/advisory/EESC-2026-01180.md) | Broadly supportive; wants enforceable social conditions, a claw-back rule and crisis measures that are proportionate and temporary |
+| **CoR** | Opinion CDR 2440/2026 (2 December 2026) — [opinion page](https://www.cor.europa.eu/en/our-work/opinions/cdr-2440-2026) | Permits within 12 months, a dedicated semiconductor budget, a label based on existing capabilities or secured projects |
+| **Member States** | Netherlands: answers to 54 parliamentary questions (24 November 2026) — [positions](docs/member-state-positions.md) | Netherlands: positive on the main lines; against naming the open foundry in the law, finds the ownership test too strict |
 
 ## Next milestones to watch
 
-- [x] **NL BNC-fiche** on Chips Act 2.0 (dossier 22112) — delivered 10 Jul 2026 (Kamerstuk 22 112 nr. 4407), see [`docs/member-state-positions.md`](docs/member-state-positions.md)
-- [x] **NL consultation response** on the Chips Act review (pre-legislative Have-Your-Say submission) — published 5 Aug 2026 (Kamerstuk 22 112 nr. 4410; bijlage blg-1265000), see [`docs/member-state-positions.md`](docs/member-state-positions.md)
-- [x] **NL written-consultation report** on the Chips Act 2.0 fiche (kabinet's answers to 54 committee questions on COM(2026) 504) — adopted 24 Nov 2026, published 15 Dec 2026 (Kamerstuk 22 112 nr. 4492; kst-1285698), see [`docs/member-state-positions.md`](docs/member-state-positions.md)
-- [ ] **EZK quarterly report** on EU legislative negotiations Q1/Q2 2026 (same dossier-22112 batch, 5 Aug 2026) — procedural reportage covering the Chips Act 2.0 Council working-party stage; confirm reference and cite by URL if it adds a procedural fact
-- [x] **EP committee referral + rapporteur** — done: referred to **ITRE** (lead), rapporteur **Oliver Schenk** (EPP); draft report [PE797.426](sources/README.md) tabled 9 Nov 2026
-- [ ] **ITRE draft report PE797.426 — per-amendment extract** pending transcription into [`extracts/parliament/`](extracts/parliament/) (full PDF committed; ~138 pp of two-column amendments — `transcribe-parliament-extract`), then the `docs/provisions/*` + `data/positions.csv` cascade
-- [ ] **ITRE committee amendments — per-amendment extract** pending: AMENDMENTS 227–524 (PE798.662, 7 Dec 2026, 207 pp), 525–861 (PE798.762, 7 Dec 2026, 191 pp) and 862–1194 (PE798.763, 7 Dec 2026, 199 pp) committed — the flagged 227–1194 range complete; transcribe into [`extracts/parliament/`](extracts/parliament/) alongside the draft report
-- [ ] **Companion "AMENDMENTS 1–226"** to the SCHENK draft report — tabled separately (own PE number); not yet flagged/registered — retrieve via `fetch_blocked_doc.py` when the tracker surfaces it
-- [ ] **ITRE vote on the draft report** (amendment deadline passed 2 Dec 2026) and **IMCO / JURI opinions**
-- [ ] **First Presidency compromise text** in the Council (Irish Presidency, H2 2026) — would trigger the first `extracts/council/` version
-- [x] **EESC opinion** on Chips Act 2.0 — adopted 21 Oct 2026 (EESC 2026-01180; INT/1127), see [`docs/advisory/EESC-2026-01180.md`](docs/advisory/EESC-2026-01180.md)
-- [ ] **CoR opinion** on Chips Act 2.0 (mandatory consultee; no HIS opinion row yet)
-- [ ] **Commission call for AI Gigafactories** (announced for July 2026 — package-level demand-side signal)
-- [ ] Indicative political-agreement window **~Q2 2027** per the Joint Roadmap "One Europe, One Market" — political planning, not a legal deadline
-- [ ] Watch-item: the **open foundry strategic project (Art 19)** and the investment figures circulating in secondary reporting (e.g. ~€120bn chips investment, ~€30bn foundry) — treat as indicative until confirmed in SWD(2026) 504/the financing instruments
+- [ ] **IMCO vote** on its opinion — 25 or 26 January 2027 ([IMCO timetable](https://www.europarl.europa.eu/telastatic/cmsdata/313474/November_2026.pdf)).
+- [ ] **Lithuanian Presidency** takes over on 1 January 2027 and decides on the timing of a Council mandate.
+- [ ] **Public version of a newer Council text** — the second compromise text ST 16380/26 is not public.
+- [ ] **ITRE vote** on the draft report — no date found.
+- [ ] **Political agreement** — around Q2 2027 in the Joint Roadmap; a political aim, not a legal deadline.
 
-<!-- "What changed in the latest text vs earlier reporting" intentionally omitted: no consolidated
-     alternative operative text has been transcribed yet. The ITRE draft report (PE797.426) is registered
-     but its per-amendment text is not yet in extracts/parliament/, so there is nothing to diff. Add the
-     section (and docs/what-changed.md) once PE797.426 is transcribed or the first Council compromise
-     text appears. -->
+Resolved milestones are in [`TIMELINE.md`](TIMELINE.md) and [`docs/triage/`](docs/triage/).
+
+## What changed in the latest text vs earlier reporting
+
+The latest public text is the **revised first Council compromise text**, ST 13545/1/26 REV 1. The Parliament column shows
+the ITRE draft report (9 November 2026), the adopted JURI opinion (14 December 2026) and the IMCO draft opinion
+(5 November 2026): input, not a position. Current law is Regulation (EU) 2023/1781.
+
+| Provision | Current law → Commission proposal | Latest Council text — ST 13545/1/26 REV 1 (20 Oct 2026) | Parliament — draft report & opinions (no position yet) |
+|---|---|---|---|
+| [**Open foundry (Art 19)**](docs/provisions/strategic-projects-open-foundry.md) | None → **highest priority** for one Union-based open foundry [Commission Art 19](extracts/commission/COM-2026-504_manufacturing-capabilities-art13-20.md#article-19) | Art 19 deleted; priority moves to Art 17(1a) *"with due regard to the advancement of other priority areas"* [ST 13545/26 Art 17](extracts/council/ST-13545-REV1-2026_manufacturing-capabilities-art13-20.md#article-17) | **Optional**: the Commission "may support" strategic projects, which may include a foundry [Am 136–138](extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-136); IMCO: high priority [IMCO Am 33](extracts/parliament/IMCO-PA-797554_draft-opinion.md#amendment-33) |
+| [**Who counts as European (Art 2(31))**](docs/provisions/strategic-projects-open-foundry.md) | None → "domestic undertaking": Union ownership and control, or free-trade and procurement partners [Commission Art 2](extracts/commission/COM-2026-504_general-provisions-art1-2.md#article-2) | "Domestic entity"; holders of a status under the 2023 Act or this one also count [ST 13545/26 Art 2](extracts/council/ST-13545-REV1-2026_general-provisions-art1-2.md#article-2) | One criterion is enough [Am 38](extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-38); recognised projects count [Am 40](extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-40) |
+| [**Strategic projects (Arts 16–18)**](docs/provisions/strategic-projects-open-foundry.md) | None → recognised by the Commission through Chips JU calls [Commission Art 16](extracts/commission/COM-2026-504_manufacturing-capabilities-art13-20.md#article-16), [Art 18](extracts/commission/COM-2026-504_manufacturing-capabilities-art13-20.md#article-18) | Open and transparent calls; new criteria on IP protection and talent [ST 13545/26 Art 16](extracts/council/ST-13545-REV1-2026_manufacturing-capabilities-art13-20.md#article-16), [Art 18](extracts/council/ST-13545-REV1-2026_manufacturing-capabilities-art13-20.md#article-18) | Independent expert panel [Am 135](extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-135); Chips JU only does the administration [Am 130](extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-130) |
+| [**Permits (Art 21)**](docs/provisions/permitting.md) | "Efficient" handling, no time limit → **12 months** [Commission Art 21](extracts/commission/COM-2026-504_permitting-art21-25.md#article-21) | 12 months, plus **up to six more** [ST 13545/26 Art 21](extracts/council/ST-13545-REV1-2026_permitting-art21-25.md#article-21) | **Six months**, plus at most three [Am 145](extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-145), [146](extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-146); IMCO: ten [IMCO Am 37](extracts/parliament/IMCO-PA-797554_draft-opinion.md#amendment-37) |
+| [**First buyers (Arts 8–10)**](docs/provisions/chips-initiative-demand.md) | None → demand accelerators, demand forum, innovation procurement [Commission Art 8–10](extracts/commission/COM-2026-504_chips-initiative-art3-12.md#article-8) | Accelerators work in thematic groups; voluntary buyer groups [ST 13545/26 Art 8](extracts/council/ST-13545-REV1-2026_chips-initiative-art3-12.md#article-8), [Art 10](extracts/council/ST-13545-REV1-2026_chips-initiative-art3-12.md#article-10) | New **First-Buyer Commitment** [Am 105](extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-105) |
+| [**Security of supply in tenders (Art 30)**](docs/provisions/chips-initiative-demand.md) | None → declaration on the origin of chips [Commission Art 30](extracts/commission/COM-2026-504_supply-chain-resilience-art30-32.md#article-30) | Stays optional, and stays *"ancillary and non-decisive"* for the award [ST 13545/26 Art 30](extracts/council/ST-13545-REV1-2026_supply-chain-resilience-art30-32.md#article-30) | Standard template [Am 172](extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-172); JURI: simpler version for smaller firms [JURI Am 57](extracts/parliament/JURI-AD-797386_committee-opinion.md#amendment-57) |
+| [**Risk-prone sectors (Art 32)**](docs/provisions/chips-initiative-demand.md) | None → risk assessments; binding measures possible [Commission Art 32](extracts/commission/COM-2026-504_supply-chain-resilience-art30-32.md#article-32) | Assessment voluntary; binding measures for a fixed period [ST 13545/26 Art 32](extracts/council/ST-13545-REV1-2026_supply-chain-resilience-art30-32.md#article-32) | Dual sourcing only where viable [Am 176](extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-176); JURI: guidance first [JURI Am 59–66](extracts/parliament/JURI-AD-797386_committee-opinion.md#amendment-59) |
+| [**Supply-chain platform (Art 34)**](docs/provisions/crisis-response.md) | None → Commission sets up a B2B platform [Commission Art 34](extracts/commission/COM-2026-504_monitoring-art33-36.md#article-34) | **Industry-led**; voluntary except for supported projects [ST 13545/26 Art 34](extracts/council/ST-13545-REV1-2026_monitoring-art33-36.md#article-34) | Commission "may" set it up; voluntary [Am 181](extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-181), [184](extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-184); JURI: open to all firms established in the Union [JURI Am 68](extracts/parliament/JURI-AD-797386_committee-opinion.md#amendment-68) |
+| [**Crisis stage (Art 39)**](docs/provisions/crisis-response.md) | Council, max. 12 months → same [Commission Art 39](extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-39) | Same; repeated extension deleted [ST 13545/26 Art 39](extracts/council/ST-13545-REV1-2026_alerts-crisis-response-art37-43.md#article-39) | Proposal goes to Parliament at the same time [Am 195](extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-195), [JURI Am 70](extracts/parliament/JURI-AD-797386_committee-opinion.md#amendment-70) |
+| [**Priority-rated orders (Art 42)**](docs/provisions/crisis-response.md) | Exist → same rules, now for the new kinds of project [Commission Art 42](extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-42) | Risk of disruption elsewhere weighed [ST 13545/26 Art 42](extracts/council/ST-13545-REV1-2026_alerts-crisis-response-art37-43.md#article-42) | Reasons and beneficiary named [Am 198](extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-198); JURI: delegated act [JURI Am 77](extracts/parliament/JURI-AD-797386_committee-opinion.md#amendment-77) |
+| [**Regions of Excellence (Arts 26–29)**](docs/provisions/regions-of-excellence.md) | None → Commission label [Commission Art 26](extracts/commission/COM-2026-504_regions-of-excellence-art26-29.md#article-26) | Label without a developed ecosystem possible [ST 13545/26 Art 28](extracts/council/ST-13545-REV1-2026_regions-of-excellence-art26-29.md#article-28) | Own calls every three years [Am 170](extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-170); IMCO: label is no condition for funding [IMCO Am 42](extracts/parliament/IMCO-PA-797554_draft-opinion.md#amendment-42) |
+
+**Full diff** (all tracked provisions, with deep links to the operative text): [`docs/what-changed.md`](docs/what-changed.md).

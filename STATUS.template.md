@@ -88,7 +88,7 @@
      text") so it survives new versions; name the specific version in the intro line. This is the authority
      on what moved — referenced by CLAUDE.md and the skills. Omit the section only if nothing has diverged.
 
-     Columns trace PROVENANCE in three lanes: Provision | Current law -> Commission proposal | Latest text.
+     Columns trace PROVENANCE per institution: Provision | Current law -> Commission proposal | Council | Parliament.
      RULE: state the current-law baseline AND the proposal SEPARATELY — never fold a status-quo figure into
      the "proposal" cell (e.g. a current-law deadline is not the Commission's amended deadline).
      INTERACTIVITY: link the provision cell to its docs/provisions/ page, and end each cell with a deep link
@@ -101,8 +101,8 @@ Each row traces a provision **current law → Commission proposal (<COM-ID>) →
 provision-by-provision table is in [`docs/what-changed.md`](docs/what-changed.md). Operative text:
 [extracts](extracts/) · positions: [`data/positions.csv`](data/positions.csv).
 
-| Provision | Current law → Commission proposal (<date>) | Latest <co-legislator> text (<LATEST-TEXT>) |
-|---|---|---|
-| [**<provision (Art …)>**](docs/provisions/<slug>.md) | <current-law baseline>; **Commission** <what it proposes> | <what the latest text actually does> |
+| Provision | Current law → Commission proposal (<date>) | Latest Council text (<LATEST-TEXT>) | Parliament (<draft texts — no position yet>) |
+|---|---|---|---|
+| [**<provision (Art …)>**](docs/provisions/<slug>.md) | <current-law baseline>; **Commission** <what it proposes> | <what the latest text actually does> | <what the drafts propose> |
 
 **Full diff** (all provisions, with deep links to the operative text): [`docs/what-changed.md`](docs/what-changed.md).

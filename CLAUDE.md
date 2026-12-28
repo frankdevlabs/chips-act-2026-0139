@@ -33,13 +33,13 @@ The repo deliberately separates three layers so links stay stable as the file ev
 structured identically so `git diff` between versions is meaningful. The slices in each set are listed
 in [`tracker.yaml`](tracker.yaml) (`extract_slices`) — for this file they follow COM(2026) 504's own
 Chapter/Section groupings (`_general-provisions-art1-2` … `_recitals`). The **Commission baseline is
-transcribed** (12 files, anchors `article-N`/`recital-N`); no Council compromise text exists yet.
+transcribed** (12 files, anchors `article-N`/`recital-N`); the first Council
+compromise is transcribed in its revised version, ST 13545/1/26 REV 1 (`ST-13545-REV1-2026_<slice>.md`).
 `extracts/parliament/` holds **EP committee texts** (draft opinions, draft reports, tabled amendments),
 **one file per committee document** (`<CMTE>-PA-<number>_draft-opinion.md`, …). These are *not*
 consolidated like the Council texts — they are discrete numbered amendments in two-column tables,
 transcribed as tabled (see `extracts/parliament/_TRANSCRIPTION_GUIDE.md`). This layer is **optional** —
-relevant only while the file has a live EP stage (this file is PRE-REFERRAL — ITRE expected lead, no
-rapporteur appointed yet).
+relevant only while the file has a live EP stage. **ITRE leads** (rapporteur Schenk); **IMCO** and **JURI** give opinions.
 
 ## Single sources of truth (don't hand-edit downstream copies)
 
@@ -89,8 +89,7 @@ brackets `[...]` preserved as-is, illegible passages `[illegible in source]`. Th
 ## Adding an EP committee text (draft opinion / report / amendments)
 
 When a Parliament committee text on the file appears (from the committees in `tracker.yaml`
-`co_legislators.parliament` — ITRE is the expected lead; the file is currently PRE-REFERRAL with no
-rapporteur appointed), **use the `transcribe-parliament-extract` skill**; rules live in
+`co_legislators.parliament` — ITRE leads; IMCO and JURI give opinions), **use the `transcribe-parliament-extract` skill**; rules live in
 `extracts/parliament/_TRANSCRIPTION_GUIDE.md`. Unlike Council texts there is no tracked-change redline
 to recover — transcribe the discrete amendments as tabled (so `pdf_changes.py` does **not** apply). The
 **primary** read method is the **Read tool on the committed PDF** (it renders the pages); `render_pdf.py`

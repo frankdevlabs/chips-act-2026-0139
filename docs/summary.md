@@ -1,46 +1,53 @@
 # Summary — what this file does
 
-The **Chips Act 2.0** — COM(2026) 504 final, file 2026/0139 (COD) — is the Commission's proposal
-(3 June 2026) to repeal and replace the 2023 European Chips Act (Regulation (EU) 2023/1781) with a
-strengthened framework for the Union's semiconductor ecosystem. It is one of the two legislative
-halves of the **European Technological Sovereignty Package**, presented together with the Cloud and
-AI Development Act (CADA, file 2026/0138, tracked elsewhere), the EU Open Source Strategy and a
-Strategic Roadmap for Digitalisation and AI in Energy. The Commission's framing: the EU produces
-less than 10% of global semiconductors and is almost entirely dependent on the United States and
-Asia for the most advanced chips below 5 nanometres — including AI chips — while supply shocks
-(COVID-19, the Nexperia case) showed how those dependencies can be weaponised.
+**Where it stands:** both institutions work on their own text. The Council is on its second compromise text; in Parliament
+the ITRE committee has a draft report and 968 tabled amendments. No general approach, no ITRE vote, no trilogue. Snapshot:
+[`STATUS.md`](../STATUS.md).
 
-In plain language, the proposal (60 articles, eight Chapters — it repeals 2023/1781, Art 58, with a
-correlation table in Annex VII) does five things:
+The **Chips Act 2.0** — COM(2026) 504 final, file 2026/0139 (COD) — is the Commission's proposal of 3 June 2026 to replace the
+2023 European Chips Act (Regulation (EU) 2023/1781). It is part of the **European Technological Sovereignty Package**,
+together with the Cloud and AI Development Act (file 2026/0138), the EU Open Source Strategy and a roadmap for
+digitalisation and AI in energy. The Commission's reasoning: the EU makes less than 10% of the world's semiconductors and
+depends almost entirely on the United States and Asia for chips below 5 nanometres.
 
-1. **Chips for Europe Initiative 2.0** (Arts 3–12) — continues the 2023 Act's pilot lines, design
-   platform, quantum-chip and competence-centre work, adds photonic integrated circuits, and bolts
-   on demand-side instruments: **Grand Challenges**, **Demand Accelerators**, a **Demand Forum** and
-   chip innovation procurement — see
-   [provisions/chips-initiative-demand.md](provisions/chips-initiative-demand.md).
-2. **Strategic projects and an open foundry** (Arts 13–20) — replaces the 2023 Act's "integrated
-   production facilities / open EU foundries" with **European semiconductor technology initiatives**
-   (first-of-a-kind, carried out by domestic undertakings) and Commission-designated **strategic
-   projects** in Annex II priority areas; a Union-based **open foundry for advanced semiconductor
-   manufacturing** must be treated "with the highest priority" (Art 19) — see
-   [provisions/strategic-projects-open-foundry.md](provisions/strategic-projects-open-foundry.md).
-3. **Fast-track permitting** (Arts 21–25) — permit-granting for those initiatives and projects may
-   not exceed **12 months**, through a national **one stop shop** and a single access portal using
-   European Business Wallets — see [provisions/permitting.md](provisions/permitting.md).
-4. **European Semiconductor Regions of Excellence** (Arts 26–29) — a Commission-awarded label for
-   regions with a credible Semiconductor Region Investment Plan, plus a network of labelled regions —
-   see [provisions/regions-of-excellence.md](provisions/regions-of-excellence.md).
-5. **Monitoring and crisis response** (Arts 33–43) — strategic mapping, a Business-to-Business
-   Semiconductor Supply Chain Platform ("digital twin"), alerts, and a **crisis stage** (activated by
-   the Council by qualified majority) unlocking mandatory information requests, **priority-rated
-   orders** and Commission-led **common purchasing** — see
-   [provisions/crisis-response.md](provisions/crisis-response.md). Supply-chain resilience also gets
-   a peacetime leg: security-of-supply declarations in public procurement for critical sectors
-   (Arts 30–32).
+## What the proposal does
 
-Governance continues via the **European Semiconductor Board** (Arts 44–47) and a newly formalised
-**Industrial Alliance for Semiconductors** (Art 49). Status already granted under the 2023 Act
-survives transitionally (Art 59).
+Sixty articles and seven annexes. It repeals the 2023 Act.
 
-Where it stands: see [`STATUS.md`](../STATUS.md). Chronology: [`TIMELINE.md`](../TIMELINE.md).
-Contested issues: [`fault-lines.md`](fault-lines.md).
+1. **Chips for Europe Initiative** (Arts 3–12). Continues pilot lines, the design platform and competence centres, and adds
+   photonics. New: instruments that create demand for European chips — [page](provisions/chips-initiative-demand.md).
+2. **Strategic projects and an open foundry** (Arts 13–20). First-of-a-kind initiatives and strategic projects get a status
+   with rights and duties. One Union-based **open foundry** for advanced chips comes first —
+   [page](provisions/strategic-projects-open-foundry.md).
+3. **Faster permits** (Arts 21–25). At most **12 months**, through one contact point — [page](provisions/permitting.md).
+4. **Regions of Excellence** (Arts 26–29). A Commission label for regions with an investment plan —
+   [page](provisions/regions-of-excellence.md).
+5. **Security of supply** (Arts 30–32). Buyers in critical sectors can ask where chips come from; the Commission can impose
+   measures on risk-prone sectors — [page](provisions/chips-initiative-demand.md).
+6. **Monitoring and crisis response** (Arts 33–43). A supply-chain platform for businesses, and a crisis stage with
+   information requests, **priority-rated orders** and common purchasing — [page](provisions/crisis-response.md).
+
+The European Semiconductor Board stays (Arts 44–47). An Industrial Alliance for Semiconductors gets a legal basis (Art 49).
+
+## What the Council text changes
+
+Revised first compromise text, 20 October 2026. Not an agreed position. A second text exists but is not public.
+
+- **The open foundry stays first, but not at the expense of the rest.** The separate article is gone.
+- **Permits:** 12 months stays, with a possible extension of six months.
+- **A wider circle of European firms.** Holders of a recognised status also count as European.
+- **Less compulsion.** The platform is led by industry; information requests come only when other sources fall short.
+
+## What the Parliament drafts change
+
+ITRE draft report, adopted JURI opinion and IMCO draft opinion, November and December 2026. No ITRE vote yet.
+
+- **Permits in six months** instead of twelve.
+- **The open foundry becomes an option**, not a priority laid down in law.
+- **A first-buyer commitment** helps new European chips to a first customer.
+- **Independent experts** assess strategic projects.
+- **Members are divided.** The 968 tabled amendments range from deleting the open-foundry article to fixed quotas for
+  European-designed chips.
+
+Comparison per provision: [`what-changed.md`](what-changed.md). Contested issues: [`fault-lines.md`](fault-lines.md).
+Chronology: [`TIMELINE.md`](../TIMELINE.md).

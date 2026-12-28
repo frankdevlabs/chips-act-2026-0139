@@ -1,65 +1,71 @@
-# Alerts, crisis stage and the emergency toolbox (Chapter IV s2–s3, Arts 37–43)
+# Monitoring and crisis response (Arts 33–43)
 
-> **Baseline: Commission proposal COM(2026) 504.** Operative text:
-> [extracts — Ch IV s2+s3, Arts 37–43](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md).
-> Monitoring (Arts 33–36, incl. the B2B Supply Chain Platform) is in
-> [extracts — Ch IV s1](../../extracts/commission/COM-2026-504_monitoring-art33-36.md).
-> No co-legislator position yet.
+**Tracked because:** these are the most far-reaching powers in the file: mandatory information, priority-rated orders and
+common purchasing.
 
-## What the proposal does
+## Where it stands
+- **Commission:** a supply-chain platform for businesses, and a crisis stage activated by the Council for at most 12 months — [Commission Art 34](../../extracts/commission/COM-2026-504_monitoring-art33-36.md#article-34), [Art 39](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-39), [Art 42](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-42).
+- **Council — first compromise ST 13545/1/26 REV 1 (20 Oct 2026):** same tools with more safeguards; industry leads the platform — [ST 13545/26 Art 34](../../extracts/council/ST-13545-REV1-2026_monitoring-art33-36.md#article-34), [Art 38](../../extracts/council/ST-13545-REV1-2026_alerts-crisis-response-art37-43.md#article-38), [Art 39](../../extracts/council/ST-13545-REV1-2026_alerts-crisis-response-art37-43.md#article-39), [Art 42](../../extracts/council/ST-13545-REV1-2026_alerts-crisis-response-art37-43.md#article-42). Not an agreed position.
+- **Parliament:** no position; the ITRE draft report makes the platform optional ([Am 181](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-181), [184](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-184)) and informs Parliament at the same time as the Council ([Am 195](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-195)).
 
-- **Art 37 — alerts and preventive action**: national competent authorities must alert the
-  Commission of serious supply-disruption risks; the Commission convenes an extraordinary ESB
-  meeting, may consult third countries, and Member States may run preventive **joint procurement**
-  (under Directives 2014/24/EU and 2014/25/EU) —
-  [Art 37](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-37).
-- **Art 38 — preventive information gathering**: Commission requests for information to the **B2B
-  Supply Chain Platform** or to individual undertakings *not* participating in it (Platform
-  participants are exempt); necessity/proportionality limits, penalties for false answers —
-  [Art 38](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-38).
-- **Art 39 — activation of the crisis stage**: two cumulative conditions (serious supply-chain
-  disruption causing significant shortages + serious detrimental effect on critical sectors,
-  Annex V). On a Commission proposal after consulting the ESB, **the Council activates the crisis
-  stage by implementing act, acting by qualified majority**; maximum 12 months, prolongable;
-  reporting to the ESB and the European Parliament at least every three months —
-  [Art 39](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-39).
-  *(The memorandum at one point says the Commission activates the crisis stage by implementing act —
-  the operative text says the Council; see the
-  [drafting quirks](../commission-proposal.md#drafting-quirks-in-the-source).)*
-- **Art 40 — emergency toolbox**: gateway to Arts 41–43, restricted to affected critical sectors,
-  proportionality and SME-burden limits, EP/Council information duties —
-  [Art 40](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-40).
-- **Art 41 — mandatory information gathering**: the Commission may require **any undertaking along
-  the supply chain** to disclose production capabilities, capacities and disruptions; fines for
-  incorrect/late answers ([Art 51](../../extracts/commission/COM-2026-504_confidentiality-penalties-art50-54.md#article-51):
-  up to EUR 300 000); third-country information requests must be mirrored to the Commission —
-  [Art 41](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-41).
-- **Art 42 — priority-rated orders**: the Commission may require **ESTIs and strategic projects**
-  (and other undertakings that accepted the possibility with public support) to accept and
-  prioritise orders of crisis-relevant products, **taking precedence over private/public performance
-  obligations**; pass-through for undertakings under third-country priority orders; last-resort
-  decision at "fair and reasonable price", hardship/incapacity opt-outs, contractual-liability
-  shield; periodic penalty payments up to 1.5% of daily turnover for non-compliance —
-  [Art 42](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-42).
-- **Art 43 — common purchasing**: on request of two or more Member States, the **Commission acts as
-  central purchasing body** for crisis-relevant products for critical sectors, contracting under the
-  Financial Regulation (EU, Euratom) 2024/2509; deployment/resale stays with the participating
-  Member States —
-  [Art 43](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-43).
+## Current law
+The 2023 Act already has the crisis stage, information requests, priority-rated orders (also for firms under a third-country
+order), common purchasing and the same fines. New are the platform and the requests before a crisis.
 
-## What changed vs the 2023 Act
+## Commission proposal
 
-The activation conditions are stated as unaltered ("as a result of co-legislators agreement", per
-the memorandum), but the surrounding machinery is strengthened: the **B2B Platform** replaces ad hoc
-crisis data calls (participants gain an RFI exemption), preventive RFIs are formalised, and the
-third-country priority-order pass-through (Art 42(3)) is new. The defence-sector regime of
-Regulation (EU) 2025/2643 Chapter VII runs in parallel (recital 98).
+- **Platform** ([Commission Art 34](../../extracts/commission/COM-2026-504_monitoring-art33-36.md#article-34)). Maps the supply chain, runs stress tests and gives early warnings. Open to domestic undertakings only.
+  Estimated cost about €70 million.
+- **Alerts** ([Commission Art 37](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-37)). An extraordinary Board meeting and preventive joint procurement.
+- **Preventive information requests** ([Commission Art 38](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-38)) to the platform, or to firms that do not take part in it.
+- **Crisis stage** ([Commission Art 39](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-39)). Two conditions: serious disruption with significant shortages, and serious harm to critical sectors.
+  The Council activates by qualified majority, at most 12 months, and can prolong more than once.
+- **Mandatory information** ([Commission Art 41](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-41)). Fines up to €300 000 ([Commission Art 51](../../extracts/commission/COM-2026-504_confidentiality-penalties-art50-54.md#article-51)).
+- **Priority-rated orders** ([Commission Art 42](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-42)). For supported projects, and for firms in the Union that are under a third-country order.
+  Fair price, no contractual liability, penalties up to 1.5% of daily turnover.
+- **Common purchasing** ([Commission Art 43](../../extracts/commission/COM-2026-504_alerts-crisis-response-art37-43.md#article-43)) at the request of two or more Member States.
 
-## Why it's contested
+## Council — first compromise ST 13545/1/26 REV 1 (20 October 2026)
 
-These powers — mandatory disclosures backed by fines, orders overriding contracts, centralised
-purchasing — were the most contested part of the 2023 Chips Act and limit Charter Arts 16–17
-freedoms (the memorandum devotes its fundamental-rights section to justifying exactly this). Expect
-industry pressure for narrower duties, stronger confidentiality and compensation, and Member-State
-attention to the Council-trigger and national-security carve-outs — see
-[`fault-lines.md`](../fault-lines.md).
+- **Platform** ([ST 13545/26 Art 34](../../extracts/council/ST-13545-REV1-2026_monitoring-art33-36.md#article-34)). It *"shall be industry-led"*. Participation is voluntary, except for supported production projects. Trade
+  secrets are protected.
+- **Preventive requests** ([ST 13545/26 Art 38](../../extracts/council/ST-13545-REV1-2026_alerts-crisis-response-art37-43.md#article-38)) only where the information *"cannot reasonably be obtained in a timely manner"* elsewhere.
+- **Crisis stage** ([ST 13545/26 Art 39](../../extracts/council/ST-13545-REV1-2026_alerts-crisis-response-art37-43.md#article-39)). The rule on repeated prolongation is struck.
+- **Mandatory information** ([ST 13545/26 Art 41](../../extracts/council/ST-13545-REV1-2026_alerts-crisis-response-art37-43.md#article-41)) *"only when voluntary information sharing mechanisms or aggregated market data prove
+  insufficient"*.
+- **Priority-rated orders** ([ST 13545/26 Art 42](../../extracts/council/ST-13545-REV1-2026_alerts-crisis-response-art37-43.md#article-42)). The Commission also weighs *"the risk of creating or aggravating supply disruptions in other
+  sectors or Member States"*.
+- **Common purchasing** ([ST 13545/26 Art 43](../../extracts/council/ST-13545-REV1-2026_alerts-crisis-response-art37-43.md#article-43)). The agreement says how products are divided when demand exceeds supply.
+- **Fines** ([ST 13545/26 Art 51](../../extracts/council/ST-13545-REV1-2026_confidentiality-penalties-art50-54.md#article-51)). A separate, lower ceiling for small mid-caps; the amounts are still in brackets.
+
+## Parliament
+
+No position adopted; ITRE has not voted.
+
+- **ITRE draft report** (PE797.426, 9 Nov 2026): platform optional and voluntary ([Am 181](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-181), [184](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-184)); only own data and aggregates
+  ([Am 183](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-183)); requests only as a last resort ([Am 191](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-191)); proposal to Parliament at the same time as to the Council ([Am 195](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-195));
+  orders with reasons and a named beneficiary ([Am 198](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-198)); lower fines for mid-caps ([Am 224](../../extracts/parliament/ITRE-PR-797426_draft-report.md#amendment-224)).
+- **JURI opinion** (PE797.386, adopted 14 Dec 2026): platform open to semiconductor firms established in the Union ([JURI Am 68](../../extracts/parliament/JURI-AD-797386_committee-opinion.md#amendment-68)); a
+  hearing within a reasonable time ([JURI Am 75](../../extracts/parliament/JURI-AD-797386_committee-opinion.md#amendment-75)); a delegated act for the working of priority-rated orders ([JURI Am 77](../../extracts/parliament/JURI-AD-797386_committee-opinion.md#amendment-77)); a strict regime for
+  trade secrets ([JURI Am 86–91](../../extracts/parliament/JURI-AD-797386_committee-opinion.md#amendment-86)); a special evaluation after a crisis ([JURI Am 103](../../extracts/parliament/JURI-AD-797386_committee-opinion.md#amendment-103)).
+- **IMCO draft opinion** (PE797.554): first check with the platform and the authorities ([IMCO Am 50](../../extracts/parliament/IMCO-PA-797554_draft-opinion.md#amendment-50)); criteria for dividing jointly
+  purchased products ([IMCO Am 54](../../extracts/parliament/IMCO-PA-797554_draft-opinion.md#amendment-54)).
+- **Tabled in ITRE** (competing amendments, 7 Dec 2026): crisis stage at most six months ([Am 1033](../../extracts/parliament/ITRE-AM-798763_amendments-862-1194.md#amendment-1033)); delete priority-rated orders
+  ([Am 1042](../../extracts/parliament/ITRE-AM-798763_amendments-862-1194.md#amendment-1042)) or make them depend on the Member State ([Am 1043](../../extracts/parliament/ITRE-AM-798763_amendments-862-1194.md#amendment-1043)); no price below the market ([Am 1045](../../extracts/parliament/ITRE-AM-798763_amendments-862-1194.md#amendment-1045)); compensation ([Am 1047](../../extracts/parliament/ITRE-AM-798763_amendments-862-1194.md#amendment-1047)).
+
+## Advisory opinions
+- **EESC** (21 Oct 2026): crisis measures proportionate and temporary — [digest](../advisory/EESC-2026-01180.md).
+
+## Member-State signals
+- **Netherlands:** crisis powers only in extreme emergencies; clear link with the internal market emergency rules —
+  [positions](../member-state-positions.md#netherlands).
+
+## Open questions
+- Who may join the platform: only "domestic" firms, or every firm established in the Union?
+- How do these powers relate to the defence regime in Regulation (EU) 2025/2643?
+
+## History
+- **3 Jun 2026** — Commission proposal. One slip in the explanatory memorandum:
+  [drafting quirks](../commission-proposal.md#drafting-quirks-in-the-source).
+- **29 Sep and 20 Oct 2026** — first Council compromise and its revision (ST 13545/26, REV 1).
+- **5 Nov, 9 Nov and 14 Dec 2026** — IMCO draft opinion, ITRE draft report, JURI opinion.
