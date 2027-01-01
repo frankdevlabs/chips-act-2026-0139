@@ -7,7 +7,7 @@
 | **Legal bases** | Articles 173(3) and 114 TFEU |
 | **OLP stage** | **First reading, committee and working-party stage.** No general approach, no vote in the lead committee, no trilogue |
 | **Latest text** | **Second Council compromise text** ST 16380/26 (27 November 2026, whole regulation) — [text published by Agence Europe](https://aeur.eu/f/ot9), not in the Council register · [comparison](docs/what-changed.md). Transcribed here: the revised first compromise, ST 13545/1/26 REV 1 (20 October 2026) — [extracts](extracts/council/) · [register](sources/README.md#council) |
-| **As of** | **31 December 2026** (= `data/tracker-state.yaml` `last_run`) |
+| **As of** | **1 January 2027** (= `data/tracker-state.yaml` `last_run`) |
 
 > Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)). Procedure is sourced from
 > [`sources/`](sources/) + [`TIMELINE.md`](TIMELINE.md); Council substance from the Presidency compromise texts
